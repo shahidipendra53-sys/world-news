@@ -1,0 +1,41 @@
+name: Fetch news
+
+# Every day at 07:00 UTC, download the latest BBC News and Google News headlines
+# into data/news.js. Claude's 08:00 cloud task then writes the daily briefing.
+on:
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-news
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch headlines
+        run: python update_news.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Fetch news $(date -u +%F)"
+            git pull --rebase origin main
+            git push origin main
+          fi
