@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The World Daily — International News</title>
+<style>
+  :root{
+    --bg:#f6f3ec; --paper:#fffdf8; --ink:#1c1b19; --muted:#6b675f; --rule:#d9d3c5;
+    --accent:#a4161a; --chip:#ece7db; --chip-on:#1c1b19; --chip-on-ink:#fffdf8;
+    --bbc:#b80000; --google:#1a73e8;
+    --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans: "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#141413; --paper:#1c1c1a; --ink:#ece9e1; --muted:#9c978c; --rule:#34322e;
+      --accent:#e5484d; --chip:#2a2926; --chip-on:#ece9e1; --chip-on-ink:#141413; --bbc:#ff5a5a; --google:#7ab0ff; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header.mast{border-bottom:3px double var(--rule);padding:22px 0 14px;text-align:center}
+  .mast .meta{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  .mast h1{font-family:var(--serif);font-weight:700;font-size:clamp(36px,6vw,64px);margin:6px 0 2px;letter-spacing:-.01em}
+  .mast .tag{font-family:var(--serif);font-style:italic;color:var(--muted);margin:0}
+
+  /* Controls */
+  nav.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+  .tabs{display:flex;gap:4px;overflow-x:auto;padding:10px 0 0}
+  .tab{border:0;background:none;font:600 14px var(--sans);color:var(--muted);padding:8px 14px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+  .tab[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0 12px}
+  .chip{border:0;background:var(--chip);color:var(--ink);font:500 13px var(--sans);padding:5px 12px;border-radius:999px;cursor:pointer}
+  .chip[aria-pressed=true]{background:var(--chip-on);color:var(--chip-on-ink)}
+  .sep{width:1px;height:20px;background:var(--rule);margin:0 4px}
+  input[type=search]{margin-left:auto;min-width:220px;flex:0 1 280px;padding:7px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);font:14px var(--sans)}
+
+  /* Briefing */
+  .briefing{background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--accent);padding:18px 22px;margin:22px 0 6px;border-radius:4px}
+  .briefing .kicker{font:700 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .briefing h2{font-family:var(--serif);font-size:24px;margin:4px 0 10px}
+  .briefing ol{margin:0;padding-left:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:8px 32px}
+  .briefing li{font-size:15px}
+  .briefing li b{font-family:var(--serif)}
+  .briefing .note{font-size:12px;color:var(--muted);margin-top:10px}
+
+  /* Stories */
+  .count{font-size:13px;color:var(--muted);margin:18px 0 8px}
+  .lead{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;padding-bottom:22px;border-bottom:1px solid var(--rule);margin-bottom:22px}
+  .lead .main img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--chip)}
+  .lead .main h2{font-family:var(--serif);font-size:clamp(24px,3vw,34px);line-height:1.15;margin:12px 0 8px}
+  .lead .side{display:flex;flex-direction:column;gap:16px}
+  .lead .side article{border-bottom:1px solid var(--rule);padding-bottom:14px}
+  .lead .side article:last-child{border:0}
+  .lead .side h3{font-family:var(--serif);font-size:19px;line-height:1.25;margin:4px 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+  .card{background:var(--paper);border:1px solid var(--rule);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+  .card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--chip)}
+  .card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .card h3{font-family:var(--serif);font-size:18px;line-height:1.25;margin:0}
+  a:hover h2,a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  .summary{color:var(--muted);font-size:14px;margin:0}
+  .byline{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12px;color:var(--muted);margin-top:auto}
+  .src{font-weight:700;letter-spacing:.02em}
+  .src.bbc{color:var(--bbc)} .src.google{color:var(--google)}
+  .pill{background:var(--chip);border-radius:3px;padding:1px 6px;font-size:11px}
+  .more{display:block;margin:28px auto;padding:10px 26px;border:1px solid var(--ink);background:none;color:var(--ink);font:600 14px var(--sans);border-radius:999px;cursor:pointer}
+  .more[hidden],[hidden]{display:none !important}
+  .empty{text-align:center;color:var(--muted);padding:60px 0}
+  footer{border-top:1px solid var(--rule);margin-top:40px;padding:18px 0 40px;font-size:12px;color:var(--muted)}
+  @media (max-width:760px){ .lead{grid-template-columns:1fr} input[type=search]{margin-left:0;flex:1 1 100%} .mast .meta{flex-direction:column;gap:2px} }
+</style>
+</head>
+<body>
+<header class="mast wrap">
+  <div class="meta"><span id="today"></span><span id="updated">Loading…</span></div>
+  <h1>The World Daily</h1>
+  <p class="tag">International headlines from BBC News &amp; Google News, refreshed every day</p>
+</header>
+
+<nav class="bar">
+  <div class="wrap">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="filters">
+      <span id="sources"></span>
+      <span class="sep"></span>
+      <span id="regions"></span>
+      <input type="search" id="q" placeholder="Search headlines…" aria-label="Search headlines">
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="briefing"></section>
+  <div class="count" id="count"></div>
+  <section id="lead"></section>
+  <section class="grid" id="grid"></section>
+  <button class="more" id="more" hidden>Load more stories</button>
+</main>
+
+<footer class="wrap">
+  Headlines and links belong to their publishers. Stories are collected from the public RSS feeds of
+  <a href="https://www.bbc.com/news/world" target="_blank" rel="noopener"><u>BBC News</u></a> and
+  <a href="https://news.google.com/" target="_blank" rel="noopener"><u>Google News</u></a>; every story links to the original article.
+</footer>
+
+<script src="data/news.js"></script>
+<script src="data/briefing.js"></script>
+<script>
+(function(){
+  const DATA = window.NEWS_DATA || {items:[], updated:null};
+  const CATS = ['World','Business','Technology','Science','Health'];
+  const REGIONS = ['All regions','Africa','Asia','Europe','Latin America','Middle East','US & Canada'];
+  const SOURCES = ['All sources','BBC News','Google News'];
+  const PAGE = 24;
+  const state = { cat:'World', source:'All sources', region:'All regions', q:'', shown:PAGE };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  $('today').textContent = new Date().toLocaleDateString(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  $('updated').textContent = DATA.updated ? 'Updated ' + new Date(DATA.updated).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'}) : 'No data yet — run update-news.ps1';
+
+  function ago(iso){
+    if(!iso) return '';
+    const m = Math.round((Date.now() - new Date(iso)) / 60000);
+    if (m < 1) return 'just now';
+    if (m < 60) return m + ' min ago';
+    const h = Math.round(m/60); if (h < 24) return h + 'h ago';
+    const d = Math.round(h/24); return d + (d === 1 ? ' day ago' : ' days ago');
+  }
+
+  function buttons(el, list, key, cls, role){
+    el.innerHTML = list.map(v => `<button class="${cls}" ${role}="${state[key]===v}" data-v="${esc(v)}">${esc(v)}</button>`).join(' ');
+    el.onclick = e => { const b = e.target.closest('button'); if(!b) return; state[key] = b.dataset.v; state.shown = PAGE; render(); };
+  }
+
+  function byline(it){
+    const cls = it.source === 'BBC News' ? 'bbc' : 'google';
+    const via = it.source === 'Google News' ? `<span class="src google">${esc(it.publisher)}</span><span>via Google News</span>` : `<span class="src ${cls}">BBC News</span>`;
+    const reg = it.region && it.region !== 'Global' ? `<span class="pill">${esc(it.region)}</span>` : '';
+    return `<div class="byline">${via}${reg}<span>${ago(it.published)}</span></div>`;
+  }
+  const link = (it, inner) => `<a href="${esc(it.link)}" target="_blank" rel="noopener">${inner}</a>`;
+
+  function filtered(){
+    const q = state.q.trim().toLowerCase();
+    return DATA.items.filter(it =>
+      it.category === state.cat &&
+      (state.source === 'All sources' || it.source === state.source) &&
+      (state.cat !== 'World' || state.region === 'All regions' || it.region === state.region) &&
+      (!q || (it.title + ' ' + it.summary + ' ' + it.publisher).toLowerCase().includes(q))
+    );
+  }
+
+  function render(){
+    $('tabs').innerHTML = CATS.map(c => `<button class="tab" role="tab" aria-selected="${state.cat===c}" data-v="${c}">${c}</button>`).join('');
+    buttons($('sources'), SOURCES, 'source', 'chip', 'aria-pressed');
+    $('regions').hidden = state.cat !== 'World';
+    if (state.cat === 'World') buttons($('regions'), REGIONS, 'region', 'chip', 'aria-pressed');
+    document.querySelector('.sep').hidden = state.cat !== 'World';
+
+    let list = filtered();
+    $('count').textContent = list.length + (list.length === 1 ? ' story' : ' stories');
+    if (!list.length){ $('lead').innerHTML=''; $('grid').innerHTML = '<p class="empty">No stories match these filters.</p>'; $('more').hidden = true; return; }
+
+    // Lead: newest story with a picture, plus the next four headlines
+    let rest = list.slice();
+    let leadHtml = '';
+    if (!state.q){
+      const li = rest.findIndex(it => it.image);
+      const main = li >= 0 ? rest.splice(li,1)[0] : rest.shift();
+      const side = rest.splice(0,4);
+      leadHtml = `<div class="lead">
+        <article class="main">${link(main, (main.image?`<img src="${esc(main.image)}" alt="">`:'') + `<h2>${esc(main.title)}</h2>`)}
+          ${main.summary?`<p class="summary">${esc(main.summary)}</p>`:''}${byline(main)}</article>
+        <div class="side">${side.map(it => `<article>${link(it, `<h3>${esc(it.title)}</h3>`)}${byline(it)}</article>`).join('')}</div>
+      </div>`;
+    }
+    $('lead').innerHTML = leadHtml;
+
+    const page = rest.slice(0, state.shown);
+    $('grid').innerHTML = page.map(it => `<article class="card">
+        ${it.image ? link(it, `<img loading="lazy" src="${esc(it.image)}" alt="">`) : ''}
+        <div class="body">${link(it, `<h3>${esc(it.title)}</h3>`)}
+          ${it.summary?`<p class="summary">${esc(it.summary)}</p>`:''}${byline(it)}</div>
+      </article>`).join('');
+    $('more').hidden = rest.length <= state.shown;
+  }
+
+  $('tabs').onclick = e => { const b = e.target.closest('button'); if(!b) return; state.cat = b.dataset.v; state.region = 'All regions'; state.shown = PAGE; render(); };
+  $('q').oninput = e => { state.q = e.target.value; state.shown = PAGE; render(); };
+  $('more').onclick = () => { state.shown += PAGE; render(); };
+
+  // Daily briefing written by Claude
+  const B = window.BRIEFING;
+  if (B && B.points && B.points.length){
+    $('briefing').innerHTML = `<div class="briefing">
+      <div class="kicker">Today's briefing · ${esc(new Date(B.date + 'T12:00:00').toLocaleDateString(undefined,{month:'long',day:'numeric',year:'numeric'}))}</div>
+      <h2>${esc(B.headline)}</h2>
+      <ol>${B.points.map(p => `<li><b>${esc(p.title)}.</b> ${esc(p.text)}</li>`).join('')}</ol>
+      <div class="note">Summary written by Claude from the day's BBC News and Google News headlines. Open the stories below for full reporting.</div>
+    </div>`;
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
