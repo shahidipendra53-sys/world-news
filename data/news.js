@@ -1,18 +1,2240 @@
 window.NEWS_DATA = {
- "updated": "2026-12-20T12:57:34Z",
- "count": 616,
+ "updated": "2026-12-21T16:26:46Z",
+ "count": 624,
  "errors": [],
  "items": [
   {
-   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "title": "Ukraine unnerves backers by aiding al-Qaeda-linked rebels to target Russians",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUU3OWVUSXFaVHppdXJjQ0Z1V3VmREF5NnViQUpKLWJXUzd6UkowcWZ4dkpMSThJcHNqcThqTHVrRHpGemNoRkF4YlZFVXE5Zk5wNUwxRU5TTVJPdm5tSS1iUzFiVUh5cDdiVEhtRng2UzZLald3NFZsNjJYS1o1LWlZeUJkTk1XanRkdGxUYWtWSDJDSENna0JKVFk?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Washington Post",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T16:16:59Z"
+  },
+  {
+   "title": "7 of the best small grocery chains in America",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFE2ajI4bFU4TFhxRUE4cldKUHgwcmpKMFlieHdkMnhLdXVPaVZyUkI1NGdDQUVWZkdBV0NuVG5NX3BLZTk0QlppZGhaeVljSTViQll6SE1iclp4T3ppbkhZOEJ2TTNBd0VTajhSVUE1djEzUjd0dWQ3S0xNY3ROc09udEhYdkU4bU9V?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Washington Post",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T16:14:09Z"
+  },
+  {
+   "title": "Stock Market Today: Dow Rises as Stocks Extend Winning Streak — Live Updates",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1RBZVdKZ3JrZElaVVVPSFhnRDJKLXdBXzZfVExJRzg?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WSJ",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T16:09:00Z"
+  },
+  {
+   "title": "The curious collision of cannabis and weight-loss drugs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNXzFLSGJZRkRGdnJxLWRnQ1ZwY3doTGQ5YUFmNGVsc244OHZYc1NweGdUOWlwNnlhRW1UUVNOaUtwd1BqMFpXdnIxZkF3dndRNDZOOFlfV09QZU1SZUJ2UEo5Ny1FWnlwVVpiQ2Z4TFRWdGp3dzdmWlE1VWFBdkZuVUVZc2p4S1NHaWlmMl9NVms0Sk5JNkFvMVlhMVhoQQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Washington Post",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T16:01:52Z"
+  },
+  {
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T15:54:41Z"
+  },
+  {
+   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-21T15:50:04Z"
+  },
+  {
+   "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWljTWs3cG01Y3VlRmxsUmRMV2RRd3VaY0VTRndIRmJEUzdlVDFfdXFFZXRoYWx3MFI5dGhLLXdqSWpjSkRZY1ZPYmFOeFNEb0pFby00LXFXSmtjX0NoQzQ1V3VpUDZWdXFsNjk2Wlh2N3FPQVkwWUVKUFFET3RTd3ljTWozeE1mRmdIMjA4STNnbDN3MGJ1WVVDRTJSMVBTdXpZaDNqWmkwSld6WEdrNURvWHY0MDlCWWVYdEJoeHBDZ1p2Tk9v?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Yahoo Finance",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T15:40:19Z"
+  },
+  {
+   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+   "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-21T15:23:05Z"
+  },
+  {
+   "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGZEZlhQTHdreTVzVHZZVFNFZGh1YlZkQ1Awcy1IX1VBQzgwaWZLcDlPdnNzeFNaX2JHc1NXRG9TN0wyV2Q4LVRWYjl1cll6bEp6dWpaUGdPTUkxbHRHSU5KbDU1QVJkZkVHSVFXUEZsdUQ3bTVMZjlBVnR6TkxJdW1PLXBoUFpxNEJVTm83dzJaOVZGcl83SFZ2RXpkYm8?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "AP News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T15:22:00Z"
+  },
+  {
+   "title": "SpaceX Starship Flight 16 live updates: Starship ready for 2nd launch attempt after abort",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZi1reVBMaUVMYmx1VmhlU2l0cjdTMWZlSVlkUHprbE1jMXpwbHlKWkpieS1yN0JxbmlZdXhzd05zYjluaHI2REtVMk80cXVSYnVrb2UtLVEwbTl1WWpobFNZak9XdVNsM1I1Nm9LMnIyWEpKWm52WXltUUszUFdha1JkX2JkMjFEMHhpa0hKSXJYbWZQODVqelI2NTE4Y1h1MFB0em5PYXo5dXk0VUsyZjR2TUN2RjY5RlRJeVBVM253UVJO?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Space",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T15:07:33Z"
+  },
+  {
+   "title": "How to spot the peak of the Ursid meteor shower this week",
+   "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
+   "link": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8a7e/live/ef431410-ee49-11f1-af40-b749afbbc855.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T15:00:51Z"
+  },
+  {
+   "title": "Dan Ryckert's Top 10 Games of 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlVlBOX0ZSUF9vSkQ3eHl6RjdfV0x0MnBrSDJLYXBPVnc5aW9vaFMtd1BIdmxJMFpqQ1NaalJqNl9yX0VQSG0td0otaWxnWUtCUG1JdUlhZjYyeWJEVXhhTlBOenozUWdpYmNaSHpsLTU1UQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Giant Bomb",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T15:00:00Z"
+  },
+  {
+   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Reuters",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T14:59:36Z"
+  },
+  {
+   "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Guardian",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T14:59:00Z"
+  },
+  {
+   "title": "Revealed: 2026 Boxing Day miniatures",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1NGazI0LTdwV3Nnb3BscV84cDRvbkxGVVZIXzJ2OFJ6TkllbjhxSXB1TElmV2xxNC1EZklHUEVOUGhQUk9hUmhtNjZkZ2VGcWZnTXdMQ1RGd0h3aWpxRnJabS1vZzBQSGZLdy1ZWU1jS1UzN0ZFYlZ5WGVxVWIwNDUwOURrdWVqRHZKal8wRGZON1VqaHBDTDFmZlg?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Warhammer Community",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T14:57:22Z"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T14:53:39Z"
+  },
+  {
+   "title": "British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeC1ubXAzc19PeEI2VnVnT18zWm1sNlFRdlJfdTVoRkl2TDRpWlExd09RU2JqaWRXY2hXTmhLQnUtcllUTFU0aUVTVnd0eWFSc1h0MmM4TjQyaGRrTTlpZE5vWnBVWlRBcUpGT2czTFB5a3A0U2o1TG4tQ0JXQXc1amV5NUc1OXVIQjNVdENMWVktTjQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T14:52:19Z"
+  },
+  {
+   "title": "Inside ultra wealthy Caribbean island where rich A-listers battle young tech bros for prime NYE spots",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbGJHZ2tObXJKSWNtZFUwQzV5YS1pUG9xNHhBTHV6QXU4QUVvMEMyRElvM0VEMWZKS2VmekJPOFl6QmV6WGVpc3FVRVVQYUt0MHJ1M1E1MXAzMFV1UkMzbEFXeUJwNWlnVVotZ2tiOURZRU80Zm13dkFqWGl0UFpnRmFKdHdXU3NVYkZCNkRkSUNhWVdwZERrWmhZQkJyck9jOGtlVW9LTVpfbzQzMGN1Y0ZMdVBscUtBMGFzRlo0SjM2VWZ3Q3NnNmwyVENsNmZuekE4bVJ6N0RUWW8?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Page Six",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T14:45:00Z"
+  },
+  {
+   "title": "One Of 2025's Best Games Could Be Coming To Switch 2",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcldqSkVQXzZFbHZSMlZ3SVUtTlNKSHpJNUJ3alpjLUFueUI2bG9CWnotMXhUQXRSdWhoYlRYdWREMkZkclVXd2lPRi1PbF8wcXV4QW84NTNSbFhoNVh5VG9WOVloYXhVSWVmLU5BdFpkQjh4cG10dWlQdWNTa3FNZlFJazVXS2dpSnJvOEtMQUMzSUotMmRENw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Nintendo Life",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T14:45:00Z"
+  },
+  {
+   "title": "Why a very early Alzheimer's jab trial is showing promise",
+   "summary": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.",
+   "link": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7a40/live/0d539bf0-fd45-11f1-846a-eb263a05727a.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T14:44:25Z"
+  },
+  {
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xbjNoQXhSNF9TT3d6bUFxQlNuZ1hEN1ZFOUM0REE5M2tIQUt6Q1R3Z2FUVENQdDV0SFd1Q1NabTJrdnVnR0dJOEY1RUl5R2ZwNEN0SGxzaWNIc2hFRW5lSjJTZS01cXRaUC1uVE1GWHkySEd4eVZpMlpHUm1uQdIBgwFBVV95cUxOdjRvZzh1dlNBaFAxVkszSlBPdGVTSlVxYk9SRC02UTc1R3BUOFp2NS1rZktQcGYzTVFoVmtZWHU3XzQ3cnRzZFVyTWFxTjFjM0I2c3haZGRXcE85VWR1d3k2VGw1T1BWcl8wSTVMcGNrTHRlQnFqV3hmU0lQSUl1ZElMUQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "CNBC",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T14:43:00Z"
+  },
+  {
+   "title": "Early Mass Effect: Universe Gameplay Animations Show The Next Evolution Of Biotic Abilities",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSy1MN0ZQN05Jal9zZVlSMlJILVB2VkRFY2ctSV80ZlhZZld5Q0FUbWs1eFZySWg0YUtzaFhWYmFJOGVpV0RiSmNLSXBVdmdnMXBVU0MyX1lzc2N6bklxTGtyamE3bm5KTTJnUUw1WHNHUy1vTG1GbWhDRElfZl9zTm1yY3NhaTlGZ2dMRlZmbEVZdVRUb3VWSFEzdllHZw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Kotaku",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T14:30:06Z"
+  },
+  {
+   "title": "Switched at Birth, They Are Forging an Uneasy Partnership",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWhDZ2oyX2pUeUFnNE13bEtkOUZTM1h0TWw0TWtDR2JBb1hnSVY3MGJYUGNLdFVtdGNVNFFKaV80QzVYRlo1VGZuVm01Mk52Qm1NcUh0NDZaZ1lHNk1rYUJLYm9WcXJFOUx4TDNUQ1hPTDgzQ0ZlZE5XaFJKcDlKQy15U3NoTjBiNC0tZzA4Qjk?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T14:22:26Z"
+  },
+  {
+   "title": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzRZZ1pHNjdFU052MXRZUjQ2VEpZelNacmRjaGZWNmU2TDBtTkxjYlZpNHUzd1JfbjVJbzB1bzcwdVA3YmJGWWVieWpjYlcwMVVfNVA1amx4UHlXZEVSMWlNSW5HWTVvNkYwM0diZG5RLUl1bS1DakpCSHhfbU1lb1VCSVpXWERiSmw0UHpvZFlodE1XbXhZ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Gothamist",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T14:22:00Z"
+  },
+  {
+   "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM0taMlpwZU9mU1A2YWlWLW5MaTNDbTNaUHFzdHVXNmFQUWk1QXFya0plZzdncEM3LTlWVm5wX1QyRzNic1RWeHFTMEJ6a0N3NGlGTE1UYkxUN3FpdGwwODhVdGRwR0hnVUNfNTB5VGgxcTEtUWNGUy1ROHNYcXRvc1BydjNjQU5ELXo5TTU0TU5wS2FBejRLbnEyVldzUTZlVDVlRkEyOGJCalBkekRBdURCRmhwWS14MEF0ZW9fRTA1aHZIU0d2VTI4UHg5U05RZTdnNw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Yahoo Finance",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T14:05:44Z"
+  },
+  {
+   "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Guardian",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T14:03:00Z"
+  },
+  {
+   "title": "OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T13:50:25Z"
+  },
+  {
+   "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2hYRzhDVkExNjB3bWhtSGhTUUJna3lJaUVFbVVQUmdEN1EteFcwNjVvU2FhWkQ4UHNDYnJDUjc0V0xIbndQcEhkXzJ5Y2N1dXNaN2NPSjJQT2trRTVEcTFMXzRtYy1vNFJkTFdiT05KRG8yZjhKNlFSZUExUjdZa3A0MndZWkJBNEVDOUNmeDNwRUxjdDlPVXk0UmhaN0Nid1M4cw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WSJ",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T13:48:00Z"
+  },
+  {
+   "title": "WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNODcwVnpUZklqZkxPNGR4Um1ycGZFVzlrdHBBak56QlUyVzFoTU9nY19ZX0V2aU5yMjV5Wm03ZWRwS3JzN3hZVzJmZVB3emNwX0ZJVkJzZlNRdmFRc0FzWnJJQVpXa0pSWUlYbUpHckhuZVdiM2JpSmtyeHJLbXZhcmNHVjNmMW5lcWJPclZ4ZWpyQXVIMlNVSHhlMVZrQVVL?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "AP News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T13:47:00Z"
+  },
+  {
+   "title": "Four Seasons singer Frankie Valli dies aged 92",
+   "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T13:26:08Z"
+  },
+  {
+   "title": "Four Seasons frontman Frankie Valli dies aged 92",
+   "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-21T13:26:08Z"
+  },
+  {
+   "title": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2tZVFZvT1c3UHBLbzNfWVFEX29SSVAxMkhHT281MXJscU96ZzlIcHhZSm5uYnZfQ056S3hkbjg1YTJrcjdDUEUzWUhsVlNyeGo5eklQcXNmOFBqTGFqUU1SWl9qZVpFQzg5V2l0andhZU9jQnktbkxkRHhkeTlKNXZ5REJVdGNGTzAtWQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "POLITICO.eu",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T13:23:00Z"
+  },
+  {
+   "title": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWC1tNW9BRE5reHY2VVphb0pzR2hCMWVsVGJNZlJTbVhjcHU0V1QxYTFhT2RKVHdITWtxcEpzaHM3WWFCek1PVXh6ZFpLdHZweU5GblktcXZ0VFhTOHFnQXJCXzJZUk4wSFhnNWVma19Edno0LUpmNVdQVnFURUJtZTRjaTRBdWd6cURiUWZ4eWRWc3cyLVhIUnhpblZwSldLT3pTZjhQX1hCUzQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "9to5Mac",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T13:21:00Z"
+  },
+  {
+   "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Reuters",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T13:18:25Z"
+  },
+  {
+   "title": "Google Messages warns users that ‘only send SMS’ toggle is going away",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsYzAyLXdxOGZwTW9BVmVVY3BkeWdJWmlHMEN0ZzBuLW5fcTYzbkU1eGR0SWxHMERGcTRJWU5WWFJodE1UMHMxQ0hqaTBFTmVYemlrNzFkRDZhZWRTQzliZzFqTlhkQUtTTUdKel9nRWt1N2o2V25ybDFQVQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "9to5Google",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T13:15:00Z"
+  },
+  {
+   "title": "European investigators to help Serbia establish cause of deadly explosion",
+   "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+   "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Europe",
+   "published": "2026-12-21T13:08:30Z"
+  },
+  {
+   "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+   "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+   "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c6f8/live/674a1420-fd38-11f1-bbf3-2f61110603a9.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T13:01:36Z"
+  },
+  {
+   "title": "Single Injection Reverses Osteoarthritis in Animals in as Little as 4 Weeks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkpPMTdjemRLSVpCbnc4cGhmaWFSbTBkc1JkcTBFZERoQ1p1T0VZekxVVTcydVgtQnIwU2g1VHAtQWNRaGtRb1N4V1BrekVDZEJ3TG91ZC13TTRrSjI1cVlXX3hPdjFWbGRTajVlSXRrTXpDdFI2bFRWWjVwbVFmSkFkNE9fMWZsVFJoR0RwS1JKTk9OTUZHR21ZYVhmQV9DeFZyMGZrSQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "ScienceAlert",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T13:01:28Z"
+  },
+  {
+   "title": "Exclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3NKZkFQdk54OThkclhfeExIc3FVM19IU2Z6ZFlrU3YyM1J5aTNNY1Z6OHpZR2V1NldiYVVZSDhIWXlMOHV3Z0Vhd1YzYlFOcmtaRGJTSTctZFZJek5VOFlhaTlGM3k3RE9tNmsyRy1GNlhDZHdtV0h6M1kzYWVGUzVCenF1SHprTDU3aXJUQXVrUGczZFZQWWl3TldGazFrclhBazhyS19BV2hBQ0NBZ1NRRTVEelhCZlFTa045TUhGYXdu?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "New York Post",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T13:00:00Z"
+  },
+  {
+   "title": "50+ PS5 Games to Buy in PS Store's Massive January Sale",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb3dvVU4wd1pwN2RfZDBOLTRWcElIRURnenBWQ2paR0xTMElSRFpBbjEtcjV2RzhCSGtWbVJicGdFcVQyYjA5TXVpS0ExZkFTTFU2cEN4djMtMWstZVNhdUVxVVNYaGRKcDhwdW1Relo4RG1SRTdYTC1yUGtrQ05iSUhPdHRqWmt5dU0yTmxqbVpQUmpwdnJTTA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Push Square",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T13:00:00Z"
+  },
+  {
+   "title": "Eggs Are Great for Brain Health. How Often Is It Healthy To Eat Them?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ2VKRVBDTVZtLVplcU1tT21OQTJlNkRoLURPMGtWQS1iNmZkLWZXa19VS1NoYmcwdDlzWVlyMWZwWVhsWTR0LTcwT0QzcUlVN0xuS0xHY08yamNtc2lVczdyWVFGdlVGNkE3QURjZTF0S25yWEVOZUdGbTZMcFZaN1Raa3RzQzJmOVBwUGxfanVEOHM?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "TODAY.com",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T13:00:00Z"
+  },
+  {
+   "title": "Probe into Beirut blast arrests former military officials",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDd1S0ZOZ2NtN2lDeFlBb1hSTFV2SGhxSmR5b09qblNpVmpBUGxpektCcXd1cHRlb3RieFVvUUFZajBRX09ycUF3cXhuaE4yRmlhNUZSVGQ3VTFsUlNxY3U2Z1pWU00zVlZMWE8xQlR4WktmRTlIWGxXazFMZy1SdnFWOHJqVjlrWFRaN0IwbGhZaEZCLTdaYVBmRnlPeU9RN1Z1MTRraDVoMnlPR2ozbndXc9IBuAFBVV95cUxQNVIyNWxTWENRS09LQU93aU93dFB5S1F6NUtrd1ZpaEwwSGJRVDF4aHVWNl9YN3IzMTNoRHliLW9nS3hMeFRKa2xmaFY5Q1V5bU1QQmtNc20yOFBleFlRSFdQWmQycnFicHZMVkhfUkgwTE50LU9NZm04c1NyYnBYLTU2cURpMUZVOVNtN2YwYldBRVBnX1V6UDBmVEJHU1I0RW10aDZpMGRoRTNKRUFTaFpJSzdWbVUx?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Al Jazeera",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T12:58:42Z"
+  },
+  {
+   "title": "Dollar falls as market awaits inflation data, minutes later this week",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Reuters",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T12:54:49Z"
+  },
+  {
+   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+   "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+   "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Latin America",
+   "published": "2026-12-21T12:47:35Z"
+  },
+  {
+   "title": "U.K tells Saudi Arabia its diplomats must respect the law as 2 reportedly flee the country after rape claims",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZERKOTg4X2NNUXlRQkJDRUxWQzlYdEtydlZlMHlsZ3FqQjhTb2lyWkdnWmtoWGZyZlhxcGs4S1VfN0JCeDdsQXAxSU9aZHNpUXhnc1FUWjlyWl9HNFhHZDFGX1hKaXhQcUVZX1dVSDl6czd6ZlYxQUlFSW9KTnVJcEFPa1I1UU1yWlEzb3RGZ0xkbUl4ZGgw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "CBS News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T12:46:05Z"
+  },
+  {
+   "title": "2 polar bears, likely a mother and her cub, came ashore in Iceland. They were killed by police.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kbi1lbEh6bG9oUVVLUzkwc1pOTDdudFNvbHNjQmlEZkF4LVV0WVJTVXJ0QldTbmF1Ri04bDRYQkpjWHVIZWZYLWMzUzAyVWlvZkZpVGZWNUQzaWRJaWhTbGhvVGc0ZVZmQ2VEN1RvM19jWWU5RGhLLXNnbDdwVzg?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "CBS News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T12:32:23Z"
+  },
+  {
+   "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+   "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+   "link": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/92af/live/f0b88850-fd37-11f1-bbf3-2f61110603a9.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T12:31:25Z"
+  },
+  {
+   "title": "ASUS teases new ROG Zephyrus gaming laptops for CES 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlNWUHhnRExNZVJQeE9YVnEwVXdNNG9vMUxjbXhpd3AweHRFTHlicDJmdGxCMVFxdnNjeFExdFJSRTAydERUYi1vQUhpbFlxVmxPeHBzNFlDZTBOOTZBYjZWdFdDWTdrZC1GRFBUNmltMjNVNUl5QzlRZ3Ixa0U4VWpxZG81aFdyWWh6WQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "VideoCardz.com",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T12:27:50Z"
+  },
+  {
+   "title": "Armed Standoffs and Alleged Smears: The Growing Battle Over Corruption in Ukraine",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXVlTXJITFg2NDNLYTd6Yjk1SHJWTkRXLWFXbEFDaHItN0VXMzNDTXdyOVhuLVM1UFJDTVd1aTZiYnVka0U3enVFSnNxRTg4amlwWkpkbmFGR2U0VFJlWFdUREo0blJJN09kaWZmMWQyd25UZkptYndacks2eTlwM3BMTEJWUy1sOGRic1R2R2dxa3VKXzRENXdfa3ZwMjNQQ2JaelBZNnpCa1dzY2NLRF9XMHYzcXRkM3RmQUtHZw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WSJ",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T12:25:59Z"
+  },
+  {
+   "title": "Destiny: Rising Is Shutting Down Less Than Two Years After Launch",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU5ud3lsdVNZdkJUbk5hSWFpNmgxakJpR0k0R1gzdEhGbGVtdVdaMk13WDFRWHVUUmxRUmY2Ukh0NWlpWDVtY29QdVhBNjUzOWk4dVVRN2tDLVZxVi1VRFAzM2RUaGtKc1RpZGFzZVVUODI4ZmRuNzZIb2ZRQ2hvSUxkZGRsS3c4UU43YlNOYkhvclRIWmI3R0k3SnhHeDJh?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "GameSpot",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T12:21:41Z"
+  },
+  {
+   "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmJTUzRqWFFpc0R6ei1sZjAzZHgybXF6YmhrODk4YTBWa2VtLUdwbEhWelZUNm1BS0hfSms4R2Y5X2tFWlB1THF2OVpLTHV4RDg4aldRUEZyMEg1bzllWV93ZWRTU3RrRTVtLUNOZlJlR1lBV1Z4LWJ2ZVNWR2h5SS1UVUN4SjhwZmtPYkc1NFBCTmpfMWpia29TYmUtQk5nSTVwdUl4ZU5vV2VW?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "9to5Mac",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T12:21:00Z"
+  },
+  {
+   "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+   "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2462/live/36c9ec60-fd2b-11f1-92be-130b135e015a.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T12:15:31Z"
+  },
+  {
+   "title": "YouTube TV says that Multiview support is ending on more devices",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamcxNDdxV09tZ1IzNXctMlVtWExNMnN1cmtJRGhEX0M1R0loNGV4czhpVUZicWwwSGV6clplWGt1Z3JlaV9fWGhFdndFZ1pmN3ZaQmNNZW1rcy1KbHJITDE0ci12eElSYVlWSUJhUjl3QmFTN2FZaDF0LU5HbW9sZ3pZZXJSWTU1Uy1lMkxQSzF1Y28?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "9to5Google",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T12:15:00Z"
+  },
+  {
+   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekVGREE3OTVlMkxFZ1RQNlY4OGEzTlR2M0xTMkdSSDEyNFdPN2NaNTR2dlFrVlk2Unh1WGl4T0dLSnFjc3ZOSzNCcmw1dDVTM0V0Zm9NQU1lT0tRMURqM09hb1lUSnhQQWtIaWNLb2R1cEUteUFSb2RRSUxOanRfS3hHQlNrMHJjZENtcjMySThRV3JrUXVJS19iWTQweV8tMWVZWDN2VWhLcXPSAbABQVVfeXFMTUFxZ2wyUm1kdGtPYjIzNFlFbDdWUzVkTDZsVjNCMDR4UXN1UlJJRW4tVEwwbWtZYkJpcjZGdFlSNVNadmk2Ym9JSzhCemtOc1owME9HbGZObXRIdVJlUUZ6aWJMM3ZqdzFLOElSSVhWdURzV2Vfc3NBS1N5N3ZmVGFNNkk0aDhNemFyN3lqUHVQWndaZWFlX05SNUFoaVFka0RMSlBwSUpTLXliTmdYVm8?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Al Jazeera",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T12:14:03Z"
+  },
+  {
+   "title": "Former Metroid Prime devs believe Zelda: Ocarina of Time remake “is a perfect example of what has been lost industry-wide”",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMlloUXpCWHAxTFZ4WmxKbFY5V00yekZCaEwxYTYyWmx3dy1jajVSU25nOEF5X2NiNTQxamxrVXA3YV8yak50NEZfbzQ3bnNRV3dQclJJeW9sQlJ2U1ZwMDAxVFdKX0pzREhmQlVzWnBLSEhCM3RSbDFhcWg2SFczbmNxNTlWVHVOZ2hWQ2FKQW02eE1qbGJnRWpUQlhTaF95cXN0dGZHWFhNNFJlNmdBeHNnZ2VoTVh6Nl9SakxRdGkwb2xiZ2tfa05tOUJ6VV84RGZQbnRJTGxiSjliVEJWT3JGUDB6VjBCa3lJTmlzWQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "My Nintendo News",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T12:09:30Z"
+  },
+  {
+   "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Bloomberg.com",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T12:06:21Z"
+  },
+  {
+   "title": "When we look at AI all we see is ourselves",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcFEzM1FURTZSWUlwenQ1S2UxT0ZIQU56aDEwSEJfNTRpQVNlNFNrSU92X3JIMlp2SVFjRDdpRkYyeXdUR216bzJ2eDNLRi1ab1FfN2NZWEEwVl9EVFhYcXY1dHdvVzQ3N1JWZzdHTjVKNlYtdFdiOUFrdzB6LWRFMGYtVlc4R0YyMkMw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Verge",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T12:00:00Z"
+  },
+  {
+   "title": "Donkey Kong '94's Long-Awaited Game Boy Color Fan Remaster Arrives This Christmas",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWozMzM1X3RyWHFDb0Y4eHp0LVdUek5aMHVsdDZqX2h4Q2NFaW9DOGY1SklYQkw4bFpPc2dGR01qNFlQLU15SzdSTTFiQ2l0dHhhWkFkaDYzSy03ckx5dExmYkM5WmpXZEdOdC1IZENmR1QxOEEwbFN5YUJzd0FRVTRUd1dnN2U2aG1Gaml2eEpXQkMyYUphT2hiZ2ZDaWI3TC02d3VmQThoZE5XZWQ3aC1FeFEyTmpTQTl0UGtjSQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Time Extension",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T12:00:00Z"
+  },
+  {
+   "title": "GTA 6 PC Port Vodka 0.9.0 Improves Frame Pacing & Reduces Stutters",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObnhtX2J5Mmp3cVduaDA1SXItbXBsdXpKYWdzeFROOVRVVmV2aWZQUlNkTWFBdnVzSW9FcVktY3Flc2NmcmhqYUJIcnpKYVBnd1h4Y0VydEtHd0dhRFFBZ0ppOTRhTWU5U2RNYmQ4UFBadlljcWsxNXplYUN5ZW0wY0VEMm9DOWhsa251WGE3LU82b2ZFalZhTUxNcVdNWDNpME9XSTMxZkZpYWVpMUE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "DSOGaming",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T11:48:10Z"
+  },
+  {
+   "title": "The Mighty Dollar Will Dent Corporate Profits",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY3I3TmFfVFZHOWlqeHk0Si01QUlpTFM4c01oc0JCTlZheEI3TlRRRDlWMXltQ18wUTdYTUc4dG9SVDM1Z3doLXpFVU1nQmNUNGp4RE8ta0l1SDRwZExNZERHQWluZTNUbDd5a0Z3R05oQzVSNTgwb0ROWlNTRE5hQTBEUUhoVUFZU1lTaXhlWUFTZ0k?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WSJ",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T11:41:00Z"
+  },
+  {
+   "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOV9EWFJUZVJqZXl6RU1hU011TzdEdDV3M01NLUNjV2VqR1l1Ry11dERLN055VUt4TjdYX2x3V3JudHdwU0dybzlsMkNCdlRaM29JWFNjckFUWUI1RXJ3X3BaTXVpdU1NdWRUYVZyMTFSTHplaFRwLW5YSUVUMGRSZ2dYQ0s1bGFNOFlybnZtaDBLX243SEI3dk9HekxsWm5aa3ludFd4N3hIX0RKSnfSAbMBQVVfeXFMTXpfX3o2T1NPajBSdFJiLVdtU1pOY19RMnhUaUNid1RFa2ZOT1EyUFRQN3FQcTNoNFhEYmxaRjY5dTBZNU5GT2tQZGZfN2huVXlVRnpaa3A3emJ5TzNNbUMyQVJTYU11Q0JsWXlyZHlsMkxEYWE5N0hsUV9mTlVkVURZTi1GYkd2RUVUMk9qV1Fmd19CWUJzRGNuRjRPLVl4QVJzbkpmcTdNY0xlcVctVlpaUmc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Al Jazeera",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T11:30:22Z"
+  },
+  {
+   "title": "AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2hPbGNoWVJFRXpmUjJabzlhYjZ2dlFqNncxdGtId0tJTmpZY0JOeDM5eGVJb0pMYlFZUVM5aVFNWEh4akRlSS1pazdRSTR1Qm4xNWF3VElQRG5kaGF1QVNuOGpUSW45Wm93bGNPZW8zWnAzQ1JtcHd5SzEtMHRpTS1ydlRFQy1sdDZ6b3ExMExGcS01LW1zYzhnRUExakpodk1QRF9BakZTdjcxajdBVjA0cG1rLXZQZ0N4a1Z2ejUwUVQ1?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Bloomberg.com",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T11:30:13Z"
+  },
+  {
+   "title": "French FM ‘symbolically’ enters Gaza, becoming 1st foreign minister to do so since Oct. 7",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYkUxcF9YQzdFNm9XUEwzTXVtVlRLTGlXSFFiTEtFRE5LVTZPb1pGZXZhQmVid2hIYUJZNEI5NDFPNXBQRUFERFVDYll1R3VRSUI1YUl2Z3RCdGYtcTNwSllqSDRSSHkxQ3VzRURHV3YtakhvVFljcTczUGhHQnJfaFFubU0xai00R0FpYjJUdXdOTmxUZDY5NkNTcFIyQkN5ckR2b0JYWjhheVB1bm1veXhpQjc3RUnSAbwBQVVfeXFMTnVsRTlFNTlqOUJmQnFzellyNTBqNk5yTkFNZzFsS3k3blZxLVNpOVJsTXlUWFp1bGxBMzA1LW94M0ZkUGd0R2ZWVk1oNUhXRzh3dGFyYTE0TjVmVExMcTB4ZE54djlXZ3JaaUdRZGZzNE9ueTRXdU1vcmkyNkZwMGlBQ2Vjd01wQWpJRXlKenBRQ3h6S1hNZGZveS1NX1JKeDR1V25rSjU1YTVXVlBBWjZSejVfbHBvNWxUZng?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Times of Israel",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T11:29:09Z"
+  },
+  {
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Reuters",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T11:24:40Z"
+  },
+  {
+   "title": "WHO Probes Unexplained Spread of Deadly MERS Virus in China",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQblg5eDNHLXpTRFNSejVYOVdOMl8yTXl6anJmY0RRaGd4MktNY0M4QWZFXzhPYkQ1N1VaODgwSGh0UjhULTVTU1U1Uk9EMWwyVTBpVmNrNnVvZ0pKeGFEaUxKTDdkRHJJLS03b0MtX1JXVUNENmp1aGtDWDlHN0dYUXpiei1hczdMUWtUa0J2SXNTUUFlMFpfTlVVU0pVMVMzWDhlRXBRYXlPVUp3RXBSYTZjRUV3cTlxY1JiV2gwZnR4TGM?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Bloomberg.com",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T11:16:42Z"
+  },
+  {
+   "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Space",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T11:12:28Z"
+  },
+  {
+   "title": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkpZUzFIeFdVbWJsd21MZ1JJWEFJQXQ5SFA0SFhnTXB1Mi1WdjFRb05GUW9FeFpucDZqZUNISk9GNkJmWEZYelZtLWNBbmM1Tndsclk2WGxWNXZZLWMyZWpsaVIyakdCUTE5UDdWWGF4NGdPSXFkdE5DbHJrU0YtU0VCcE8zX29vWF9XS1UzUUYzTmw3TmFaNTZmR0xSa2RyQU5kSV8xUDlvcjVTZUxwa2hTYXBHbEFLekE3YVYzS3BjU1U?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Pure Xbox",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T11:05:41Z"
+  },
+  {
+   "title": "Theatre project shines the spotlight on ageism",
+   "summary": "Project seeks people of different ages to challenge ageism in a show at Coventry’s Belgrade Theatre.",
+   "link": "https://www.bbc.co.uk/news/articles/cq0kk4r81jnmo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8c1f/live/afba7b00-fd24-11f1-857b-116d6e26972c.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T11:05:29Z"
+  },
+  {
+   "title": "Pope Leo XIV presses Vatican to show transparency and help abuse survivors heal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalRERFZKRnNyS1RHdzRIMFdpUXg1bEh3ZEJMMEtoYXpWRFhJVll4b2RpeWhtZkhSeG5QVEJHLU52M194ODZ4ekdlRWtfWjZIeDZoODdWYmJEb1ZCaGhYS1NLd2h6Yk53bkxrWThuMDRFdGdmLXJ5bHRjRzJEU2Q3Qm1LM3FCNmZrYXg1TzBxX1ZMcXdBQklHOFhvZ3FMVzJJWFHSAacBQVVfeXFMTkJXV3VsV3dybTVLSm90a3FKdGZHYy12Vkk1V0pPRDlMcmIzNXFXMFhxR3JtVFNoRkVzSFN2bkY3T0FuRDdMbllKZ0tDOTlxY2huTU9DLW1BRzBPb21SM18tcFdpaklDREFIb184UHh1SlZCUHZTOXA3aHFmNWdWUE9WQkZmVGh1REJQMUxXNFRXTkdaM3kyWk9NNnVpRGctSDNpWm1lMnM?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "ABC News - Breaking News, Latest News and Videos",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T11:05:15Z"
+  },
+  {
+   "title": "ASRA NOMANI: How Anthropic sparked a backlash 'topple their empire' by cuffing Claude customers",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFRRYmNjeGpJcWpVUDlnbUgzMWZyNUl5amVPclZsMHlPc2I0V2hNNWtDWmJtUWRvQ2R0NmhYU19lOWdtdFFjRjlFOGRtc1J1ZGJLOXZ5TEVuZVhEVk8zVjNBR2tOX1VvdS12d0xoNTdkTFZwaDZ0eTFHNGxWVHdHZ2c4RGg4NTFWX2VSMzlfdlhJUDE0aEYzVjV4WXAxTFlfTmtrMU1JVdIBrAFBVV95cUxON3B4dDlSbmszV1dSVC1tejNNaVFNS1BCVXNnY0FXR2RiRkVOTUFwUmJMSXVobEVfblRjUkgxOUZ4U3BCX0NNcmNCSkJ1TXl0QW0wZG40OXJSdFNWY3hfY19TU0pyRXNFUUpqZ282N3lmSDhZT2V5RkY4eEVKV1ZqVC11dENHdzdfTjh3WmdjWDJQVGpaRUxwOFBRTnNUaWpaX0lsLXp2TnZ4dHc4?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T11:00:30Z"
+  },
+  {
+   "title": "No seat, no tip: Woman gets 'side eye' over $8 iced coffee, reigniting tipping debate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUZaTVFXSFZJOVhicExSZUpkbDhwZTZjVkJ3M3FldnMxZWsxOHVtYnF4dmJUV0JhaEh1QVlidHVLdkpBUW1sM1dkRGxyM182MFJETS1jQ1ZCNlpHNEhGR0pRRzhjLW1USE15anh5eGE2clNXeHIxM0k3OTRPdm4yR3RhbzRPcTYwX2hsQXZMeTRTRzNhbnpIT2t3ZmVlV3I4Y19jZFdPYTJWaGl1bFBQb3RPX1jSAboBQVVfeXFMUGppWGNNRTFiYWJab0lhbFU1RGdmSVZNM05zZXloR1M5b3F5OVVPbHd5OW1XYzBkcHhSamg0cDN4OVlITzRMeTBHYXlWNHVoWXQxa2VDM2RVZjVVYmFlQms5Z1FGWXNNcW9yaXJiWThhSnR3VU1lbmx0Ukx3QUpEamFROFZPdzFkRDlZbEpib215UzRVc3RKWUFFX2xUWlE0SDlBbzVSLXhHS0hiaVIwdzYzcVBBREJackln?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T11:00:28Z"
+  },
+  {
+   "title": "Norovirus is here for the holidays. Here’s how to avoid it — and what to do if you get sick",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFJHOTJVdEhLRjNvM0tEeUsxREJ0Q0NzRUFvMk1qWi1vYThQU0tiUGt4bkc2S0Vid1hOM0dKRkx6SUN5aHAzWnc3ZjVkVm9aLWxWQWc4SlV6WERyWjd4cjdXLWJfZG1GR0N4REo3WnV4LXM5ZTVNNms0WjBQRi02VA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "CNN",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T11:00:20Z"
+  },
+  {
+   "title": "I’ve Started Gagging When I So Much as Brush My Teeth. You Can Imagine How This Has Also Become a Problem in Bed.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTHEwZV9DS3UtTEFOWV9ENFRXWTkzSnUtQWlwY0hWMnFxUGdqOEtvb3RLOWtrd0xIeDRSa0hyV3VKSmctWHlPdjlCWW9FMDU1R3NReUN1TnBfaW1SZVVxUU5mWU1IVkhzMFpuTFdNVnNpTWJZY3VvaExCN2w3dXlIc3YyRQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Slate",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T11:00:00Z"
+  },
+  {
+   "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXI3SzNoanBqdXBSem5vR0Rtb0ZJaHdyOWtIcmZxNmFCV21mWVNEUTFnaFItejBQX1hjOHhVTnFlbWlfODNKWW9Zd29DcUJGd0xWWTZGZS01VkN1N0hCalhUWi1memRsZVlQYVdiUFpCZThENmdweDFBYWZMSjkxTWNGZ0xFenNzd3Z30gGQAUFVX3lxTE9ZNFpqc0d0UVI1YmtpZ3c0V0k0TFQxVGpYNE4yQy1MRDE2YVI2OGF6YWFHeWtKeXp1U3hRaVdZM19LMDEzcE5QdWVLS2RQLWRQRnU1a056Z2xxYkN2Q1U0bmZ4SG9UX2lSX28zMzRaYlFzNjZteUdRNjJxY09KdUNDb0FLY01aZFdNVllBejd0eg?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "CNBC",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T10:55:35Z"
+  },
+  {
+   "title": "South East Water shareholders exploring possible sale",
+   "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+   "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T10:50:14Z"
+  },
+  {
+   "title": "Behind the Curtain: How to spread American wealth",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95Mkx5dnA3VmNVZ05Wa1Y2bjVZOTctRmczQzgwVkhzTGxwOV9yR3k1cDhSd2FZaWxySHNhZ1VkUWMwaFVURWJxakRDUDl4OFZBUUN4d0VIWHRIZDFhdFRXeXhPeldnY1R0Wm5KXzlsVzJmeXJ4eVNj?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Axios",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T10:49:32Z"
+  },
+  {
+   "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkp2b2QzQXlaZ2ZiSUJwY0dpZ0puUVVjWHBiUkRMcWQyRUs1d1MzcEVUMXZ1ZmxlRm5Ld3VUWWJDSS0wUllPOFFCZG4wWDhiVFpJR2JNclF4ZmZfX1Jqa1NBZ1M0VU5sVTFib0tCMmtXWWFiVWRRaXdoSDRVaVF2YTlXUzl0Z1lPNWp2b0NjcUN6VzMteFA5dUFxNzREVWRQbXR5WWtuVGQ4NFNmbGFzSdIBtgFBVV95cUxQMm1FcVdlRktwSUdMeEtJWHNKOEd4bWVNcU5qcVJ0a2RMVlp2amdyR2lkNU5kUjNYNDhuRkU2d21yQmpPdXh5OXdmVG1oWEhHdUU2LXpnOGVZdVFKS3hLdG9nNHk4WTczUHc5VVFOVm10cTEyaUF4LWdsR3h4c1JsVkVVemZ4QVp3eVJFci1Wc1RzWGw4NGs0YWFZZGJMY2hmN1NQTnZRRmVNdWx5T2hwLWtGazRsZw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Al Jazeera",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T10:46:20Z"
+  },
+  {
+   "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+   "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+   "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/10c5/live/49173460-fd29-11f1-92be-130b135e015a.png",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Middle East",
+   "published": "2026-12-21T10:43:28Z"
+  },
+  {
+   "title": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczN4SDJjM2RiSTBROUJEX0U0UklDNGt5aUwxVmhtV3VxcVlSbWNzMFRUNVU5bGVTVlc1SWI0aUNTLTFVVERaSHFlaENBeE9OcC1oOHVNd1N5aWRFSWFCczVmRzRVRHNuMTRsR2xuLVhSMElEMjhmUWRWY2RweVYxU2kxZzctN1czQVdhbnVnSlFSc2wy?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Business Insider",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T10:36:00Z"
+  },
+  {
+   "title": "Popular protein bars pulled nationwide over choking, dental risks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQek9BUEQycVBjWXNrSzc1OGFyN1VBR0hSRHdlNDN6U01QUGVHdkx5RHdDeFJBS2lWbTlZQktiTEtkbGl2dENKa2xFRzl2eldLdzlTT2dEc2lDMFBQbHpQdUNvYTZ6RHJOdXVzQkNvbkV2QlVpMjIyY3hheERSelRxZU13c2hSOXRRZVdicXBHVFjSAZYBQVVfeXFMTkgyaFVDMU9HdGJZMkpoN1ZBcEt6RGpXQ284TTRsbEc4bGRkakZLektISmhaUXI4VnV0UXl2RmhFMWJRajVLU003ZDhFUG5oazJYS1M3MFowRHMycDBkVFVudmI4UFZQRUxGY21GSlN0R0tBVU92b09NUnVRZ0JMUkExWkNrY1U0ZE5ZckZWUFJTTFQ2SzZn?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "FOX 8 News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T10:33:45Z"
+  },
+  {
+   "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqN2pUaWtkcjNEc2tiMURIWEVkTjlBVWUwSV9SVERUd1dxdkxGU3VaeG51SU5YTEh5YzZhWmpOTnVicjNMXzlZZEYySEZNS0tGbEotaFY4ZEhiaW8taWNPMmNrTW5qc0dkQWctcVZ4aTFEWGM0WENtc0NTYw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "IGN",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T10:30:47Z"
+  },
+  {
+   "title": "The Top-Secret Demands of Kool-Aid Man and Other Corporate Mascots",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNi1UQ19HTDVQb3E0Q3NtTXVYd3JSTTRCenF5bllvbEo3dzR5RThJMVdjQU1ZZXpQMzdKTkhaMGFBSHFieDF3Q1FSb1VlLXBubnlMNF9mUXpBMWRNUy03dVZNR0FmWHFNbXd0OERrVkFCZnplTEJPcDR2amw3OWl0UXRvZ1Z6RWNzamVDQktKUGYxN2tVY0tZTg?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WSJ",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T10:30:00Z"
+  },
+  {
+   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3E4LTN5eWxTdzZHeVcyOHJwWHVPbkEzMjhOX24tVUpPMDR5M1M3RHdDRnREVElzYVFIZDdyQnhpa0ttX1ZvcTJ2TzBHN1RmdUtPQTR0RW0zcm15X094TjVIdlNlZmlmdk9TeUJ5S19FZEpERGx4NkRQZHlFSV80Y3RUMDlaaXE5czVBYVZn?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T10:10:49Z"
+  },
+  {
+   "title": "Sunrise vigil remembers trees felled by developers",
+   "summary": "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3923/live/9b765b20-fd1d-11f1-857b-116d6e26972c.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T10:10:25Z"
+  },
+  {
+   "title": "Some adults may need more measles protection as the virus spreads",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYVU1aSGp1NFkzb0FtYjRaekduTDl4VUhLT0g5eURIYjhHYmM1Smo2aFVFRDNCZWYyQVVuQVpyZG5SWVB3bHZxLWdrclV3LXdlOFJLYTJDUFVkWkFlSllDQmw5ancwbXZZUzdaVnVVbl9UMUdHLUE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Axios",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T10:05:42Z"
+  },
+  {
+   "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXNmbExlOW1ORkFydy1hYW85YW56Wk5aUlRMX1A1MnhWMFU3OUZQMTlicFc3dTNUS3haakVDalU1OXBHWDBwWjJFT184Y3hlcWltQV83ZjduWXBOdHhvQ2tHMmQzLXgzbEUzSWtYMEJBTDBETTJPejBpamFoSXFCOHBtcUhwZFR4OU43cUJZSW51WUlJWjRZV19hUQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T10:01:18Z"
+  },
+  {
+   "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGQ2azc2c3dOa1ZjTl9PeVVzT2dPajBERkpOcVFNNFhWWWwwS1VXLVlwQlQweHFGZk9kSWJYdk1YOGRsR3Vma3BRVnVmMzNBUkY1aDhLUUl0UWJfdE1scDVfTWtLTWdITFF0dDc2dVFMQUdXaFRpS0c4aFRtbm5qckI4djVSOU5ObDlScS1wRUdBZXc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T10:00:36Z"
+  },
+  {
+   "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSG5ZVzMtUWQ3akJBd21BU0FNTlBKYW1KLXA5X2NnN3lnbk1kblBCcW9wZzNqMnFYZE1KVFplMGRaR0dQZU8tOGFVYzdRbDl5OVZMWXVxb0FsTUpfQlhQb0VkcG1tM1ZqdEVBb19RNDZGMVVMZWRoVzk0SFE1Wm1zM0U3bXVRUQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T10:00:21Z"
+  },
+  {
+   "title": "What If Dark Matter Doesn’t Actually Exist?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0N3aExWbzYyWUg3Vm83Ym1zRlNoNFNsY2dfUWVuaGJIeVpiNlUyamhkZHIwal96N1VTbTlONnhEdDllSE5Jc2ZDeGpnVDVybjZWbEszZzVKMzcwRkxDM1NoT0NXS25iREhjUm5NZXUtU1I1aEc0WHk2OEFTSkIwU2Q1NjFPN0lXc3U3ajdn?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T10:00:21Z"
+  },
+  {
+   "title": "Insider diagnoses key culprits as iconic blue state restaurants shutter at alarming rate: 'Death by 1000 cuts'",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVXUtZWsyTk5mRUdxWXV4WE5DNHVTc08tTXJ6M3c5SEdTVzJxdzByeWlKdzN6MXVrU1ZzLVNVSkYzajhGYkFJbFliaTBxZkJ1M3B6ZkpQVnZDbG14U0xKTW45ZEFlWjBrMmJGdy04ZHBmLVBqZEVRWUVEdzJza3I2T0ZtNmJ5SnhtOUxEQWpfUjg2dkFxSGxycURScGgwSVl2MHl2WjA3d1ZzNUdQeGRVQTRwQkg4WXJCT1k2YmtoUWpaTXdnNmxoY0dCWdIB0AFBVV95cUxPS2pIVTg1U2ZaXzVZcEloTGc2M0ltWlJhNkJURWotQ0M1VFhFVXlpYXNRbjBKNnRFNDVwaUlZNVdJUFBDSTFQVkN5Ykl3NDg0R3VzWE5XMnNRVmk3NzBtQjJxTDd4YjRHVWVvTlZxZW1CbGdVUGNoZVFmR2ZaNEY1Q18zQU5XWllFLTQzVzdSekliSEtRcjlDbEltWjd4ZXdZaXR6OEJjWGZnVzhoRVdReTJtLXdsM180amJVd1RIZ3RUYmd3TmltZ0tyNmRPc3VV?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T10:00:08Z"
+  },
+  {
+   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc01Db2FIaFltSDM3WFppSktEbVJycER3Q0hiNnFJU3FfbGloTXpscndxcll0TWVmOFRoSjRVTDV4MjB2MmtPVHJURERXWk5IY3JvNlpNTzY0c283TldpQU5yMXJzUlJ0cWRBY29HNTBrMHh5Y2JkeWF0YWdPcXpvSzhUM2k?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "NPR",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T10:00:00Z"
+  },
+  {
+   "title": "New Xbox Elite Controller will get customizable faceplates, official renders here",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ1FwSVoyR0ZXdzBmY28wcjcyajJ2VlJMaUFESjZWRlk0bHo2ZFY5bDlDQjQteWdMM25Lc2ZHOTA3LUtOMEdrRVJ3aDh6X1B3QzVNN1F6cUhlaHVvQk5BQndiaklDR1pTem4yTDRfclNqRjFrZENYSVZRMTFhYnJfSjh3ZlJSMFlCZ1l2THdlbkdEZWpOOGwzbXpZUU5yZVMtaGhhck03RVBhTFR2ZnhIQ0pNV1c5bHgwRGRMMU9UQXRTSktEYlg1NExYbl9tdHhlb012bUNveEM3UHJxR0hDM1hnamU1QQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Windows Central",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T10:00:00Z"
+  },
+  {
+   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Europe",
+   "published": "2026-12-21T09:41:29Z"
+  },
+  {
+   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+   "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Middle East",
+   "published": "2026-12-21T09:28:34Z"
+  },
+  {
+   "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Yahoo Finance",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T09:23:54Z"
+  },
+  {
+   "title": "Ukraine regains another 100 sq km on east front, senior commander says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0UzOGhrRzY4UDQ1UXg5Y0hkcWdfbmZ5YTVsdXNVdUhlWGhRNkw3LTVJOU13TEpmek5LLTVnYkZlclNfazJfejFtNHJ3UUtUQlE5d2w1a3lCWk5QVUVGVzk5Vkt2R2tjZTVCV1NKd29qV2RELTN0bW1iMTllZGNvWi1pRnhrNVl6TEdsczRYTTBwQ0lUbDF0QUlUX20waTVlU1c1Z2R2SjRfMXdrQXFzQ0M1X2N4a0FIOGtBZnhEbi00SFBTNVB6MQ?oc=5",
    "image": "",
    "source": "Google News",
    "publisher": "Reuters",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T12:32:25Z"
+   "published": "2026-12-21T09:19:41Z"
+  },
+  {
+   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+   "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Africa",
+   "published": "2026-12-21T09:18:33Z"
+  },
+  {
+   "title": "Drones Target Stavropol and North Ossetia as Moscow Acknowledges Ballistic Missile Threat",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeXhWMFVoekJuaDRuUDliQ2tEXy15c2VCUEdQczFPcmpQZGRGRTgxbFROd3RGcF9KWERfcXhBN0h1NktHc2lVV09hOUNSV3Q1S0U5NnRSS240MDdqM1QzeXZjZW9xbHBrNGs3YXpIbWYxNDZnVk9ZSWdjclZCay1YTnBFV184bEU1WXJRa3pVQy1LZ3d0SmIxeTYxU1FPeUQzX21KY0tLcTN5LXp6bk9WMV9Ca0FnRG5vY0wwZ1RzZUdZZw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Moscow Times",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T09:16:42Z"
+  },
+  {
+   "title": "Samsung wants Galaxy owners who keep phones for 3+ years to look forward to their next one",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY3JHYXFZOXAtdm1xNGN5YWhIdHhpZjA5bmRzSzVZMDY2WjJ2TTZuUU5xZ3dBdzNWN0dzSVNFaDgyVVlQeW00dzdaTExmWVpJMU0tNmN3UHljX3dhTmJNQjBmYlNfc29xV3EzSlprOGJaMXVGODNOczkzZlNkNTgyeDB5LTZOV0JLaTROVEVSMA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Android Authority",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T09:11:00Z"
+  },
+  {
+   "title": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
+   "summary": "Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewwln090q5o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8ac7/live/e5c44880-fcf1-11f1-b462-6bbda1ac84cb.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Asia",
+   "published": "2026-12-21T09:00:45Z"
+  },
+  {
+   "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "CNN",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T09:00:21Z"
+  },
+  {
+   "title": "This Galaxy S27 model is already stealing the spotlight before launch",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3hLU1ctVkxjamFDUHpVZ1RYaDVGUTY1NzhFTEJHeE41ZHlyV1pRQW8yeFBGUGtJNjFxblp6c1NvUGoxU3lOZGh5VENwTXd0REg4OHhBWDFQRjNSUEVzMWNLMjdfNFQ0azVoMnJqcWtGaUVMaDdud3IyWWdwLU80cnFoOHNqOHNoSWNBVTEtR0NwT05NQ2c0OE44WE1jcENWQ0NQWkUzbDhQeXN0UVlZ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "PhoneArena",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T08:56:14Z"
+  },
+  {
+   "title": "Asian stocks climb as Taiwan, South Korea lead gains; India slips",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZnZ1Q0FDNV9uNy02WjZZZ3lpZktXdzlUUEZjNS1KUTAxc2ZQVFpNOVZDRmZxTUsyT0xYZTQ3amh0X0QycGtrTTlKQmJaVFhKbXNVYlZ3SFdqUWRXZ2UwWklTQ1NTUVpHZU0tM29nT01YZl9YVHNPUVFXekh4cTVvMDBFV0Z2SHprNEVkcVVjY09DYWNZUXpIWEtkY045cmFDTHdvX2E0LTZHT0lVaS1FVDJVRXVGZFR1Wk1NbzJjRjc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Investing.com",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T08:46:21Z"
+  },
+  {
+   "title": "Google makes cloud-based vibe coding free, even with your computer switched off",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb0VXOUdGZnEydmhEWnV6Y25oT2o2SWgyaUJfd1psT1lQNXJadHM4UTZOc1c4ZFpsa2o3YXl4ZXhVOGVua2RtbUhrSmxVOTctRFhKM3lsa0FlRmFsTldoTUMxNU9LckZhWFFjSkdpTmZfYWE1aHN0U1ZjWE9iX2lMV1FFMnQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Digital Trends",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T08:43:25Z"
+  },
+  {
+   "title": "SLS Stock Jumps Overnight — China Partner Reportedly Advances Cancer Vaccine Toward Potential Regulatory Filing",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTVdpTlVMUkoxU2R5eHlwS3FNbGFPajJQSDFYMkxGQkxRVnZKZmNOaHBsaVpCd0pHSUdxWXNhYUFwVFItZl9DeHVmZ3NBS3J2dlFETDBtWUtkdF9pM2ZEZDA5cVBTMThNX1A5UnVUMTdOZUlnSTN2OW1FUjRvM0l5eERGUWFqUWpoUm1CY3M2bFBlX3FZeDdR?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Yahoo Finance",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T08:22:46Z"
+  },
+  {
+   "title": "UK navy probing Australian comics' tracking device on aircraft carrier",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNVlpWnBnOVo2Wmdham9MYzNMMWd5dW5oUVRCSER0TlZNZmZZQi1XRGl0UFVKZnJ0cVd5S25qTEd0V3VveGU1eHpYRWxKRDBveE55UkJUMTBLc0U2cjg3d3NCaklMTUFYUVYxVWF0X3JzMkhjdjFqNThBVmNINmI3NW5VNmRCcHFDZHhYUTBfcDJJYnNVNFhTSERpUXlhaDZpMkNYWHh6cllEVjJ6amhjM2ZCYndtNmJEeWhSSFhrc2lLMEVp?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Euronews.com",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T07:56:15Z"
+  },
+  {
+   "title": "A New Study Found These 3 Foods Most Effective for Constipation—Here’s How to Keep Them on Hand",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTB6TDJaaDBZOTlWWjMxVDJ3MkRGZ2RJcWRfZVQ2VENpT0daR3BBRlNrbU5ic28xakhydGxITTV0a2xGV2dfUHg1X0wtSmx0ejhPbnp0dkpTNkU1Skg5eXJtNXVLaEUzdWNQWFUxYlYyTHdCUE5Hb2VBSlNjbWZxeg?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "EatingWell",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T07:30:00Z"
+  },
+  {
+   "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTNxRGJGdW9UMHZma1d5ODZLeVRpTVNsLWpGak9ZQjI0RDkwS3RVREtzaXdfVTMtSFV0dFk4ZDRpY2E5WXBjdmVaUThTdThlN3gwRTN2V3NxbHYwOXpUT2p6Qzc5clFONm9ZeFBZM3duZFVSbUFkLXAya2tfTF94UkMxVi1OOFotNzVSZzkxcnhFUDJzTEI3U2RLV1dFVXVnZHhFN0J5VllYeG1IeHFMTENBSUJOa1NuRGpyc1pKMFVLWWptZmp1c2xpY3ZyeWFiLW5aeVF3?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Reuters",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T07:27:43Z"
+  },
+  {
+   "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+   "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Asia",
+   "published": "2026-12-21T07:25:04Z"
+  },
+  {
+   "title": "Novartis Autoimmune Disease Drug Misses Key Goal in Late-Stage Trial",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlhKS0hUUXRHTVdQYkRsUFU0MnlVeTVLS2ZhcDBZaXRsc3g1ZVFXSng4M1JQSW9oZXhncW9IWGN6Zk1NS0RIWGhfU1hiY3JhcFVUWWVUWFFraGZBLXY3ZXQ0YzcxUERCMVltNjRxbkdscVBwdEdxa3ZsZ2NESkhOUXkyRFFUVS0wa0pFR3d5TFVKYXVrMGZsS3dHQ0l1TTN6Q1hiQkUxUWhUZnhEWUs5VQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WSJ",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T07:16:00Z"
+  },
+  {
+   "title": "'It is possible to get out' of cocaine addiction at a young age",
+   "summary": "Callum's cocaine addiction began when he was 16 years old.",
+   "link": "https://www.bbc.co.uk/news/videos/cvrlgggw7wnlo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0604/live/11efaec0-fad3-11f1-a72f-8fcc7bf921f8.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T06:52:47Z"
+  },
+  {
+   "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
+   "summary": "The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.",
+   "link": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6ed4/live/0687ac70-fd28-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T06:31:12Z"
+  },
+  {
+   "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+   "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+   "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T06:24:40Z"
+  },
+  {
+   "title": "Beavers return to Castle Howard estate",
+   "summary": "The mother and three kits have been transported from Scotland.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3f34/live/ad8bdd60-fd33-11f1-bbf3-2f61110603a9.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T06:20:50Z"
+  },
+  {
+   "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+   "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+   "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Africa",
+   "published": "2026-12-21T06:10:07Z"
+  },
+  {
+   "title": "Could David Lisnard derail Le Pen's path to power — and preserve French support for Ukraine?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDdiYVVicDRDSDdDczIzaGdES1VKVnhXaTl0WXRxaXdMSk1oN0FraVplMFNEaVI5akd4ZGdMSmtoU09WRzFDT25EWW5wNG1VWnBNR0UxOVRnZTlGdzc1d0lueDJEVEd0V2cyNXF4cEZsME9TNmVRQXVjMzJicy1oMzA5VGNNYlVNQVhiaEo5dEJnZzh4Ri1GeDcwMkU0QllfaDBXanQ0ZXVPbFVOUkVFbkZnczlPVU1J?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Kyiv Independent",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T06:09:32Z"
+  },
+  {
+   "title": "Something Strange Happened Between The Sun And Earth in 1999. We May Finally Know Why.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNW5FTjB1a2dnNHRFTldoVnFDSmlOWkZhZHZhZnlIejU4eDgxZzVkYVlZemVCeWFFS2ZFVkUyQTBiN20tbWJRX0JIaHJDVHNCV05JWVptNHE1UEJ5VE90OXBRcnVVWm9yNjVSbGp5My1QcEpiclM1SUx5OWd5elNQcDRyV1h6QVJCX1hYSUNkOTRaOENqbDV2b1Q2Qm9jSVJ6M282czhJVEhLTFNBVDZQeFZPWQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "ScienceAlert",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T06:00:13Z"
+  },
+  {
+   "title": "Controversial park homes fee could be scrapped",
+   "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+   "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5457/live/63e953c0-fb05-11f1-a65e-c357c97eeb8b.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T05:59:06Z"
+  },
+  {
+   "title": "Hundreds given free meals at Christmas event",
+   "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
+   "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1749/live/53f31ec0-fd02-11f1-85ee-15987bddf0b9.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T05:49:49Z"
+  },
+  {
+   "title": "Watch: A look back at Frankie Valli's life and biggest hits",
+   "summary": "The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.",
+   "link": "https://www.bbc.co.uk/news/videos/c9144zv6ej3xo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3de0/live/9f777560-fd3b-11f1-bbf3-2f61110603a9.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-21T05:41:56Z"
+  },
+  {
+   "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVROc0JkTk9STWdXSzh2cDQtZU8yUnN5dDQ2U0N6MzN2UFdIdS1VMFNGTFhER21nYWdGNzFTOFlqSkhGYzhMZW5YcTE1YTFKT0kybjU3dmZLbXYtbTR1RnpnT25zWU8xUzRzQ3h3OU92UTI3ek11NFEzcUVNc1pMUEhoZk5hbjN2d2otakY2aExGSXVmUExFMnhUZHVsQmdGX3fSAacBQVVfeXFMTXdkTWhsTlljUkd6dFRWSGc3bHVjdGI5ZWZZTjBYbWE4WVBqYTV2U05tVTNxZnBrUDIyMEszZ2Z3d2FOaW1xLXQtaFdvZUlseHRhbDJEZkUtUnZnbW1qb1hwRE1DRlBwbGlCZUJiWnJTRUdFNVJyTUpEaDdTTzlGSng0NUo1eDJDLW1JUlZHaEE0dG05WEtCS3FTTUhyZGdOQjB5OVZzekk?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Al Jazeera",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T05:36:20Z"
+  },
+  {
+   "title": "The Best Wargames To Buy On The Steam Winter Sale 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGtoNkZucm1Ic3N1NUZJNXUtaDkyb1l0T3d6OS0zbGhzNmhIRWpTRnItM2V3RUNWYVV1c3pnbVNlT016eWRKSlB5TW1VbTZhenNvQm5DS2QtLU9nMnpUeUhSYnRMbjdwYjZjbFhKV0QzX2d0TW00NjIzb28xdGZvblNrSXhnWThLeEpXRktxSTByQ25yT3VJTlNBcG5qOHJKYnY0?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Strategy and Wargaming",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T05:31:34Z"
+  },
+  {
+   "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+   "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0d87/live/ababbb40-fcfd-11f1-bfa4-a3e75a566854.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Africa",
+   "published": "2026-12-21T05:29:11Z"
+  },
+  {
+   "title": "Baby Spring Mix recalled in multiple states over possible listeria contamination",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZjc2ZmY1bjRnenRuMkhNejlrc2hBbnl2ZFhob085V3dPSDZWN3IxRmNjU3NVSWdTRk1vdHFFWkt2bXljRHJzeG5wcTdQNjRUM19wRVRPMVNPUmMxZ3lDYnlYUU93cEFlZm9ocXJ4WU4yWmd3bk5xTzQ4QWw1Nk1kQ0RPV21jT0dzQ1ZidTd3ZVpfS2k5Y1pV0gGcAUFVX3lxTFBCS3djVHBtMmNNT1pCM01GbHdwejB3NTNUWG42UTJ5OW9Iek5QUEVPSnZEWVhHUTVaV0hnTm5xakJfRDlYMmFWN0l4WlJrczJ0dDhFVjYzWkVEN3FiM2EwWWtaVDF1bFVPSGlhWHMxVUg2cTZvSE9oa2dhZGJxTk5CeXY1dFMyQVA3M2prOWZLWmN3SVFSdURFZnlxag?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox Business",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T05:26:23Z"
+  },
+  {
+   "title": "Scientists discover perfectly preserved 99-million-year-old snail with mohawk-like 'do resembling music legend",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaUZGZ1k2RjIzajNQWklYYWphOTdMeDdhSWk5cHdzWTVrUGJrMm5YQXBpR1dBZnhzQXliMTZoZkgwOHJUWHZkTTkyc0xnS1hSSUdzekFfSDNYQ0VWaUU5cFlGMXZteXVIUHNxMUdLdThXOER0WWdhbkRXTF9tZmx4bTdzeTZncDR5U1U2Z0lXZDZjZHpOcEYtQTFTdldjbnpST01zM2FvcXNpNENvY1NwMFk1cjRGSzNvVGxyMWs5aUUtWTVMUnk1UURsckZ5cUs5NFdSME1rVEF2RTdzTnZCV2R3?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "New York Post",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T05:08:00Z"
+  },
+  {
+   "title": "China detains 60 people in diseased pork scandal",
+   "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Asia",
+   "published": "2026-12-21T05:06:46Z"
+  },
+  {
+   "title": "APOD: 2026 December 21 - NGC 1365: The Great Barred Spiral Galaxy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcnBSUFlDeFR6SkFLRHVZZ2prLUhEY05zOHNUNkZmbElLVXNkVWRSaFA0N3pBemc3TDZMaTRZNDlRbXdVeFNKNzN5czdIYndFem5rOVp5SE5ISTg3d0RyeUZzMjFGbGVLWmZ6cjB0WHo4YnMtamRwd1BLeUZZZUc4X3YzMDRvMnhMWFU5RmZFcFRQSzhuVGdVWjYyXzFtby1WRHdN?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "NASA Science (.gov)",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T05:05:00Z"
+  },
+  {
+   "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLWM0dXlkOWJuYWJNdHlISDAwU3J1eENXRHpuX05aSEh6Nk56WVBIR00tZFd2LUd6MkVvT29TM2w2SVJVVFVEVkxqV0ZVdUJjOFhrd1hXYnJ0ZVlIYjRvYlhSN0dhcml1UTBWUlFDbHFrbTM4RU0yMlVXa3hNT0c0czM5bjBqRDQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T05:01:06Z"
+  },
+  {
+   "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Financial Times",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T05:00:42Z"
+  },
+  {
+   "title": "A Dutch train platform reveals the physics of waiting",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oOUh3NXdNUmxYMks1bVZjRldsV2IzQlg4enN0QXFOQnI0cGpobHFzU2wyQWVXRGNGZU52UkNlVy1qLTR3SlAtM2dVNjdZQzZpUW16S2dvTXFSY0hfTHZVR3BDMU1SNEtvSEY1UUx6WUg4VG8?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Phys.org",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-21T05:00:02Z"
+  },
+  {
+   "title": "“Yoga keeps you mobile and strength training keeps you strong”—this 15-minute routine combines the principles of both practices",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMHJtdHdHeXYyQTBOQTZ2N3NiNnZ5d0RtTi1NLUVNYll6SktjWk1SWGN5RnU4SjBGQTUyc244XzZkRTE0aUFhMUloRTd2dm13d2V1dWFuU1FldnBsdlhnODRFVkduaGEyUjlmVS16SDJ4QUdMQkxuTERCenJFaDhLVDc1NXowQ0lkb2RtVWhvYTVGY1pQUkYwUDdVSFA4RGNvYlR2UF9lZG1tVVA1WG10S3J2U01LM1FHR0pXR1NsdmxTQWp2LWpkdUFadkx6RVN1QmZyOHpMMUM1VEp5eFdCUWlvY0NWbDlQMW9raWFjLWVYSG4wc0FEMDBn?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fit&Well",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T05:00:00Z"
+  },
+  {
+   "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+   "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Asia",
+   "published": "2026-12-21T04:56:57Z"
+  },
+  {
+   "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+   "summary": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
+   "link": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9010/live/a0202a90-fd11-11f1-b462-6bbda1ac84cb.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-21T04:50:40Z"
+  },
+  {
+   "title": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHFwMFdoRS1rR2xSX280bkk5Unp2THE0NmRnRGJmR2ktbkhPOERoeHFWZjJQbmNBWU5jU1JaYmF1NFZNQUlMeHlVLUoxNkdrZm9KQnUySzBUYWZab1Nsdjd1NmEzQ1FDSjhaLW4ta0E4OXFiaFZQVjNxN0NkeUNfZGt5R3NIVzEwTzB4TUE0M0t2YWN3QU91LUNJLTdtNEhiNllsR1M0M1A4NlJ3eEE3dU1FbEphSHE4a3YxR0o0M0Z5bTg?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "NBC News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T04:10:00Z"
+  },
+  {
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmtIR2lJbGlQQ0VzOXF0WUF4bl90RUR3UDJUUGJYYnhOR3E2enc3bVdJSVNFYUZtbmZZSnIyc0VEQmQ4ZXhhaHpGMU52T3pld0hFU2lzd2N5cHM3VkE3UVpWMnVrVG8tNTRESWxpLVZuaC1JSEJPSHFTb21qdUVaWFVsN1ljVHlEMXE1NTlXc2xOa3Q4Y2U1d0hERi1VVjFBTzJXMnRaMWdSQ3NCVElJ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "BleepingComputer",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T03:53:54Z"
+  },
+  {
+   "title": "GTA 6 Alternative Officially Coming Out in January 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pMmpuT21rT3hwU1ZmajVYQ2toRy1pakZLelg0UE80R25zNUUzUlRXbXhnYUMtYUxKZ0h6ZEZ0dDFXNjY2SnhMcEdob1FhVHNoUVlxSk0zUXNsOXpmb19iVVVSUk02YXJJVmlxbzF3NTg0YVJ1Mk5ya3VZTQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Polygon.com",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T03:30:00Z"
+  },
+  {
+   "title": "Exclusive: Qualcomm passes on the fix many expected for its next flagship Snapdragon",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcExaVVFzMGx0MEVvdnlKd3NjQ21sWHhjZU5lY2VuNlpSaWdhRUtQZUZJdVpOVmJkRWZJeUhHdTV6ZXBfNEEwaFRDZ09qd0ZHZ3hud185a0NTaXdoQUltMl9TcDlDaHlmcFF3cXJUTEZMRzM1T1NsY212NWc5akNRbjNXcndaZ2xwUFU1S21zZ0pRcjl1MGNQczJOeUdGRWpXdE5YZjFaNFIxY09ZVzdBZHFuM05SRmZvOTNvOVZKN2UyLWRvTWJZ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Notebookcheck",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T03:24:00Z"
+  },
+  {
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Middle East",
+   "published": "2026-12-21T03:20:39Z"
+  },
+  {
+   "title": "Many at Stanford want to know why a student charged with rape returned to class",
+   "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-21T02:48:47Z"
+  },
+  {
+   "title": "'This Is Rare': How COVID-19 Lockdowns Accidentally Wiped Out A Flu Strain",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUpHNHdxWDBUaTIwTVJONDhTSklQeEUxRnJsN2I4R1hTMkZzc1gtODdzMHlhb0NEOW5RQTh2UVJETjVLOEt4RWEycFI5dDVpc18weDNvMDNzT2d6cktJOTh6ZFpMV0M0RDF3ZGtsaHhKWE14bEdsQVExZGFtSGVUU1NLZExPVDFoYW9vM2ZsUkNaQW02dnJDNndMdUs5QmdUbmQ5VEpialJWWDlHbEHSAbYBQVVfeXFMUEU5OWZUUXh6NXRBRzhnbzRBMTNSMy1aSmdsLU44REFMWGI0dVl5UUJoaVY0ZmJHZlM1SG52TDZqYTRMTFVORXV6R2YxeGhBSWlyUXBsLWRXT1pENUpDalRxRmFhRHhqR01OQXJTdzFOZVhmbGNUMFZWRXItX1FlMFVJeUxLZHdiSmJrQXJMUWp5TmNQTjJ4YTl1bURCVVA5anRhZ1pORGUtZ3NZOFJVS3dBS2Y3Znc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "NDTV",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T02:48:41Z"
+  },
+  {
+   "title": "Carnegie Mellon University dealing with suspected AI-powered cyberattack, email shows",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVHE3ZXFJSE84WXN5VzFyWnNZU0pCcllYN0E2V3VXWldJX2JMQkJZbHNJempSUzRHVEZGTlo2RTJpQ1dLVldsWEdyOUY3TDBhZWszODJfVHNuU01BV0t5RlgwTzlCcWxWTFFWN25MekdETGw4U3pxaXd2RGJxMEhyWjI5TjJXNzFJOExnVk9WSllELVZ3SmxrNnZ1eFdfR2NGdVJoU01vUzNsdlo2WUZwVUZ0TXk5ZTMyOG5pT2duZWdqNmo2SnFCR2pzX0YxRWVjMkFZXzRVSTRJWFZl0gHwAUFVX3lxTE02NVh4SDBjOGp0eG1acVNxWkZSUkx2STdZTWU3MXc5Z2VuY0FJck4wdDBONGlWdEY3bWd5SkFHV0IzM3lIcHFiWDBwUVU5c2lSbEtLRHRjOXMwaXdrdV9fdGctMHZ2WDNITWc5Q080TDhEYnRWd0dQVEVfeFlqdzIxX3ZXYUcyLXBQQVZwQ25ZUWQ5dG9vQUVBTE1zMmhKa3RyMTNCbjJXQWIyQVN0RGhEV3psMlp0N09rX29BemtvTFRvQlZMUlZvSWlMY0NWdjBmanJ1XzEtbXVzeWg4M0tib0lNelAzQ3p6YWdjYzVRRA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WPXI",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T02:40:00Z"
+  },
+  {
+   "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WSJ",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T02:21:00Z"
+  },
+  {
+   "title": "Liberman to Board of Peace: If Hamas not disarmed in 3 months, Israel will do it with ‘all means at its disposal’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnFQYnJJejhMb1Ytb1FzN1NaMUwtancwZXQ1bWNsOXJZbVJFYmJkbFJET2h2ZHJnS1EtYWE2SUttTXY5ZGRRSUpfN2pYZl9UOHFVWFJpNndaRjEtNGM5bEY0MU1zWnZ0REZHSWxPUHk5a2MwZTFKa3JjWm1sMmV2NTN0cU0tMU5oU2dxOTVNZE5ZcEFWOFpYcnNocENpUVExZFAxaVlSVncwalEzRkhVVUpZNDdWNldKbTFyajc4c9IBxAFBVV95cUxOa3JKY2RuZXNwM3VkUnRsenhNWW9WVWxIdjhXdjF6OXY3SWpZb213WndseE9kclJUc2hhZkI1Vl9NNktIdHlMTTJPXzRCc2ZBOWxEa21ObmdxMlFJZy1rMVZVZGF4MDNsNUVnSzR0Vjloc1FOWmpGcmxnUENwcm9mYXFUVVd4VHNOanNGSmpRZ3dmV0JEVDFDUUNZclBhR3p1NjVQZTNIbnNHWGowbEtOQ2pPT0N2aG5zSTRHMk5nX081dXl6?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Times of Israel",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T01:56:54Z"
+  },
+  {
+   "title": "China holds lending benchmarks in December for 19th successive month",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Reuters",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T01:52:49Z"
+  },
+  {
+   "title": "The one-day Galaxy S27 128GB storage scare is over and many of you called it",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTZMRUdWbVNQMXo0b2VMc1FNNFBPSkJLdi1namZKZlppTFhhZW9NcHozek1sbmExYmc2SVkxeml2Ml9pOUxWaEpNYkJvYXFxekZlNHc5dlFlaEVwVndyVUphTWxaVWJfdTJyU1VDZTRlTnU2T3Z2OEs4UURUZkNJcC1tWDlRWmtORlZiVC15WDQwRlROWGczZUhCYVRFcTRnTzVhT0hGVVdsTW13Z2E2LTg1V09IbFFl?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "PhoneArena",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T01:50:06Z"
+  },
+  {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQU9aelRDYTY2QjVPaFJHYlNjcjV4TzBUUkQ3ZDU3N2pkdUNmek9FZVJqWFRISWpvSXlsRjZ1QVBJWHhma2NKSk1PNDhycU9Zejlnb2xkcXE2NnVFTl9scHhzUl9Wd19GMmtNekFidFR1c3lTTzZiQkhtMzZ5ejdpUS1OZ00xd3dFVW1zeDFzc0Q3Q1k4a1RCRlNPNldFeTF4R1JMN0RONGt1QQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "TechCrunch",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T01:00:00Z"
+  },
+  {
+   "title": "This Website Sells Apple Products You Can't Buy From Apple Itself",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rRHJ3WGVwX1ZfSXJ0My1jOHVfZ1c0RTZwRjg3Z2ZaWjZ0Mk13T3BfYlF5WmpkMjE1clIxa1NEX2RPd1dHeWhTY3NvaTNxNldBcWNldHcxbDNTQVNNd2xJQ3R6Z2doQQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Engadget",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T01:00:00Z"
+  },
+  {
+   "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY09nT2JwU3B5QU1iU0FyOVlJdExzUkNMM1hUZ09ibnNsZGtNbkpDbnFodTRZaVNWWXQ3VjUtSkFHNnVBZUpObE9EMmtnYkFpLWZwbl82LS0tYm1ZTlcxWHJ3N2pOQkRRcmlXeXBBZUhkM0RIMVJXSWVfWERyMW9fZFR3NVJDeXZTS2xaTnotZWFrQVhaUG5pcjk3NmNSMFR2WF9hVnpsdGhBeWZuOWhaOFVtYVZXOVFsMWdfaFVreGZYUQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Motley Fool",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T00:49:00Z"
+  },
+  {
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-21T00:43:14Z"
+  },
+  {
+   "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9SSDM4Znptc0NTb0p1MExJXzJoNXR4a29rQ1plZzZyMFhRWW5TX3hvdGtzRG5yQ1VYUldYSE11cjNKOHFDUE5oRExwaS03Q2RXWVNIbE5zTUhLUFRLbzVLaVAzek5QREJZcUh6UFh1c3BTLTdiR0RBZWN3WkJLN0U5ZGJtQ1ZnS2RSdUxvaGVoTTktenFUcXQ1bXg3RG0tMHFBUTlaUUhqNFYxQTBlY0lEMNIBuAFBVV95cUxPcC1vcVJGMTJYQmRVYzBpbFBERlBZSGR1SlI3dS1uUm9OVFpZMklwWU8wQ1hBdjNFMGVZV3E2bWJBMTlHd0NOVkxiOW9hUGtGWC1WX0lBaTNiOEw3bkpUdmU5ZmJlZmRJeWt2UFVjbm1BUk1Nelg4aXI1Sm5WejVEbGVuX2dFdkFCeVdBU001S0FOelFjNVBYQTVVRmp6d19CTlRId1VHMWpfUGZtQ1VqckFPdG0wNFlO?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T00:35:48Z"
+  },
+  {
+   "title": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdi11VkM1WW1URWszal9ad3RxOUhRZXNNazF6NEJ6UFhhTVVoVGQtV3o0MUpldXdlaGlIVE9COFZHRy1ERWdGVEVXdElnaXRVdElwV1FwQVpwLXRETjdmb2NCNGU3S2RNN0hsN1pJQ19yem1XOWNNektoZlFlZXpqbzFhTEd6Mi1RRzNXVVREZW0tbkJTR0FSRTd5VndXR0VlMlNGSkd1Yw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Nintendo Life",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T00:30:00Z"
+  },
+  {
+   "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+   "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+   "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/93f2/live/efe7d8d0-fa2c-11f1-89f2-4ff09550d950.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T00:28:22Z"
+  },
+  {
+   "title": "We're optimistic about the new Spanish government",
+   "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T00:27:51Z"
+  },
+  {
+   "title": "8 Popular '90s Gadgets You Can Still Experience Today",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWdCel9DZlJJajR3bGpMcHBDdnIxR3hBcTNkRGN2Z0tDWU05cHBuTFI0VHpYZXNaWDBReWVCRHEwc05RazdHbllXOHpFVTZNOGV1TjZQY3AwaGpGWWRaTm9vSjVjTGZDeHJsMG12eXZBSUpXcDRrN2t1OVowRi1xUklR?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Engadget",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T00:15:00Z"
+  },
+  {
+   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+   "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Asia",
+   "published": "2026-12-21T00:12:22Z"
+  },
+  {
+   "title": "Polar bear chases group of people into building and paws at glass door in wild viral video | OutKick",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnBMQnNiSmV5TWNqNnBnUXJJbmQwVXlrcllfSVZ3cThJMnRPYlhhRm1HTDFXOGJxb1hpT2RYYkFxQWk3cjY5aDVXN21IU3ZhdnJ4a3J3R09VZ2ViRmdpU19zMUFXMXJoVl9SbWVlb0hGbktsSnJQZEVuTVBMVTh0TVVDRHBkZURfX1pFSHZBTklJekIzLUl0VVNpUEhTaVpRX2RZekdyVXNSaWVjNkNTSg?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T00:11:27Z"
+  },
+  {
+   "title": "Cambridge University Chancellor's Conduct Spurs Fresh Allegation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakF4dEMzMnRyZ3FfV2d0c3FBazg2ZmVIRzhSc1hBX0hMY2lRQVpLQkpPb0Q3QVZLRGlDRVZobkgxald5WDYtcUtzNEpjXzlJWDB4WExXZy1GUlgwbm1SVUtzQ2NJMERSR0NHNTlIZzZlSGFvRHZBbm80T25vSk0wR25hWDdMbWJQeXA1MjJJazd3cXllMGZsbE5QY3JiNmd6dnpyVW5xelVCQS1UWUNfUW1qcw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Bloomberg.com",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-21T00:01:00Z"
+  },
+  {
+   "title": "Cocaine addiction recovery like 'wakening from the dead'",
+   "summary": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
+   "link": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/87ae/live/45ce8130-fa38-11f1-9bf3-3358e77b22d3.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T00:00:06Z"
+  },
+  {
+   "title": "PlayStation celebrates physical games in deleted post despite ending PS5 disc sales",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeERRa1Z3RDhvQ2kzSDlnbC1TbGltNENkc1lmQUxGSTNKaGctV05mdjBuZ0VIS3c4M0JpLUlKY1VVOFRVZHBqSHkyZ3VrYVZzRFQySHVhaUx6THByR21SRmpWbDlVeENUTTRrWW9KbHU2aTRWRmR2akhaQ0JjWmgxSjBmOHJOSVBhMG9tdnN2VmkyWnEyU2VDSFFYNktfU3JfZGlxYjAtZ1F2aUdfYmdFMjNhaXFVeUYwUlphZTBieDJIRFZvT0Uw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Notebookcheck",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T00:00:00Z"
+  },
+  {
+   "title": "I stopped treating Gemini like ChatGPT; it became infinitely more useful",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDhicjB2b2g3TlJOODJqUWxkVkxsTVZ5ZFUtU3EzTFl4eVdWUWJoMFRCa3Myb0U3QVlBeFB1UFZwekM4NXp4cXdxMG5pbGxOVDQta3k3cC0tR3JaekZEcVltTmlXcmtsUDhuUVhESWpZam4ydUFXMU5WZm1Tel9NQXZjZ2UwQjhvRkJ2RlFRT2ozVTRqN0thUkJMRVFiTnY0MWc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Android Police",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-21T00:00:00Z"
+  },
+  {
+   "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSTU2Vm1tZ3o0SlhjaUM2MWtoT2hZT2RlNlUxaVdVUVFzLXVXSGZ2UERobnJYVmZ0Q1BjY1d2NFRnMnRGQmFtcHlRUW91dlpkbXlaZE5lWThxRV9YMGFUSDl2QkRfRGdIbGtHcDBOQmJmX0F6RU9TclVyRG1zZ0FzdEdfMFJweEt5VEE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "9to5Mac",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T23:40:00Z"
+  },
+  {
+   "title": "Skipping one everyday food could raise your disease risk, major study warns",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlMwU0ViYThOeGJ0UXlmZjZlbmZXbDRKRllyQUNfeEdJa0Y3U2xPOWswZmtrS1g3aVFzdkJEMmNOQTNUX3djR3Y4ZFVDSDZRcE9yN2ZzUnpUd1pjRWhLUmlSVEpTVWQwOFlBY0VZVnJ0ZkxVYlFGRTlIQ1dOeGx4WE5BNUpKMl9DYTVNUUpSbG16ZXNqckd2QlJ3?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T23:34:50Z"
+  },
+  {
+   "title": "Combined income of US workers falls below 50% of GDP for first time since Great Depression",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE1MbUgzUGRtMGkyX1JrNGgtcnFXMHFNQjRTU204ZkYzWTdDYkVuUERSTkJCOExla3d1UVJ5RVBiQmZuQkpvbzVETzNGelZFSzRzUmsyb0JvYldCeDlnTjJsZi0tbmVhczR0NWwtbXFLNHc4UmwtSlhVT1QtUk9pZnpqWmtLcG5oNjlnVDZwbV9TSW5CV3czMDM4TVM1SThMZjRBaWxuUlA0bkM4TTUwakpHdkZlRVI5VkFnTGlFeTQxSTZCdkdB?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "New York Post",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T23:21:00Z"
+  },
+  {
+   "title": "Iran bans GTA VI over drug use, sexual content and 'unconventional relationships'",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFE2ZW9wcThPMFZzWnlienZwSXBCVGFrcVhTYlgzZFczdVlXM2VMd2VGbE1hNUVjS21obW53NVgtNV9sRnhpQVZ3X3NkdlM3WlNLTDQ2eTRfVk9nNlhDcDdPVXVQVXhaT2FBUnFmMDdPcE5iTjl5VDlYZENLWl93NEFzZU0wanBxelctTTUtcXZIMC1Ma1B2OUdtaC02MFFoQVgyeWV0MHRWQi1HSGxSMFdzOUYwZw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "KSL",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T22:52:33Z"
+  },
+  {
+   "title": "Slow Horses actor calls for better dementia support",
+   "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+   "link": "https://www.bbc.co.uk/news/videos/cw23jj3kxyd9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fef4/live/3eec6b30-fad7-11f1-b462-6bbda1ac84cb.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T22:37:03Z"
+  },
+  {
+   "title": "Best alternatives to buy as California bans common kitchen item after rising deaths",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWDhGTWZVeW85VjRIWDlqdTJ1bklFd2RUTE5PWTAxbktmZ21QQ3owRHBKQ2xCS1UtMkV0THp3Y1VpQXd1ZHdVNHhNZFRJa3ZZS1RpZ3pCS0d0N0VfOUp2d3dzMC04T3Z1SW9vMEh3VkQ5OWJGb05OUjNlTnRmNlBVUW1wMUhQOXVTWFVpNG00SjhnYklGYUh5TWpIdU5XUHVhWklLNkFhSkI?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "New York Post",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T22:18:00Z"
+  },
+  {
+   "title": "In August 2026, an astronomer spotted a rock about 3 feet wide circling near Earth. It had been a second moon since April, and it is due to leave this month",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPYjMwOTB5S0w1c3NiaGRoT2tIYzFHYUxidHQwaUloT1hOZDZ0SVl6Y3Budkc0YlpxTjBKak1Kd3A3c2h4eDFvYTFoRFBJSlp3M01Pa0VSdXNTLUNRMHJXRjQ0ck1TTTV5NDFfeXhfR1lOekZIRmxhMHAtU0pDQkxmVzRpOUVZWnloUS10WG8yclNzcmt5MUJtTTcwQ0tGNzJTX1dOb1NjOGMydGdJQmt5SzVXWnZGMVNQWlBDemJHMnJDSC11aWF2MUdZVUVxcUx4bzhtWFo3dVNQX3BIRkNYTFRiYlNicEhPU216UTFrLWdlQjFxTDFBN2J2SEdzUmZxT2RDS0VQQ0l2M1U0MlVCYmV3RVhyNEZyYkc0a0p0eHlhZw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Futura, le média qui explore le monde",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T22:10:21Z"
+  },
+  {
+   "title": "Southern Chicago Says It Will Address 'Security Concerns' After Its Valet Podium Was Stolen",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNLWtFLW80TGtDY0FGdXllLVdhWUFPc2pISVVlMGNVY3hsUkUwSXkyN0czdkxlWVl3SFE1X1o2MzdMeWlxdVNLMWVfZHNINmlSekZPUjdhR2ZqNUw4R3dNTU5HV0JJbVA0OFJCc3JTdFM3Mml4d0lSdlkybDJBbVVWNktWb25SR0RpOGNLNkU0aWhudl9TWkJDcDh1WlVhWHh5azV0R3dfWE9BZkF0dkc2MXFVYjh2MEhOMml5NTZPU3VkOGNoU2lqbFF4WEE5THpadHZmcFdpdkdZT01rY2hWNTBBeEUwNTZnRFdCMWM1UUhndlFlQ2c?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Block Club Chicago",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T22:07:36Z"
+  },
+  {
+   "title": "South Carolina flu activity among highest in nation, with cases far ahead of last season",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZkFLX05PcFpkalN5bk5HYXZVVHE1b1NSNFUyekFtZ0dOalV0eVYwWkc1d3VDSkFBRlZhZm1jN0dwM1d0TmFDblBVMFgyZXE3amVaM0VfZDNTUmcwdGpXR3E3WW1QNHkzWmpmZU40d21GOFBFYjdWZm1OQnhFWGtvaHZaTVRlOGJzUmQyanhVdDlzNlFFc0pKTWRpRkxCTjdyNFRQS3p3M3hKQzJWTHUwN0Z1aU03Qkt3NnZvTkhsekF0d2d2NC16aEllbEI5MzA1NGk1SzNOMjVJZHpRNF9vY042SjBvVVdDanlnaQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WLTX",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T22:02:00Z"
+  },
+  {
+   "title": "Wild New Theory Suggests The Universe Once Created Its Own Time Machines",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGxhLVpZUDE1MVQxN0JUOUtxS0hFWFdDbVlHUXhNb0VFc1N1N0l6Qk0weGJ4YVRlMm1VNmt2SEFUZWlsUThEdFdQTm5uOUdGYmZncmRZV0p0YTdIZHZwVFFpa3ZfMjY2UHpTX2ZFTzdfUm9CQVB1Z296a2JxazRjQU80aS1ObGg4UDdDTVlPUTJMY3FRSWt0c0xCekVDZ3FEa3FYa0ExQ0o?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "ScienceAlert",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T22:00:14Z"
+  },
+  {
+   "title": "Bank of America warns of holiday scams and the 'double dip' trap targeting victims",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTNMY21zOGhMamRBMlc0RVRNQTh6X1RrTGVKMWlMSkNGRWkwM3Yyalpia3ZuMHlfWExXa0ZXcldNbVAzakttTlk2ZTcwXzJ3WVhadDVkT3BWb255d3hOM2F6ZWh0VTFDSVpzNVBsX3FrSjVhekJ0eTdlNEtmdmJVbEp1XzdaMWptWGx1aE1yTVVrNTVHUkJiUGZpbDkwa1ZBd0wwcUlVb9IBrAFBVV95cUxOSmwtcURjOG82VFNMVDR0YnJGeURfMzhldnpqZkFUVEtPZWQ4U2p4VGFCMzJmcE13TzlUTllteHFHVl9vYVk2MF9pZE1rYTdwY3FhWFFqSEVzRUdJUWw4UWRpX2ZwWm1OdHhDeFlmd1dDYlNZSXB4aEV5cEo3d2htRC1EcXVzc1ZSRnpKQXRqZnl6anliN3E0SVBzREI0X3FoSjFmREhxQjh1TUpl?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox Business",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T21:56:06Z"
+  },
+  {
+   "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFQzelJjV3FlLXRpbFVGdXNaQlItdmQ5YkF4ZmFhNmF0TEY1eXdpbUtqeWtlNjVENV9jeUFIbGczd0l6Q2o1eWU4SUU3LXZTZFRULVlwVHpaclpCTGx5TjBVa0l5TWsyMEJmTmUyN1JlbmE0cjRydXg0SG9JU2Y2UHVUQ0l0RFNJOENMLUxXYmtXQ2lHaWdSM2J1V2VvbEMydWlxTTlybGpnUWoyaGx3?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Kyiv Independent",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T21:47:01Z"
+  },
+  {
+   "title": "Nicola Jennings on plans to scrap the House of Lords – cartoon",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNG5NUE5EQjRHbGtReGlTYUVlNGVhanVHY0I3b2JhQmV0Z2FDSjVWUW5ZMElHbm1HdW1kbFB6MGhvUFJlSU54UjhrdnlkSkoxX1o5a2NxWmNnUm5qdm9fWmtFQ05KWDAwdUVybFRsRjF1TDdBdDBWbnJINjJpZ0dxai0yYnFpS0xoZ1dwVktqNmNEcDQ4bVZNNS1fZnN1NHVuQkJrX0JabmRFU0t1UkdBcGhXTFNUZUhOaDRUdWllNHhaWUVtb0RlNElVMjJHM09vdVpxSA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Guardian",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T21:43:00Z"
+  },
+  {
+   "title": "Micron CEO drops a bombshell after Micron’s huge earnings beat",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWWtGM3NNSWQ0b0ZreV81MjZtSnBCVEJibC1aU1hNbDF3Q2RsdmFJLS1WV3Nla0E0UWk5N2hNem52VkJmSEgyQllUMGh1cFlFclpOaDBsM0NGNE4tSWNEMGVoMW5hbGs4Y0tuTjNreVhrVVh4UnA0dWw5eVFNUF9jWk5xNHVsZGpwUTRvbHc1NTRGQ2xoWUptSWRnRTJoRE0?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Yahoo Finance",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T21:40:56Z"
+  },
+  {
+   "title": "Apple’s $250 million Siri settlement deadline is Monday",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lOWFhRnRONHNyaHpWNDdFWWszWWRIRkVub1pieE9WR3R3UnJaeWJGTElMNnhJZWpYRXlSalZoOHFzS3R3TXZGNFJVbm9QSTh5VU50dUNwSXZ0NFVMYnl4S21qeUtpUDZfYlNDUUJOaHlzNFdDRTFV?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "9to5Mac",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T21:40:00Z"
+  },
+  {
+   "title": "Since January 2022, the Hubble Space Telescope has dropped about 28 miles toward Earth. NASA has asked space companies how to save it, with a 50% chance of reentry by December 2033",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNcV95RkxIdHhHbEd0UkxyUlBOUmFKRFEtbTcyU3phQ3NlZjk2bmJVYTBfV0pqdDJVRnhZYm91VVpRLWJYRkhoVlltT0Z3WjlOT0tmZjhwZkpYMDd0Um5MaTVMV050WXdBR05ESk1KTDA3WlBldG56OWFKR3FRdmlHbWN5RlBIWHFlWnZDQWIyVGgyenRDYlFDV2Jma0h1TE5rUEZiVE5kT1RXMW5DRzZ5RlZoNzJGalhHc1kzRm4xWnpkcU5tSlJJY0pZei1fU3ZiYmRwbG9uNkdObTB1eGZ2WjJkenphZWhMQnY4ZjdJRFI4cGpqQTRyRnBJYV9La1Z3WTJVY0dGcDBrUDJCZ09RZXh4SklkRmxrVVM0US0wWXlzaGlNZXFOSW5FeTdoeUxMcHRnOXV1OGc0V19DTHVOaA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Futura, le média qui explore le monde",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T21:14:01Z"
+  },
+  {
+   "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcnRONEpROUwzZ1RpeFZKRTk4MmdjX29JSGRuNW9heVBaZ0pkWnFuRmJRUm10Y0pZUGFSYmRKa2kwSFowcloyRGsyWVdmWkF2d1V1U3U2clBfTjFwbEdhdXd3czlrb0dMNkRnc2FGUGR3Mko4cE9CUVg5TQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Polygon.com",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T21:03:51Z"
+  },
+  {
+   "title": "Jab raises hope for Alzheimer’s cure after early trial results",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXFlVWdMcnBpSjMwR09nMUFKMzJqRjRKNUdxNXdFV0hSd1lyQV9Dbmw3WjNNQVZSdlpxWXkxLUlTdDJKdm1EcWVLbU9kQWgwN3VDWWhTa3pfZFp0U2VxWW1PUURCREY0ZHFTQk80bWxfbk5QaVZPckNHaFVkZTgtcU1Jb0dSa3Jxa2R3MDNHTlExSzdZWmNiQnlqWmVCcUViQ1FvbWE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Times",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T21:00:00Z"
+  },
+  {
+   "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VbGQwSlJPSk1HZXhxUDk1SnJ4UFpjMmdmaUlqMGg5TmhSQkJVeUNuNGtSWmtyaXdwNHpFb0xCdUE3cUZzcFF1OE83M3A0Z0RKY19laURqaTQzeFoz?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Phoronix",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T20:53:00Z"
+  },
+  {
+   "title": "Wisconsin health secretary says state’s measles cases are undercounted, calls for more vaccinations",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOejlhaVZKMTFIOTctM09WSzhrUDF2dmx1WkxTcmZ4TVotbU80RXlaOGo5VEJ1YlgwSTk0bnpkdkFaWEswbEdFRU5RYmFINDdQXzQzRFh6SU5HQi10bUppRHpFVzFvczllMVJzWWctaGNPYV9ZNGVSREttc2tqZ050eGFCLU9mZ0ZYa2440gGQAUFVX3lxTE9LUWpYYWRwVzZBOHdDTFo0SjVaaDJ5Slp4SFJraHNSUHNqNWVjaTNyMk5GMm5fV25rYm9mQTdNRTBrM2VCSjZfeFRyU2NCX3ZyX1dsc21LMEl6cU45R2ZFNzJzQUdkUnktUUNpUWZPSVNUZzdubTB1SnAwcXN3RkRWcUJQU2k3aHU4QUhJRjlKWA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Hill",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T20:48:00Z"
+  },
+  {
+   "title": "A baby dies of hypothermia in Gaza, and other Mideast news",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "AP News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T20:47:00Z"
+  },
+  {
+   "title": "Lebanon’s president hits back at Hezbollah as power struggle intensifies",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Al Jazeera",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T20:46:36Z"
+  },
+  {
+   "title": "Man Battles Cancer- Causing Mutation After Dad, 4 Brothers Die",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV0Jpcm9tRTZGMHNnVzhNQ3FvU3ZxRjM3QXFacDl3Qk1sN0VpekhtN29iRTdPVXpScm1aVGtiWGFyUXhmU2ZvZmw2V2o4WnFxOVNEUUVvS25xSnk5QnFGVzFWV2gyN0RtNF9vUURKa0gtU29IYWEwTnNKYWtfWUFaZi1rRURqVEJXZWoyWVR0MFRNYmFxQnI0UnNDX0hMSzhFc3Rz?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Newser",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T20:40:00Z"
+  },
+  {
+   "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUVzTlhiZ1hISXRPazFncTF4R1p6d0dIbWltcXVCdjc0X0RIWEhyeTg0RzlFaXZ0YlZDM2ZDYnNkWl80dXRZUkpyaXNLUWRQYVBFQW5aSkZPVHhnbnhQcWNxZGdfVjNXMGZiUlFoeGdrV2xWR1ZHWlZkeG1VeXpTYjRiMmw1dW1iblkzempxdVd2M3JNZ09pVGNMaEpLSDl4VEI0SGVNdTgyWHliU3IwajBSaw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Bloomberg.com",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T20:36:26Z"
+  },
+  {
+   "title": "She Retired Early To Travel The World. Unexpected Challenges With Family Disrupted That.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVU04dm1EVkNwa1JEbmEtSFYyUWJkN1h0cWVGWW9aUEhzLWRyYjZfS2pxZ3VqVThaaFVZZ1RxRnI0bGx0X2k1VUtXclZOSzNpZ0NmZm1FV3hFSGpoUVdBTlNaWUZiZlZNSkRmVEUwazJzSjB6RFZ1bGt2dW81WThJbi1hX0VGNkNnS2w4b3NMMENxRE5Hejl1a3E1TThLOUtWalRr?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "YourTango",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T20:34:56Z"
+  },
+  {
+   "title": "Northern Lights Forecast: Aurora Could Be Visible From These 9 States Sunday",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Forbes",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T20:26:25Z"
+  },
+  {
+   "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dkaXBhMGhuQnVGMUctd1A2ZGQwdEFESjBFNGloY044UXkybVNIZm1QVl84bk9seTBRTV9kaEExQVNNWmZrNEdFdGROcVFwZDh3cjVhVWV5STJHWjZrQXYxeF9vZkxKSXlLZnB4Z19FTFVuaWI4Qm0wSFBKMkk5QnNDd0FvOTA5a0VVdzBTbHA1ZXRn?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "AP News",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T20:22:00Z"
+  },
+  {
+   "title": "A copper mine is still spilling contaminated water into a Chilean river, official says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGpEYzNlcEtnM1FXbERCR3lTTlZSbGtIVHl0SzRjV0ZWcmNLdTAzZGRPR0NGbHUya0kyMXJ2akVEckNoRk51Nzg5UEoyQzZSS1VIcnE2ZDI3SmlyQ2lTdzNVb2RtREsxQ01MR0FnTjV2UThjNTBJT0ZmWnFJRm9JcldBRnItZ2MyUlh2MnV1MlR4Tk05NzZz?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "AP News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T20:20:00Z"
+  },
+  {
+   "title": "Dear Boeing Stock Fans, Mark Your Calendars for January 19",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWUNxanZlVzlDODBaUXU0bm1oNWlsWHk2RWduejVzb2NEYU1UNHdmUzdVUjcxSmE5U0s1LXVfOExFZ1cwbXRiMHpDXzl0NGRKZWR0cU5MNGdQeGM3QTlmbnRrVTNDbmhTR09MU1RnUEY5bVIzOG42S08tR0Z4WTM0S0tjdE55c19pNU5jcFdYN3NVbTA5Z3JhVzZ5eFdZUjRQV2tB?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Barchart.com",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T20:19:15Z"
+  },
+  {
+   "title": "Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "New York Post",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T20:14:00Z"
+  },
+  {
+   "title": "'Dunesday' helps smash US box office record with $465m weekend",
+   "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-20T20:05:13Z"
+  },
+  {
+   "title": "Former Destiny Designer Advises Developers To Tune Out Reddit",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUEE0MUhza3d5YUZId1ZoR3prVWJOLXBJcXo3amV6SFZZZENDWFFxTmJXd1lRaWxHNVphQnhPZHhsc3Q1U3YzSHpHcmJ4SGl4U01fYVR2N3RwZmNQMGJXMFJMRHBQdmdlOXJTc29MS1ZPTktBcVdsemtBSkV0amNEN1R3TUhfR2xqZm1QTkhtblJBTzVTYVBGYlg3dHZ2TnZiN2ZlWVBNMFpxREE3N3RMektuRnl4M3IxRDBwRmJYTDBGZ3dhZW1RNHp3WUxCTWNfajRJMFVNNEQ2MWhEdmNLOEs0YWtJQQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Kotaku",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T19:47:08Z"
+  },
+  {
+   "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYm9nTGY5LWFfUlctMmhCNDA2Tzl4MmQwSnZrb0NOd19iamlaTHNoSEpJUjJnSHRmLUQ4ajREN0dLSWZjTldIVGppekNudkNVb2VxSlZpRnNObjU0RkFNT2F2ZFM1ZnVfQnFaczhlZWFMS3ZMazRBbjByNnREZk1qSGQ4SnFtNjBnTGpaRmdaZndJZk1SWTJwWQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Good News Network",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T19:26:50Z"
+  },
+  {
+   "title": "Gas prices drop to $3.34 a gallon, lowest since March, White House memo hails",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjJ2X3BjbTRmQzB2Ti1IY1Q1dVk3amdIUVV1RVBZSEt6TGNVdTNySGtRblhNR0F0QWhIWEZlTGZObkUzbnVjR2VZU0hMQWl2ZGVHMnpCLXlmcDE3cFE2dFByUlQ5UFFlaExTNi1paW9ONXNNNDEtYTBuWld2Nzd2UDVZR05HZXFJU2tOUGt2UHhyX0xiRnBCV3BYRk5CMGhoUllmb05kb3rSAa4BQVVfeXFMUEUyXzd3cVFoYXdNLW1QTmw4aWc0bnNsdjZ3Zk5QT1NPeDdhX19UbE9jMUFVTHU5NUl6WHlZSGNKaVZJbWxsdXo2WUQyTGtkeXZYM1ZualMtNHFqZXF6Rkp0cGRic1A4ZjF1ZHlzeVdYUjVteEFPRDM2RGloRlQ1WHl6R3B1NF80UzFyNzl0R1NQZVM4b0dsLXl4a0t5TktEd0lGYVBCQ3R1T0FyWTR3?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox Business",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T19:20:00Z"
+  },
+  {
+   "title": "One simple weekly habit could cut dementia risk by up to 67%, study finds",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlY?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fox News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T19:08:23Z"
+  },
+  {
+   "title": "Guest Column | Charming Salzburg offers an accessible taste of Austrian history and culture",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXJDQWNWZDVkS185eHZDVXRUVVc5RlY3cTJsTjA5eld3NnhDMnZIaW9FYXRLQWdPbmxuZWNTcjg3cXUzUHlJb3h6dXVKQmlEaEhHc3NSV3luNE1USXFxTEhhMXVPTDlVT2FOQ090a2hKR2NVcVc5LWdqdzlKQnhxWXpsdmJEQVRrUS1GNlhaQW9UeHNNeHZDMHlNX3owSVJtX09ZRkpSSWFnSE1lWXYyQzdFUWZJWUxsUWZJ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Washington Post",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T19:00:00Z"
+  },
+  {
+   "title": "The Surprising Seeds You Should Be Eating, According to Dietitians",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56Z1poNTd6WXJZdmt3YU5pdVhoSi1DcXJNM1EtTGhuLXlfZ2N2U0haSy1iMjdQZE85UDgwc1RnbFZVVnNBcUFENTJMVnpScEtUd0ZpNUFNeUdORzNZN2FCSHdreUxPSjBIbU16eS13OGlqNkxZRzlybU9B?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "EatingWell",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T19:00:00Z"
+  },
+  {
+   "title": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbS1JMG45WGdueEMtYi1VSTRZemk5X2t2bVBtcHpfQUh6cDhzWlJ6aTcxUXNGa0JERHh3cWR1VjBZa3RBbFFDX2t6RFBVYlk3OEo0N0Q2OE5OeXVHaFRFdGtUempTRElDQ3RQNEVjdW9RTGo0NnNHWmxGR2JhS3Z2cDQxc2h4aHIzVDl3TWZBUXlnQ21vQUhPWFJSRk1hbGpLSlhHQ3hYRU9VeV9GSHQ3TGdZQljSAboBQVVfeXFMTXB0VUhwa3h6cUJrYXBMblExUXJ6Y2RGdFc3NS03REp3blVaQUMwOWN4dHB5bUhtdVlJeVB5V0V6eG5SWWU0SDctNFY1dV8yQlRkVEJZYTdhcEl4TTNxUGI2dnRzTjh3WE9SSkpYZkNtckh4cGgwNUcwNjhYVXE5SXlCVGpYX0M5MUljb3hpTGFPZTNYcEkwaEgxdzNYSnBhV19qTDQ4eWNHUnpxVUpGcFM2VFlfLUJTTTRR?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Times of Israel",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T18:52:00Z"
+  },
+  {
+   "title": "The Netherlands wants to repair some of the damaged F-16s given to Ukraine as Belgian footage shows them stuck in a hangar",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2JSVFZKeGY0MUhqSEkwYXpta1NmQUF4bHBJTTIyVE9lb0xqUVJfTW5UN0REVzI1R29QV1VIckdIQS1ZbmJqdlhoQjdHLVRCdFBaWV85OVJHa2VSSjM2ZE1TZ0MzTG9QWG9hZEVTTjFNQzdmQjFOWGk0MHpnNUliTEZva1pVR3RmWTRINFh5WlRPcHNORDVBY1haWmxCQlZ3NXZ5M0txVC1aeGllRUhyRkNEbEtkdFRaUERHcGtKbVRUelA5cTlSY2NucXRaYVlnRW9Vczg0U1dmdmFsVHRWcG10WXJIWVBIUFdNYnZqeG5mcklp?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Euromaidan Press",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T18:44:46Z"
+  },
+  {
+   "title": "The underrated pleasures of an internet radio",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlg4Wk1mei1GaE9Qbmc3bllRWVBRY2lwR1A5LU4xLUprb2psS3hueE1YSzZvalN5RHR1b3dEbnBfRmVZR2o3RG4zODJxWjVRbU5IWkFCVnZ6SDM0ZEFLZEQ2cFlMekxiSkpNNzJXRWdBZ2RYRDdFWHhGLXAxOTlxakdqSHczOEk?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "TechCrunch",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T18:34:00Z"
+  },
+  {
+   "title": "Yemen's Houthis hit Saudi gas company with drone",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Reuters",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T18:20:37Z"
+  },
+  {
+   "title": "Storm to cause 'problems with Christmas travel' in the US",
+   "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+   "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-20T18:20:30Z"
+  },
+  {
+   "title": "Solomon H. Snyder, Johns Hopkins neuroscientist, dies at 87",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQW90dGt4WXNfUXZqOFJBam9lNDlBWXY0VHdYN1o4YUl4S1hjRVBxMFFXQUJSWFVwbkl3NEVHV0lxOVRvYkJKUGxkWHMzRlhNVV93ZUVkMGgwUTYwcExBbm1WajZqYkFMY1NhaU5WNFYtRGVZdVpZbWVFeTN2SHFxbVdIdHI?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Baltimore Sun",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T18:08:33Z"
   },
   {
    "title": "Column | 4 surprisingly hopeful things we learned about the brain this year",
@@ -23,7 +2245,623 @@ window.NEWS_DATA = {
    "publisher": "The Washington Post",
    "category": "Technology",
    "region": "Global",
-   "published": "2026-12-20T11:41:10Z"
+   "published": "2026-12-20T18:08:17Z"
+  },
+  {
+   "title": "4 signs a mole could be melanoma — and when to see a doctor",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Washington Post",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T18:00:00Z"
+  },
+  {
+   "title": "People with dementia may live longer if they also have an ‘unhealthy’ characteristic: study",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGpoYU9wM2NYMEpYUTE3NV9kTUhrQkhQVXphUExJR0JOUmRKOVp5bmZ2Wlo5U3VjMW9tNmFJWXd1anVhX0dKaDBXNnA1b3pVNVJjTENheWpQaWR4b0VrOEtUTS1MZ3VkeHp4TnBmd21TZVpqbWRUbDAyWkplR0ZRd2ZZd1EtMGZGLV8xRTZvc3g4VGF3RmFkeGxrWnk5b1o1RTYtVTdCNWt6S1ZPVEJDNmZ3?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "New York Post",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T17:59:00Z"
+  },
+  {
+   "title": "Fiber: How Supplements Can Make You Feel Fuller, Improve Gut Health",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPclJhX3dlREtucnpmaGlQTlIxMU9pdU80aXdGaWZNN0sxNDNPc0VfNEtyV0s5ZTVDcjd6b0JCRFM0NXpIekZVU2h2cnFENVRETGpJNFRzbEZ0cE5NOUI0LXk4eFh3SWVWUzFWNzQtcGZuSnVwVGlyTEFaZnhXLWRfbHV3VDZPODVmQVg5enJR?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Healthline",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T17:57:13Z"
+  },
+  {
+   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFFSd1NWeG5fU0ZOUHNuVE5QMjRwTVllOGNTRVVTTmNveG54S3BUMTgyOTVxYThDb3NYRF9XcmczVlpLbzY5WEpycXkwd1V1bFVPelN0b3NtWXA4R0NQYi1rRUxtd3pKUHdEU1ZZems2ZEV4cUlyNGZULTdxQ0ppWVVpUzVWUjRjZk1EdXlCN1BuS2lyTUdvMXNjd3g1TTByeE42WjlGZw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "France 24",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T17:53:47Z"
+  },
+  {
+   "title": "Transcript: Scott Gottlieb on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVE1ueFQ0OTcyWjNhbTJRWGxnZEc2LUpabGNGbUF4T2lkcS1LbzNmS05EbC1KY2pwNm5TQnhSRU9Wa3liS2wxMmk5aHE4VWFSVEhrUGdvbVo4Wl9MMGN3U0JXbkMtcTR1M0RRUzVmUUlndFkxZVBweDYtTVpHOUs0UkRMMG9qa2RjSUE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "CBS News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T17:43:00Z"
+  },
+  {
+   "title": "Congress votes 405 to 7 for a 15-year ban on Chinese cars",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNajNMWUxlbG1jNklFT3VCU3hvSGdvRTk2ZzkyRkc3STVkcDVwZEF0NldTRFh1cW9kV3cybmxtb1diOG96NWFqU1JaazFUOFdiaDhIY0ViWk1RaTBtZTdHaFFEbS11Ri1QU05rVzRpWXR0aXNMd3ZlMXMzMlQtLWVuY213RFFfYVl0emluUTJSMEc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Next Web",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T17:41:12Z"
+  },
+  {
+   "title": "Flock will delete search logs that helped expose police officers abusing license plate cameras",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWgxbXk2TVo0Q1lOTkFjeERoTEpSNEd0N28yWW0zNlRWZDdrNFpfX19vUG9FWjNhMVJMRUE5RzNJMVlXU0c3QzQ4Rzlib2Nwa1JwUTVOaEZBZloxWEFiQXk1Q1hSalFJYXpPRzEybjdVNGtUM2hrUE9CYVRucVg1blNYREdnXzQxTkstS1FMN2pXT1dRclRVMU8wTEU?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "TechSpot",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T17:39:00Z"
+  },
+  {
+   "title": "Decisions loom on ISS deorbit plans",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OSVN6Qm9tSVBfVTRmRHRtVGVwZ1hIM1A5V0xHN1RORElfazRPLVJCSnJjeWJBNk5YV3pBNjhuOGZqczJQLTdoUkpabVhvV1hLbFUyVXByeXVLYTVjMzNncFk0TU5ETWxJSnc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "SpaceNews",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T17:23:53Z"
+  },
+  {
+   "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1lVzhYYlNiSTFwRTVrV2JVV0hWc3FzQ05NWUVFMmhIWVJxYVo4VTJEYmg0MGo4M0N3YlJPUW9EQ2N3d19FTkRCamY3RDZ6STFZVFZYTkF1alRaWTJMWVJxSlp5SDZYZmZPQUNadzZFR0tnUVZRLTdRUTMzV1EzRE1aRldhNE43eUdDWEUzWQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Good News Network",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T17:21:55Z"
+  },
+  {
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-20T17:12:28Z"
+  },
+  {
+   "title": "Benihana is betting people want its food — without the show",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOdUhwNEZ5cXlMVkxaY0ZHWmV5alV1UVFUNzhRdk8wTUtfZGVIeGVuamFYcE9yWGpYbGg4VzdTUXd3Z0Q4U1VwQVJjUm5ERUEwMVVaYUU4UHNNZGVlNHZGVk1URUhIZXVOOThN?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "CNN",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T17:00:23Z"
+  },
+  {
+   "title": "Kalshi’s $40 billion sports-betting empire faces a Supreme Court reckoning as soon as June",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CQUxuYWtIUC1CaGlvZDNYZ1RUY3hBeHdKSEgxYy02dlFnc3lSeUlMUmlCWm5MZlliVndDd2VLZUNMQ0FqdHBlNno3UThkWkN5eDY4MnBBemtRR2VySlZWdzhB?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fortune",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T17:00:00Z"
+  },
+  {
+   "title": "Ed Miliband condemned for opposing UN candidate ‘capable of uniting Israelis and Palestinians’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY1luS1pTRWRXWi1mQWMxN3lHMDQwZm9nZ2RQS0NEWkpJZ0IxcVRVTmZoQmpCVUFEZUFJMjdwU3NFTzRZbHNMYVQ2VXRsY0RMTEx5RGlsWDdrWGhnWlZYNHNMc0dnWjhabVdxdExldVNKMWR2WWhTMWd4cEh6TXFDcVp3TTdKLVpTOGMxaVBkRnhfUGRpanVlLU5SVEszU2tmSFNPUVFLNkMyWHREd1p1M2ZvSGluVEpMMm1NLUxlUmRYdWFSV0FvTFpOVEdYckRfWmVR?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Jewish Chronicle",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T16:51:05Z"
+  },
+  {
+   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+   "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Middle East",
+   "published": "2026-12-20T16:23:27Z"
+  },
+  {
+   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWhfT3lua1NaQklSTEpjM2hiSk5IWjJyNkh1d1cwTmtJU0h6aFBiekpoMzE0YlpLYmI2bHlRVU1pamJjYlJRLVJOazQxNlJrRVVnVlBFUm54VTFsNXZjSDBTcmRkSUxsazRVY1V5ZDZCaUVnOGhrN3JXeDlQOXVab3duVE5SMkFMMUhhS3lFUW1SYnZ5MHFqTWozZTFBYm1jZkJOcElhZGVXUG9vaVItRnVjb27SAboBQVVfeXFMUC1ZTW1QSzVqTUl6Ung1cVVDb2JXbUtBc1FhRklVLVpqUS1pZlBIVmtmLVZPNFZ3RWJMdXFxSnRUWmxzcjFCSU9IRk1RbXJWT3RtWmZObHZFSU53ZjY2TUtFenpTcGRmNXhILWoxQXA3UE1DLXdtSzF4aUtySGQ5U3RPOFUwVTFFNE5hSkMwVDBObzBva0J4UzJ6UFhIYUZwekJwc2VqU2NRVzR3b3R5TzlTWGF4ektfZGNB?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Al Jazeera",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T16:22:36Z"
+  },
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdfVHR2a0VDSHJLanlsalVvdS1zY3M4UGZNZGRfX3U2b19PcFRNcHd6Nm1nNFhDQ3d4azdpeFNBeGw1b1d5b1NGTlV4TXJndkhDSkU1QWsxd1BCWGp6TXFtbUxJWWFiNFBfMS0zb0tkSmtnZm14TGxOb0tta2VpTVpGSy1GZVZTQWJIaE5qMTh0MmozVTJNUGhoVmM3bGZYZFV5eFhiOHdrYnVKYnVfbkprNG4?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "TechCrunch",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T16:10:00Z"
+  },
+  {
+   "title": "Senior Golden Retriever Meets New Puppy Brother and Immediately Takes Him Under His Wing",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZTZ6dGUzN1ExM0Q1NkJjaGxYMnJMUjZmYngzRExJMWVfTDZXbHhqMXhLOFdYQ1BlNGczcE5yR3czVE1EeUYybXllVmFLbzM4WTUxY3dEalVtVFN6SDFnZnZhdmExYzBrU1BSUzByWnpxUVFYYnp1eEtDQXZhMVJQQkhHaUdsbmcwWmZpTnNodXhBN18xRlpIc1djWDBRQlhjSm01SEpnYw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Yahoo",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T16:10:00Z"
+  },
+  {
+   "title": "Japan’s defence overhaul divides global powers",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0NIbm43U0paX1dhdFBRUDF0WjJjQWF3NUZ6ZXVyTVhka3ZIbmMwLXVzaUZHSWVJT21BVGQybWZrRkdjRHhlZ2ttM0tHM1FwNkdHU29xeW4yMU94bmxLOE9nNzBRUk13VWp6cGdKbEVCWHVRZGM0MVRkX2ZabmJOYzc2R0RvWVVnbVM5MzhXVml2UWl1ZDRUdzQyTk1ydjFwaGdMU0tKMUh0TzBBVVhZUXVqZVNzbkREWV8wVUhB?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Euronews.com",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T16:01:23Z"
+  },
+  {
+   "title": "Scientists Used UV Light to Completely And Efficiently Break Down Forever Chemicals",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2JQalJLMC1GenE1dFBfTVNZWHRlX2FFTWotbXlGSzJPYWp6YnFGblVHa28wWjV0bmNIMXlyV3ZVVi01NkItSVlYVFNucDItU3hGYTRMaEtkQ0E4azh1MXU5SVBZQWpyci15cW5raExVRUN0VXhTWnRsbGhMUkZNdXQ0ZGVYSks2Q1ZHU2wtdVF2VlZGcDVLYVhwNk56c0pfS2lwSnBTdUUzbW9BdUNsT193?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "ScienceAlert",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T16:00:13Z"
+  },
+  {
+   "title": "A new Android phone is a gift for your parents and scammers (until you turn on 4 scam settings)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2UlNVWXdtc1VEU09oSGRiSnRkLTZQeE84ZjNUeHZxZHl4Y2RYc29wOG5qSHVSN1hJV0ZQZnI1SjN0SUdqMS1hSTVGZU56UXF0QkFjOGRGMml1X2ZrNHJkNWFLN1ZCRVVIbERv?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Android Police",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T16:00:10Z"
+  },
+  {
+   "title": "Nintendo eShop Hosting EGG Console Sale, Featuring a Fistful of PC-88 Obscurities",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZnpodHhTb3RxZTJjeXl5OHIzUG1OY3pmSXAwZTFHTEF3cm5OZW11M3AxYTQ5VUpDMWdpMGdRY1ZJMlRQbjM5WjhrTHFEUGN1MXl4YnNiTGt5R2RMUjlDZ0lFQXJuZjRfanVYelhzV3hhMjAyYUw4MzVEcVk0WHlrY2JneVN2T0Z3LUp3TFI4YUZOblJNRHRVNFdYRDFybE82cWI4NklRcUJzckROMU05QmFkUlhHMVctRF9ySko2WUQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Time Extension",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T16:00:00Z"
+  },
+  {
+   "title": "Creatine Is Being Called the Ultimate Super Supplement for Women: Here’s How It Boosts Mind, Muscle, and More",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmxQbmQ0WlhhWm8tWVVOMDZuQzdyZ1hHNnRFZUJwUDhtVERTS1VjaXpJSEd2WVRzak43dnl0RWFlWmJLUnRMR19QYXBHM21wbEROTU5CdWhrSnFsckhlSEtOdjNaSEVRMVFyRGFfcUJwX2h1bFJFRmxSUk85UjE3ODR3SGVuWXdLYUE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Marie Claire UK",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T16:00:00Z"
+  },
+  {
+   "title": "GTA 6 ‘Psychosis’: A Psychologist Explains Player Reports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUDI5X2gwWG1IaERZVVNBTXNlcmZQVGNvS195ODRCcTVuMU9uYnpoMWlyaE94VnlDWW8wQVdaeWE3dzk0MktjQ3I4dldTMnJOWlJ1ZjlUNHZyOUVuajBOeVp6eC1hZjJCTXV1VVhZcUZYSUY2Q0hLX2FXQVEyU2dwZ0pVNnJneFRHNlZOaFp4cHNsX241d0l3a0s1LXQxNEhxZ3VGNmlxTXNWMWRRa1FTWHFjUGY?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Yahoo",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T15:56:49Z"
+  },
+  {
+   "title": "The Top 50 Steam Deck Games Played This Week (December 14 – December 20, 2026)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CVHdFTlFOUm9hX0E2Yk1ERG40Q25QX3R2dnZXOEFrODlycU1QM0xSdDJtUExFcXZmQ0Q3dEJLUEl6QTY3bDlSdUpabTFYR200REc4Qk9BOGtoUGw0SEtqSnJKbVNnRUtFRk9JbDNFZG55YXdUenphZGdQWFE4QQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Steam Deck HQ",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T15:52:38Z"
+  },
+  {
+   "title": "Daily Grana Padano Cheese May Lower Blood Pressure, Study Finds",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWcDVSQVQ1Snl1azhJU1BBVTVzbmtlRGN1RURMcnRtbThtU1ZjUkF0Wm8tZXBuUjZ3OG9iejRSVXl6X29OZ1piOHdtSXYxUHhYOHBNQVZsaUs3N01tbjVNVV85VmV6WV9XZXBseGRjclR0LW80RnNwaXg1TUVXZw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "AOL.com",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T15:50:00Z"
+  },
+  {
+   "title": "How To Clear Your Browser Cache On Google Chrome And What Happens When You Do?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QMTRQODFuVGZ4Z3lWcVo3NHRWSGMzMy05SWg0NWYxWTZkV2ZQT01pWU5aUnVuV2daZXBMcUxoOTFKaURjcHkwVlYzSDhaOTBQTm1ocnFBamM2MU1PcXlBZ3YyNThMajN3Y1p6NzFocUlYYkJrdHc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Engadget",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T15:30:00Z"
+  },
+  {
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+   "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "US & Canada",
+   "published": "2026-12-20T15:29:13Z"
+  },
+  {
+   "title": "The internet was right: Megabonk developer Vedinad is YouTuber Dani",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxQVc1dEVEa29yZnBGOGV5d3d1ZEVYUS1BQkgzbWFwYUQ4TkhaUWdfcG9WZGh0ZXNBcVg3YlZ4eUpwdkxQdFVhS3hjOTRsaS1LeWJsTFlhRTlZdzJXYWppQ1ZHekhPbVFtX250a2o2YXBNQ1c3Rnc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Eurogamer.net",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T15:22:40Z"
+  },
+  {
+   "title": "3 'SWAN' REITs For 2027: Up To 7.8% Yields",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcE5HOFFQc1E1RGd2WXJpdk5qOGNOYWxCSVdRT2FXSUhLU2tsdUZBOWtaNlVLUGltTXdGSDM4V2RVRXJrdkEwSFlKcVpFOUhlUUV1STFJLVJsSkpqQndBeUF5czA2enlOek1CQTNIXzhRdkRrVXhBRjJzOXJRRG95MW9mOFV6TG5NU1VKbmNyZkJidjljSmc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Seeking Alpha",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T15:15:00Z"
+  },
+  {
+   "title": "Before GTA 6, \"This Generation Has Struggled to Feel Next-Gen,\" Says BioShock and Judas Creator Ken Levine",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZXUzRkFtcjFjWE1SUktUaTRTRXRsbHo2ek9pT3hQRUF1ZXhjWEFpRzhLZUctbEFjTGJRejZiajRyVFNENGxUUlNRS3UtMmNmcVh3bVlKbk85SzVhaVNMVE1ZUTF6cU11bERIY3l6ME5YTFRKNVQ5WGh2RzRLb1hoMWJfdjk2MWZqNHNWSjk2bWxjTVlXXzQ5WFBabF9yMVczc2w4X2FrYXZ1MTVBU0tyZldvUjMtai13?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "IGN",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T15:05:00Z"
+  },
+  {
+   "title": "Fossil hunters uncover Japan's oldest known mammal relative",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUndLb0FFeHNvTUdCZHBiajZxeEpQY18tSkdtLWZQYmlOY0o3eGl5cDcwVFZXaEtDbExQVDFjbkpPbFFBd0pteW5INWJtSWRueHBZWmpzQWl2bmdsSzFHTHl2RU5YVkdmUWlET3U3TFYzWHVUQkQwZHNR?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Phys.org",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T15:00:01Z"
+  },
+  {
+   "title": "Scientists Detect Unexpected Signal Coming From One of the Closest Stars With Planets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZDVLM1U0cTdjNnN0RUM5VThtVDZ5MmROY0tVcjJoSUpXV0Fqam8xU0dXT2FrN2lpNmdHMEtQV2NkamFXM1kwc3dwT0RVd0Q3RWVXY21oc0FzbmZnLWFrUl9femRnNFhsMU1hOFh3SmxmelE5anVmSVc0d2JDcGJBMzRzWQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Futurism",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T14:47:00Z"
+  },
+  {
+   "title": "England begin Fleming era with statement win in SA",
+   "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Africa",
+   "published": "2026-12-20T14:42:37Z"
+  },
+  {
+   "title": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQUNZWl9talpzdXdRWHBpWUxnNkZwM3lxb08yb1NDSDFOTlNrcnRObWptU3pweWlJVFVLanRZV1dKTXBpWklJbzljRWd4WWlxb0lBRVRhLTNHRFVnWGtTcHU1aWNiSmVJb0Z2cVJpUHhuQXQzVlpYcmlWRjdfSkVTQnZHOUhHUlcxcGhYdzJmXzljTGZLN21uQU41eVNGSUVZb2c?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "POLITICO.eu",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T14:37:00Z"
+  },
+  {
+   "title": "Europe's Gaia telescope mapped 2.8 billion stars in the Milky Way. In the data sat a black hole 650 light-years away, the closest to Earth ever found",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSnlvOWxfR1AxNHBYdTl1SjA3T3ZZSGZVZHl3cmpoRjdMUkN1M1lvaE95YXlSTlRwWURGVUJtSkNrUWx0SjUzWFBfTm9taGpPSENtN3dvcE43b2YzOWE0MTNEdzlIa0ZlVk1peVRvQmpERnpyNHh4dWtHcW9fQ201clJGalVCeGVSaWxvQkFrTjlDcERTVTFBVDRNOTVWTFBIenh0c05Nc2V2aXdMQS05bVdETzlEdTEtdlcwa3RPRTEyWmlDNGNMb21xV0lPRno2c0dlWVFjLTRpaUNncjRiUDB3aEVLYWV4NGF0emlqcm9mOGNtaW9YZ2lkczh3WVdLdGh3SkJDZVdpUlc4dzRxSHh0ak9rRU1j?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Futura, le média qui explore le monde",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T14:24:18Z"
+  },
+  {
+   "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mRFlpWmNMc3JHZ0dOeXUzdGxERmtwdFVwYzhzN2RDWTlmZFo5WWlRYk1sLXdqXzF5SDQyWU5McmF5amFxTi1YSFZBMEY3ODlhaExuZERWeFVaNFZsNlltYU1wenB3NmYtQlF2Q01Kbw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Science Daily",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T14:22:55Z"
+  },
+  {
+   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "NPR",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T14:12:40Z"
+  },
+  {
+   "title": "Scientists Find Fossil Of Cat-Sized Land-Hunting Crocodile In US",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1o4ZlpBOTE0R29KVHFRX0ZHZFBPcDhnaGVLaFZ6dHJtcl9kQ1hnZGlaQnNvbDV6U2hiOWdQb3Q2cTdGd3BUenduNVlkT0tJSjV0eXNXQ3JVVUhBZDk2WDAtWllDa1VBckZtd01ncFUxT0ZNNElSWUJHRWpjVk9EM0RwckpvR2s4RzBXV1pxV19jOUlsWHJka09LZjJJbjZBN05BUXhaSUpidGQ2U3pmWjBOMVg4MW1pcWFnWExsVWdxMm9tX0QwRFk2M19BN2JwV0ZYZ3dSaEnSAeABQVVfeXFMTnZZU1RoRWdoZnZKdVNvQ242anFrUHY1T1ZUZ3hPV1JLNm5KRHQ4Y1U4TGVpNG9wdEZWSE8wYUhxZ0lJX2xUeDF6WEU3SjVRdXRPWjhuVUlyT0IzT2c5LWFYQnpaUk1nc2doOGZ3ZXctaFlrdFFaWDh5UHlJaUp6UlBjLWVRcVpRUDdRYzItQjlRNHdoY3U0VmVQWkhxOFJQY1pieFFlbTlwcFpPYVhGLWM2cVVGOWRhMVhWcmdidmVlb2RGd0dYTHVHcTF4VUxpUGNuUXplLXBLODZlM2VFWW0?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "NDTV",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T14:02:15Z"
+  },
+  {
+   "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXo5a0Z3dEZCbGxLQjR5QmtCQzhtVUpKemhsOUxWelk3UkZ6RFF0TDBSZTAzVG56U1Etay1aanlRMG1iSVk2ZTdwVHBqb0tzNHdTcmVMNmFDbEZwMW8wcXd3RURlMlo4Mk9fVlhfOGJmXzBpMzRMUzRydzd3aTduOUwydy1vUGUwT1lCUEJNTTJQQ3lzYzJuQUN5bWZUQVZYZ1loX2dnTTRQUXEtRmc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "AP News",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T14:00:00Z"
+  },
+  {
+   "title": "Epic's Tim Sweeney takes aim at Kotaku over AI, as ex-exec brands critics \"the low IQ crowd\"",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hWkU2QmlLX1NMZkZIY241R2dtVEhZb0dsRktFYnBHSzV6M194Vk1RXy1BQ3pTN0tSTW9iekFKc2dlR2JLM3lzQUlMZUN4QW1aTDViUjNsbmNvVnVUZktIMVVoc1ZUbnpKSTlUTmN0X0h0MUpC?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Eurogamer.net",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T13:56:10Z"
+  },
+  {
+   "title": "Putin’s G20 ‘Appearance’ Can’t Hide Russia’s Energy Transition Problem",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbzVPSV9kZmN4MGZ3Skh4WVdKbDFfMlhpdGR3ZEZBMEdFZFdBT3hzSF94V2UwWGRSVzl6WDNRaXJFSVdacWZ6M0ktS0R6M3RQU2dzTFRweERPMmxBZUtVblhkVFRhOTFwLV85TEFFZmtQZGJHLXBrLWdJeEN5RUNGN1Ezc1BjZkxXekVwa1JTaDI0M2NCeEZ1OXBTZ01DRTZRM29ZY2Y5V0ctcUNPUGpwUjhSQzVrQVF3THdDMkh3?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Forbes",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T13:45:00Z"
+  },
+  {
+   "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Science Daily",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T13:44:25Z"
+  },
+  {
+   "title": "Trump’s War on Iran Has Been a Predictable Fiasco",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RWnJMUi00TzFmYVBQZng0dzJrbzQxbnRRbXNaSWRUMkVnalhPaHdra09lSFp4OWpaeE8wN3l6a2ZrUWRJaDdtNlNCdDVoVGQxdFFLWnRRSlc5RjlyWW50bWk1OU5aS1hhZzNiVW53?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Jacobin",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T13:30:00Z"
+  },
+  {
+   "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbHN4Q3JGd3hCWThsYi1rREl4TmZYN1ZWb1hXT05EUFNWdElhYmlzeVhzYmtYcHUzZktRdXNPcEtRZmVpdmY2MWI0WlpnWlpkQUJEUldzSVRCQ1ZJQ3g1bVNGM0gwNWJuZERlN21MbnZBdW5BRlE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T13:12:16Z"
+  },
+  {
+   "title": "This Is the Measles Crisis That RFK Jr. Won’t Take Seriously",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUQyX3FqczBQQ01nSERZaExiUHF2TDBadjZNUmI5OVRraGNERG1maEJvdW1Va25od0hYLTM3dUtTR1lQWFNNdk4zUC1mTlVCcUlzN055cTlHVmFRUnpGUGZiRjNtbFZnbllrbXZHU3kxOXhZdzduYi0yVjl2RmxwNXhvN2Zac2p1QkdnZG1Pazk?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Bulwark",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T13:02:08Z"
+  },
+  {
+   "title": "Venus has a new quasi-moon, and it’s a big one",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udWhuTUE4c04wV3NWbkYtcVV3aThnTGhoNHFUWU85cXV4UjRKUkVuMmVvNFZYYXJhNFh1MzBHT0Q5UThhVk5vTmJkcEg1VGp0emdvMUV5MmlOS3J6S1pQMnBseVhfdVZfUnl0bXNKS1o?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "EarthSky",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T13:01:24Z"
+  },
+  {
+   "title": "Running shoes are booming. Wall Street isn't sold",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Q0JHVUF3YVRBcUowTTlyNy1sM25FV2FMckpoVnlQZklJOV9EN3FrSlRMeXliUUJ4QXEyYWxPbG93YThqT3JzSnkxX0xKM2ZROHFoR3prNGtZOHdVUXV6a1RqNUhhY3ZJczZ6emFnSzBtRlFmT1ZBNnZYYUHSAYIBQVVfeXFMTjd4RGdLTDdGTUxsWE5JU1V4TFhrOUkwS0sxS1I2WWFEUWJuQThUSDNSWGVXNUtrUW1MWFd6REw1WExTM3RSNjVPTExweXNhb0YyUFVxLWF3dkxOTkhQT1RHX0hKMlRTYjRTZmREaEZQQW9aVmNCNWJjMGtwOVduVnF0Zw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "CNBC",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T13:00:01Z"
+  },
+  {
+   "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nWlFqcFpyXzAxdGJxN2tQUERybmFBVmt3V0RhR3kzQTJidEdvT0daeUhlVmdPQ0pDZjFNcW1HSEZoVnhiSnRRb2NGS2w2YnU2b2xERWRzZHBJaHY2VWNzUzE1NUtJS3ZiSkl6LURYTmtzLVVYMWZZeA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Guardian",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T13:00:00Z"
+  },
+  {
+   "title": "Hisense Takes On LG With World’s First Multi-Primary RGB MiniLED TV",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEZnbmExV2t1aEpsQWcxR0F1bVc0UmE0VGVsQkFDeWxyQnNGRDQxQnFPVnNmZ3Z6RFpKV1FjQmN2Z3ZmLXVJMW9lbUt1RjcwZ1AteVZ3eW5lWno3dVdHRUswM1ZQVVFfWFMzaFVqUE9nczR2S25kdnRFR1l4dFNWZTVyeGhKZE5jX0c2SEktdmpndFNrV3YwaGc0WEY4eXp6S1VET01seTVfYUozZVhEQlRoN0lZb2p0dVE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Forbes",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T12:38:44Z"
+  },
+  {
+   "title": "At a zoo near Tel Aviv, a gorilla named Lisha lets her half-sister Amelia climb onto her back. Together they reach branches nearly 15 feet up, past an electric fence",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQdmF4UGRSczBwbTZqOFRob3Y1Yl9YYmFwLWxUVjNDeW5keEl1NTQyaUJPSnl4Zk5pNFhyRGViZ2owcGQ5dVFkY0VEZFd3SWNnZG81NXJvOXNjM1BaLWlCbGpIdEtYS1dqUE9LUXFMQWZkTUczTHNJX1FWYlc0cWtjeF9STC1ySEpacHc1TWdZUy1vdW9RempVMVgyb1A4ZHBPMFdqRnplU0FmOVlZcmo4VmJROWlzNWM1Nlh3aGhCdlRGTnFsbU5CWmJOSzgxTXpOTnR4TVR2OHhDVWZZY0RnTDA4VHVYLWJZWmgyZXl2UllCWDdUZS1SM2RyZm9SOWZCeHd3UWhMc3huVVZvZTd5SjJzTjg0SndWN0YxSklJOFNkUEFlVm5iLTN0WlRFQQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Futura, le média qui explore le monde",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T12:38:33Z"
+  },
+  {
+   "title": "Iran orders nationwide closure of government offices to save energy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zTlpSZ2tHMnRWWWtmRGU2TlJPanNTanN1QXBqMmNic0ZpOGpHSTJ2TkRVMjBzR1I1YjhGWDZSWWhBZmRLZkFhVXBhZTdRR0k4LXc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Iran International",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T12:36:27Z"
+  },
+  {
+   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbV9QZ3BWSGFSNnh0UTlyWTVLc1VHdFVYU1h0b1N1a2VIeTh6R0RwenJBQnJzdUNuWVFZTHNENlVtQmppZl8zZm5JY3NjYktrRVdkLUF3OTN2ZFJib0loQ1gtcmZqRmNjTjJsOFBuUHJPbG9CbHVpc3Q3d3ZWdVplQXVxZzcwa1NWZ1NxZS1sa0QzMHZSSGpYYWJEaEJ5bDRrdjlTWEQ4a2p0S1hsMmJhS1BpNWhqYi1hUTNHejAyNA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Ars Technica",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T12:05:36Z"
+  },
+  {
+   "title": "A fossil hunter dug an Ankylosaurus skull out of Montana's Hell Creek Formation in 2024. It is only the fourth ever found, and the Smithsonian is showing it through Jan. 3",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxObjRoV0ZQTWNpbW11NnJiQ1ZobEMzN3hVVlNCY3VQSXk1cHo5eDk2ZGZaYnFZbHIxVmF1Y2huOTBVdlBpOHd4Q1RoOE1WcUZ0cVZfVXRTQXg4UFJkdW9VamlGTlVUeFUwb2tKMHd0Y1g3LUxWR1JhZVA4TVRIU2I1NjlKTjkxakZyUHc4Wnh4SUgwUHJ6Z2dOMWVWQlNnT0lkMHZjYWFrMVlzVU1lNXNBYTZUMmdHVXMyZEhEQ2FFUnVuR3Z5R0MxX3V4b2pxam92NjQ1dTEzYzlmRk9YZnZ0dVJYR2F2WnFHSzFJWVFlRmh5bHlHWlMzV213YmNkUWNYdjJzcEdQcDNvV0hZZllxMGtsSlMteUdXZlA3c1RtM0FQSi1vWDVOaGcwZjJ2bGhaUklFMQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Futura, le média qui explore le monde",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T12:04:39Z"
+  },
+  {
+   "title": "What is ‘holiday heart syndrome’? Here’s how to spot it and when to get help",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOF9qd2pNZVlqWm5ZM3VacmUtYkw0UUJ1RW1MQl9ldXJoS3dGM19UQTBxTllpcWlDQUw2ZWlsbXRkdUVPOGJxanhMSkJ2S194S3RnZ0YxUHR6WjkyNXk5N3ZNUmtwdGZOcGI4UnVmTWt0SnZIUWtXWmViTjlvTktNRGJPbTg1UFpBUzF4clBRVFdJV21W?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "San Francisco Chronicle",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T12:01:14Z"
+  },
+  {
+   "title": "The AI panic over passwords",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc21PdDJmYnV5UGxMaDIwTnBwRGZ5bzRzeTNOX2VDZ1RmUkpKU0t4RlVpa05mWjg5NlhRMm1tX1Z5VVU5dG9OXy1Zc080MGlHODNRNFVpb0J4dEd3dGgtUm5ySGl4NENhV0J3R284TzhKMllpTEVRb25pNU9HUFc4WTRPbEdneE0?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Vox",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T12:00:00Z"
+  },
+  {
+   "title": "Jordan executes nine people convicted of terrorism offences",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFJtVzI4aExXZDExU3I2bWdGbVg2ZDRhaW12WEFOYXA4WFRfbWpLQWprNDVTYVlNdVlMUkllRXNra04xaTlSVEFIMHp2WFNhU1pDZElwellqeXJ0UzR4bG0yZXVsMXlOclpuaHpsQ3JYaVMwVTROWkZ5LXZldi10MDNRLWUyYmp0VkotbnlId2NvQ3VQWEFRRWx3OA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Euronews.com",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T11:48:45Z"
   },
   {
    "title": "Jordan executes three men over deadly church shooting",
@@ -33,66 +2871,165 @@ window.NEWS_DATA = {
    "source": "BBC News",
    "publisher": "BBC News",
    "category": "World",
-   "region": "Global",
+   "region": "Middle East",
    "published": "2026-12-20T11:32:25Z"
   },
   {
-   "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
+   "title": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZHN6WXkzTElKOERvTmFlekVMTFh5NUpGNWEzX0hnRkxNVkF0alFQWk9fTkVJMHg3UmtMU0N2akF5dE84bzA4cng5NjBPcXJ0OHFMU05kVFlxbHU1NDlSdXkxSjVMUkRNUFVvYjk2TXBJQ2k4OHRBUFNjaEVyX043dFVpeXpjR2VyUE1oV3JXVzVWeE5PMmhTSXh5dU54VmlMTzI0M2NmaGZJNHI1cTJLY1JoX3YtSURxNEF3YkVqWF9raXl5ODYyaXFCTXpQQWJuMnc?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Kyiv Independent",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T11:14:22Z"
+   "published": "2026-12-20T11:29:32Z"
+  },
+  {
+   "title": "New details for Resident Evil Requiem DLC seem to have been datamined",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2NJU3l3X2pqaWo0QWVwQlRkcnd2SlZMUTNmakx3dHZhOTMyRnZHcUxjUklFM0ExV2M0QUgzUWd3Nm9qOUNNTWh1NUhCM3hlTHdCeWRTTmhIMllaX2d5T0dxRFlVTVVKNDNIeG5SQUhTdkVHekhoR1laRFZvUHA4VmNlUDh4anBvZ2had3pON0owQ08yZWpOcDBwcVVfSFpIRlpqV0lNWWs1YUFw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "My Nintendo News",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T11:15:55Z"
+  },
+  {
+   "title": "Winter arrives followed by closest, brightest full moon of the year",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenllS0YxbWt6eHViTHhoaVRwN210LTNPamloMHhINE5VZmRKNkdZNlFCS3FVLWMtbWJ0ak5TYXdPamJhdGpOVjRCUk01SkF1Sm1KMTgyZDBiaDFCdWRSSktNWkJzMzVGWUdxVWdYVmtGUW5aRTdTNUN1ZWV0b0FvbnNfYVQ1TFZmV3pSNUhkZ3FuYllNOHI4SGNVSGhxWUdQeGU4TU1WYWFWU3dP?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WTOP News",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T11:14:12Z"
+  },
+  {
+   "title": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmhmNk5aNlF6LUNwdld1a2oybGt6dlJ1YnRUWWpKS1NlVGNhNTg4SHdfbm9KLW92VU1pdFlyWFpTUmU0UUdWOVE3cjBTT1ltWkthYXpFamxMbVdLbkxvMHlNUGZmd2xXTjkwS0FvdFUxY282dWwtci11TU1RMUZWVW9VRDY1U0wwcU95aWp1QWRGNUg2eWVBalMzbXdsVXBPcWllZlBxR1lFTWJzZW5QbFpLZ3Vodw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Bloomberg.com",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T11:08:08Z"
+  },
+  {
+   "title": "NYT Connections Answers for December 21, 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTROUHpnSWxTOG9WRTFnUHRXbEQyNy1FSTltMy0yMUtfLTQ5eVV0XzQwZHIwakROVHRQMW1aenFiZzFpNWhMMXZqa01IdEVTV0habmp4cDNDX2lwMnkyZEgyaERSVExXTlp2R3pLQjNUSWg3cndPLU1vX3V0TGNmbTk0dw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T11:00:08Z"
+  },
+  {
+   "title": "'Unraveling around the world': How Gen Z is blowing up what it means to belong to a generation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTltRE1mcVhNd0VFTzNBNjZranZfeldBT0NQQWFyQjFFemE1MjVrVWoyd1liYWE1VzBfdVBDY1pNeE5uY0VXU0RUdVN1a2FsRWRRaHhTYk9QdVp4SjRhaHJlV1dEQVphaWVyS2ZlUXlNZUtQYVVhencyemZqRV92MTJIRkVUT0dVaEFacFlFbHgtTERxTm9COVJ2MGNsZGR4Nkpvdk05LUJ4VFU?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Fortune",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T11:00:00Z"
+  },
+  {
+   "title": "Filing Your 2026 Taxes — The Biggest Changes You Need To Know",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHSDc4R1JkRGxqVFJVWldsX2h5ZDFPQ2NzdW1ZVTZQZFh5cGhJTUN5eE41dXRMUUZqN1E3b0gtRHlDNmxyNDBHdTJlQ2I2ZGtYUlYxMUFGLWZ6elFnZXE2Q2tWdWFsS2gtempjN3gtSUFjM1VZWUFvYlh1cVM0ZzA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Forbes",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T11:00:00Z"
   },
   {
    "title": "Scientists Blasted Diamond With a Projectile Traveling at 6,500 MPH, And an Incredible Thing Happened",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc1NaTzRuT1gyZVFhOHVGWGFNOWh4U3Q1cU5sS0UyME9yVzFmVnRpYjlGY3lDZlBQekVLN0dyeklTSkVfTGk0S3FuSVYySW94cFMtODcxeUg2NmhNaVRqcG5wZVNHd013anhkcnNJaGJlVE5TNFNMRmhZeGxJdkFZUDdrWjRGRUEyYkpRTUx2OHNWSWo1NXNCUFd0US0yNnUxaWduaGtYYkpMSXNzOWlqVDIxZU9zUTA2MnJVdzltYmFTeHljVjdJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWGZKLTdTN2g5cDBobHNyNUpHOThPdVc5ZkxqSDJHM0JtTWk3Rkp4NXVEREpLel9Da25vdkFkSjloNnJVaDJSTVFvRDR2V0RrV2lveUd4VERKbjNnX0t3amNuZFBsU0VOSFlzc241Y1Y0MUZrbUlWejl1eVBZT2IxblRkamp1X0dTSDZiMVg3Z3BZZkkzWHNEb0pDY3pkVjlwYV9BNGlTRTIyZw?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "ScienceAlert",
+   "publisher": "Yahoo",
    "category": "Science",
    "region": "Global",
-   "published": "2026-12-20T11:00:30Z"
+   "published": "2026-12-20T11:00:00Z"
   },
   {
-   "title": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
+   "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQajdKV1ptUXRUSHI3WHNoM1d5YmZWRExzMnJHeHNrUEprZ0tvWkltQUpPaUl3UFlDNVRfeVFQc0E4cFI5SzJGcTRwYlJIRlRMcDJaM0RLallzdXJHVWNhaGRsVy13Sno2MXdzenR1WlJkbUtxdTN2WjNGQlZmc25EVy1FZDE?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "CNN",
+   "publisher": "Financial Times",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T10:49:42Z"
+   "published": "2026-12-20T10:54:56Z"
   },
   {
-   "title": "\"I'm not sure if many Europeans understand just how dangerous moment we are in now is\": Kremlin insider explains why Putin sees Europe as party to war – The Guardian",
+   "title": "Pakistan and India summon diplomats over border incident",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWVJyLUlNV0ltcFpJUVUtVkJoczNuQjBuSld5a2xsR3V0bHIzQXF0RUVNZ0k5ZkF3clF1STY0T2g1MHYwTVN0WEEyZjNZSUEtWmhSOE1NYS1fMWJkdi00LV9EdmZJUnJpcEIyQThQOW5NX0RYemVzaURUczBnaUNkS0hIWmVnVVVPelJVeGJRZlU4VkJ6Ym9SSDJfQ3N0X0NjdkgwMExMbzFzU0ZXc0lSZHNXS1JhZVlTVXpTWjhqSlJXU1pPQ09LR29TWXg5VTk3bUd5MW9ZWm4tTTdSeTlUSTQ4UnRJTTNJTFZSWnNCcVNWOXEzdlVyeVFaSkxUNnRZM1FtV0ZDOWpCSWhoXzg2UWQ5bzAyVmQ4VTgxalZacFFDUkdISVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Euromaidan Press",
+   "publisher": "Al Jazeera",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T10:23:58Z"
+   "published": "2026-12-20T10:42:29Z"
   },
   {
-   "title": "Smuggling Balloons Carrying 3,000 Cigarette Packs Strike Ryanair Plane in Lithuania",
+   "title": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xempiZ1o4NElFRUhwNlVTV1lNNFYxaV9IdW9YdHBZM043UUIyQ3dyS2k5Z0xzUjMwa1Y2cElGelNhMjZrMjN5eGotYw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hWnF2X1QyQVlaT1EzQXA0QmllaUdtYVpETGxNbHVCTDkxR0FDUXhaa0lxVUFIa2RtZm9pbTFUd09EYlZUVFpJNTZzaU83YUI0YWpCYzdqbGRYY2FLNkhuZi1ZbjM4Sk9KV2FNS3gxOVNLYnRhQnFaczh1b0JXTXFCRENqaS1tQ1Mya285RHRHbVljck1EMnd1ZVZ2NkhBRTFhbkZR?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Kyiv Post",
+   "publisher": "WSJ",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T10:05:57Z"
+   "published": "2026-12-20T10:30:00Z"
   },
   {
-   "title": "‘Just Till Payday’: After Food Stamp Cuts, a Grocer Drowns in I.O.U.s",
+   "title": "Nike’s Comeback Remains a Shot in the Dark",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHB3V3NWcVliZmZ5QzZWMWdRdlRoTFVKLXNqRTFSUHNKWVJIZllIQ2pNMXF0eWFKcGVneHdUemtTdWNrTGEwbWNEOURtVHZNTUcwcnl6a3dBa0IxQ2wtRUg4YzRKQkJYa29FRFlZd0RyWW9odUVVN29tbUN1dHZuYkdMTXFiUWZuTVBsdmZGVQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "WSJ",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T10:30:00Z"
+  },
+  {
+   "title": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSHdTSHRyS0VUemdRR2drdUFCMVg3SFJlcVVUcDc4bGRkNjhjNVFMdFU5NXFnVkhER2NtdjBrUW9oQmwzNWVUTzAzZC1WTGpYa0tCRUcwcE1TTG0zdm5nRmxCeUgyQjJyZWYtX3pBWXpaRk92d0tQNGtYRDZhUlpaUFhwei05OUhiVWE0cmJGdUxpN2ctdEpVQzB0VQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "POLITICO.eu",
+   "category": "World",
+   "region": "Global",
+   "published": "2026-12-20T10:21:00Z"
+  },
+  {
+   "title": "It's 180 million years old, outlived the dinosaurs, is the size of New York City and home to the world's most dangerous bird",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SNDZ3aGZ0bkMwVFhnUjF1QmRGSzJianNyaURpbjRKSVBpVUJ1ZHYzNEQ5R0MtSjExeUNUYjl5LTRIaGxLSFVxM0N1OUVodE5HMkl6U2VmcjRKcGhnREl6OVYxVE1lUHpfR1YydHdndXNKWjdE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "BBC Wildlife Magazine",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T10:05:14Z"
+  },
+  {
+   "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yMFYyNHQ2RWFRZGk1czBhMWpGRXNEYXZuYVZHTE94RV9aX2xtVVpxT08xOFotZFVEVEZCWUlaY0JQSUFMc1RXc2w4eE5mdXFxRFp4cHhMNGcxbXh0YVF2MzF5Z281eUZGdXdhWGprdlNPZXZHZlh2S0pqR0o?oc=5",
    "image": "",
@@ -103,29 +3040,62 @@ window.NEWS_DATA = {
    "published": "2026-12-20T10:01:39Z"
   },
   {
-   "title": "What women should do when bladder leaks interfere with exercise",
+   "title": "Penn oncologist on 2026’s ‘dam burst’ of cancer advances — and what could come next",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnRTSjRUcXdpd1A0dDYtdGdRcTVET1pZZGI2LUlUX3Z2NmhXUU5BeWpfd0tNMkZWOTFuZHkxSUpNZTNFZjlDWjFIM2tVanhQVnFqOW1xZnlobTloUUl5UU1qMTh5N3plcllyMjBFM2pHTFNjTU9yNEg1amxxWmdaRzVR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWcyc0FUa3JPRHZydkVVSHhGNXR6V1RZWTVEb1lBRjc4dlVmYVJMb3NuMnRqYUFRQ2xMc09uZUlDbTN2UmRtMTFlZHZSdWFtUnRqUjBMdDVHRHMyZnBhX0twMDQwRWhWUHA3amh5dWJocjhXUWxBMTJLdk95ODVkc2dVM0ljUjhqcnZoRjJZV2xIUmdDSjBHbGhZbmJhQVJT?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Inquirer.com",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-20T10:01:00Z"
+  },
+  {
+   "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlpPV2l2WndtQm5icnJWcUxhdXM1TE80RTg4Q0pDbW9aUzdXOS1PbjBrX1dQM3U0dUJTREFJOWpaWm5KaGtqUVdBQWE1WHk4UzVhVVgyTkplRDliZWZXNDdWUl96UlVBcjE5Zk40eS1BYk9yN0RaLXFyUF9IZUtWRw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The New York Times",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T10:00:46Z"
+  },
+  {
+   "title": "Thousands of Unusual Fossils Reveal How Life Recovered From The Worst Day in 500 Million Years",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGo1NkxseHRDRW9GOC1Ma0hxLXBKNEhBTmw1aVMzTW1pdmpFcHk3WWtSU3pnTkVNVmt5b29nSUNqNHEzVTJ4cXpwRFZpTUZNYmdUZWJHYmYwMHkxMmYwcXNuaW5PdHQ4ajRUcjA5d2t6MnhOai1DREllX2Q0WUotUC05ZW5OQ0dZcnZGVTh0QTk2Mkx6MU1qQ0ljdVliQ1dnQ1NoamMxQ1JjM2FsUzd1bmNfYm1hbXVrQWJxVXMzNHM?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "ScienceAlert",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-20T10:00:30Z"
+  },
+  {
+   "title": "Nightmare before Christmas as cyberhack hits major grocery chain",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOG9HTmZmOTBPNzBlM3JGOHJCOWt2TkUxb3daNzA2X0F0b2xqTms4MlJEMUs5cl9wal9rUUlvVlFvWjNPajFxY2hlTWJYOHNDR2tMWTZBWHg4YzhZdFozOTRXa3hQb2RtZEVHX3RndkMxbnRWZlI2UlQ5ZjRaLTI0c1Iwd1JVZDRuWW1lNjFaMHRiN19M?oc=5",
    "image": "",
    "source": "Google News",
    "publisher": "CNN",
-   "category": "Health",
+   "category": "Business",
    "region": "Global",
-   "published": "2026-12-20T10:00:22Z"
+   "published": "2026-12-20T10:00:21Z"
   },
   {
-   "title": "4 million Americans have no vote in Congress. Who represents them?",
+   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWU2YnY4UVV3YXluemZWMWtNbWREQWlRREZoYm9uR1R0ZkNJMlhZWUdMeXIxX1lnZFA1YmJYRlZPTkFGQldIX0NnajRZc2xQWFllRmU4cDA0Znk0VXFQY3BKa1lFbWZBQzNvTEludTg4WUhhb2VfWWFWREllcWpnSnNR?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "NPR",
+   "publisher": "The New York Times",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T10:00:00Z"
+   "published": "2026-12-20T10:00:16Z"
   },
   {
-   "title": "What to know about Trump Accounts — and its $1,000 gift",
+   "title": "What to know about Trump Accounts — and their $1,000 gift",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2I3NS05RjFhd3JOV05LbE5ISWIzc04xVmxMYjlTNEZRakpvdFZvNGV5OFF2YWJoUGFMa0xqbDBWeEE0X1V1ZUhva0EzLUw2bG9EcndSU2F5VTFKdjc1SjJYeWdJZjBoY0l5QkotaVI3UGxFYzNFamlLZDRhXzhLNzA1R0lncWF1TG5SendwWjA4UXRjYUNJWVdXdUl5dw?oc=5",
    "image": "",
@@ -136,13 +3106,24 @@ window.NEWS_DATA = {
    "published": "2026-12-20T10:00:00Z"
   },
   {
+   "title": "GTA VI gets up to 120 FPS on PS5 Pro with open-source frame generation mod",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclgzQlZjN1BXOUlSZldOM2doeVkyUUpTOGZJRDZSYW85TzBvVmhERGo5LVVJV3h6ZHFMMW9IVFpnaE1ZYjZfTi1aY25QdmNrQk5TMExSbEdBemdnUjVaMjNqWlM5SkplV3J5bVU0RDVRUHdfN3B5dEdBNWZWZXg1Y3NPX2pZdzVRc1M3T0k1cXpEUmctZFdCNko2Q2UtUGdobUM1ZQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "VideoCardz.com",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T09:39:06Z"
+  },
+  {
    "title": "Iran bans sale of GTA 6 over violence and nudity",
    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
    "source": "BBC News",
    "publisher": "BBC News",
-   "category": "World",
+   "category": "Business",
    "region": "Global",
    "published": "2026-12-20T09:37:08Z"
   },
@@ -158,15 +3139,15 @@ window.NEWS_DATA = {
    "published": "2026-12-20T09:23:15Z"
   },
   {
-   "title": "Xbox gets seven new games next week, including Warhounds",
+   "title": "Over 400 Russian Soldiers Killed or Missing After Returning from Captivity",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JUjNKc2ZlMHZOR0ZEcGFPenpoR3RwNlh6YkdWaTY4SmdiWlBfa010ZjNxaExyZ3VDQ2I5UDRuem1jTUs0Y2RCTW9KRkdoYWIydjEtMFJGcTFLNmFueG9qR0d4RnpkQm55WjNLUDZaYWRHUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa1RLa3FqUWVJVks2NHRiVHZFMTRmRHN2akpPc1lZR3djZ25GNm1hM0VRNVhhUV9yX3FBQjJ4emJJaXMzV2MyZVZsV3kxeFBWa21adjVJLVo2NlNUZ3ZHY1RsSDNpMFdoTHJkaDZnNDhDekdFaklURVAzZ2JOX1dDVm02RzNzM0lzcV9DaGRkZktZMFJlWWlfUVpoaERoNFQxV1A3UFNoa2ZUdw?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "TrueAchievements",
-   "category": "Technology",
+   "publisher": "Мілітарний",
+   "category": "World",
    "region": "Global",
-   "published": "2026-12-20T09:04:23Z"
+   "published": "2026-12-20T08:47:07Z"
   },
   {
    "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
@@ -177,29 +3158,29 @@ window.NEWS_DATA = {
    "publisher": "CBS News",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T08:42:31Z"
+   "published": "2026-12-20T08:42:00Z"
   },
   {
-   "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
+   "title": "Zubiri was pressured to acquit Sara Duterte — Lacson",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMUpaem5FVDZCYURLYlJnNTNWQkx5UXVYSWNuY2U3S3ZLZ2V1Skx3dk9zS3FJODZYT1k3bkRvbWhTYS1uQ1U0cEZsc05pRzN4UTNLSUVETWZPazZteXVmT3pid0hER0d2TnVQNkpkNzlvRFdhUnVGZi1DSUxyUW5McEl3X1Q2RHZlYkJJMHhR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYzhUcmliamdzd1VMLUduUmlSUDNfZ1lPWmQ1b0RPYnF4eXZwcEU3WVFURGEyOTZzRlBQeThDY2dsOFI0UFpLV2h1R3hVNzFEU01IRFJpNkNPUWd1REFzWHloeXNvenp6S2JYOEdUTVdQTXp5azJCZEpFVFNGVlp0OHhheHdXMVU5RjgxcGRlZl93MXliOFhwY0dSWTcteVdWbjZJ?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Euronews.com",
+   "publisher": "Philstar.com",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T08:35:38Z"
+   "published": "2026-12-20T08:10:00Z"
   },
   {
-   "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+   "title": "Japanese retailer responds to rumored January Radeon RX 9000 price hikes by slashing prices, RX 9060 XT 16GB for just $247",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU1hXR3JqemRVWlBhMWFDb0xGU0xUSXNFTXpRUnA0ZjNpQmZHQXMzRGF1bEw4VmFoUXdUYXdycTBzQ1Zka1VJdllFN1Z0cFZqc0ZFSlhsNngwS2tEeW5WQ2VKX203Uk5iZ3NPYl9xUGZqY09OUGxYVXdzb2kwS3N1aGh4LUxDZFBiTjlfWF9MWWtCM2NhZC1wR29kamw0bHRsMk5LMTN2TFJpN0V1TzBDMVd5czNTOWJFaEFVMXdjV2RrN3Uyd25QaHpadDB0SUliQWR2NTJhem5hbTVpSmZlcENn?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Reuters",
-   "category": "World",
+   "publisher": "VideoCardz.com",
+   "category": "Technology",
    "region": "Global",
-   "published": "2026-12-20T08:14:52Z"
+   "published": "2026-12-20T08:07:55Z"
   },
   {
    "title": "BBQ was used to heat home, fire service says",
@@ -213,26 +3194,15 @@ window.NEWS_DATA = {
    "published": "2026-12-20T07:40:58Z"
   },
   {
-   "title": "Doctors could have saved my husband's life - but they let him die",
+   "title": "Doctors played God and let my husband die - they could've saved him",
    "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
    "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b19e/live/60265c20-fd25-11f1-adc9-23e6e114da34.jpg",
    "source": "BBC News",
    "publisher": "BBC News",
    "category": "Health",
    "region": "Global",
    "published": "2026-12-20T07:27:37Z"
-  },
-  {
-   "title": "Israeli strikes on Gaza kill 11 people, including mother and daughter",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmV4a3JrM1k1eDByNlZnTUpnRzlSTVdLLTNFUXRoaER6dVh2ZVNsM0xnUnUwVkxNTnpzYlVjLTdRSmw2R3gzb184ZmdaaEdDLUFzcmNkalNUUHYzbnV4UUp2YUN3aHMxRndsOXY3eVI5S0wxMkJKU1BERFYtQlBFNWNwd29yaWktb29JQVE2Wm9aTExvdkFPMWtrbUQ5NnFSQlNwM3pOYzc0aHBlWXRMX1g1cVjSAboBQVVfeXFMTy1YUkszbTdVYVFCZGpVVG11ZjJpM1JZZ0FQWEh1TUhaSHZOYkMwTDcxMnBaZjRlUDNjMmlzeEtob3ZTNHg5NGZVMk91bXJSVks0dWJmSVJGQkZCWkwxRFVrbDk3M0RwbXJJX2pMVVltYUJLX3hfeGZnSkVWT0UyTlZsOU5pXy1vbDQzVS1OTzVnTUp0RUdOV2hwMnVJcnhaLVBwcmNBRER5MFdRdUFYZjFvY0ZSX1VsQVZn?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Al Jazeera",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T07:13:12Z"
   },
   {
    "title": "Ancient woodland purchase expands nature reserve",
@@ -257,15 +3227,26 @@ window.NEWS_DATA = {
    "published": "2026-12-20T06:47:12Z"
   },
   {
-   "title": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
+   "title": "MKBHD Calls Tim Cook ‘the Final Boss of Not Answering the Question,’ Explains Why He Quit Interviewing Tech CEOs",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hhVTM4NjFHMTR4MG1XV0VVeFFmdGs1MFVSazVuTTdQb0cxNjVmb2xBckh0ZzBTVHJadE10bldhbDlPNWJWdl9LTmV1cGVmbk50eGY4UVJMOHRGZjFoNWlqWGZRQjVrYjEwVFNKVjJkR2MyYWtPMFhyZVlSU0lJMlVSSWkyM0FrX2NYZGtacGswM25rMkhfb2hUaHlyMUxrejVRcnhIb1dSbUhVY2FSOHJB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0lQbmRVRnpMT2hkc0lFNUFCQ2kxZTFPWVVJaGhtc2ItR296YjM5YnpUbnVMZEpORWR3RkJ2YXFsNFZVaEhmMlctaEhzUEtzRVFJZHBYQUhhaW9kVG5aaGlQNXNJUHl6Y24xaHNRdE5ORVVXYi1xbzNOcXBpTXpHMVltTDk4a0xtTzctbkxoeC1zSlNlOVVMVTNrZFYxZXVO?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "France 24",
+   "publisher": "The Mac Observer",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T06:18:14Z"
+  },
+  {
+   "title": "Ukraine's human rights commissioner explains why no Azov fighters were included in latest POW swap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KUmhfeW1kejVObWRXakk5bkhVTmRFUmJCLU9FaWgwdG91U0M0RDMzaTlWMjVuN1gxS3ZLVWZrMHZ6bFdYbmlSX2c0RmRiTUw3d2VmZFpJdXlfZWpfZ0tKXzR3bVPSAXBBVV95cUxOdTl5RnhMVU5iRXpwU0NnVE1XQUZudW0yNkRmWkV4NXFtZlJ4cHlWNkpEc1UxMW5oaGc1cTZlc0ptUWRwOU9YRUVMWEFyUXFwVVAyNUNzUzFnd18xS3JyMkgtdEZ1bXVsX0w1NmlTdmIx?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Українська правда",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T06:45:19Z"
+   "published": "2026-12-20T05:54:00Z"
   },
   {
    "title": "France deploys 70,000 police to stanch protests over high costs",
@@ -276,106 +3257,29 @@ window.NEWS_DATA = {
    "publisher": "The Washington Post",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-20T06:35:03Z"
+   "published": "2026-12-20T05:45:00Z"
   },
   {
-   "title": "Senate passes resolution honoring WNBA champs after objections from Ted Cruz",
+   "title": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXFGWG54MzAwSDVtaFpVWFdsSXkwWERyY1d6Zm84Y01uSURERDJUR2VhMnIzYnVpejFMRWZIbEdMUVJ1ODFCbThRVjVKYUkyRGtXV0dlaldxcW5hUklYNS1hdktvRTEwWFdLUnFFS1h1Z1c2Nzdhb09ZYnhNTnlndlpqSjNWQWFQTkFDSVpSdnVRVWNycExITGhnazB6b3JaUTRfZGRCYUpHVy1Gem1yRlVyQ2xGSW5IQ1BWWS1heTI?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTJWdWU5dm1wMVQ2c2JoYTZGWjBldks3aUFUWkI0QjJFcnp0Q2dRdG5aZ2lTbFRBNUhyTFhncWRwMHQzcTk1aUc4TGdsSmpTUkwyMFBfRXVxcEY0YlhFb2pKSDlZZXJCeDNGVVZlM1hyX2lua3dUTDRTMnkwMmp4enpNWTk5SjRDVnJwZXhrSDRQVUl5Y1ZhYjdKbUMzdm9fRHZjUnkxZlEzazJSS1ZV?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Washington Post",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T06:35:03Z"
-  },
-  {
-   "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiU3FiQmoxVHlYamtpRDlnMmpPa3puMUFEVkZ3UHh5elhhazFJT09tSEpjYkEtTVpQR1hOazk2dmtTZS1BbTNibDhPZWQwNXVzZ3NoRm5KczhEVW1CSnNJdUZBc3NRaXpvRGE2dkQyMnVhd29qZDhSclQxaw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The New York Times",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T06:00:07Z"
-  },
-  {
-   "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2xvaGdfdEhwQWZvN3pxSjk5eS1EZjZrYUczZEVoWnZhLXVSanV3QTNJUnN1VzZTVG9PNk4tTXRhVjVqOWxENkdoZkl0VEg2bW1nTWNPZWZvaDF5MVFMSERuZlVKTHJLc2tBZWpHaGVjMkc5N1ZwSEpxdHhubmg4RlFEakc1MTdNR19SMjJ6T0llcEtyd0U0ejlyWEtVQWxUZWl6dmpMRm5ldzRKUkhxeWNGUQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "AP News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T06:00:00Z"
-  },
-  {
-   "title": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlV5QWVLYmhVV1hEbzhOYzR2Um1rdVpmaXVMSXI4NTRQdVNZdUV5ZzZkUi1wbkpVM2pzSjVrT0EzTnVYWl84ZWdHalN5bU5lZksxV2JkcGxSejlZaGJsVWVZWkFVa0Q0RVY1dU1RQW40dm0tbFd3aGtXN0hZcTd2ZFhiYUc0SEJhTzhHZTN6MGFSZ25iUTRJVzZnS2VFbmozZ01yQjNXVU1tQ0gySnpZ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Washington Post",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-20T05:32:35Z"
-  },
-  {
-   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-   "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T05:26:43Z"
-  },
-  {
-   "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "AP News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T05:11:00Z"
-  },
-  {
-   "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEwzZWc3SzlOcmlGcGV5WDMtVnpOekJfdzlhcndRSHc5ekZiU3JwOVZMcmZnaFRXZ0hMbnlGU3ZlSVhoRUlEZW1ub29SRGRFWGxHQjd2SEZzaFhMTDI0WlNFUmpoLW1KdkN6WWpkV3p0WnVrOXVIR0FmZ0RGdjlUQjZaTWc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Financial Times",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T05:00:30Z"
-  },
-  {
-   "title": "Year in a word: P(doom)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ2hKVXRiN2RtaS1WWWFOLVREZ0VfLUVEeWM3am9mYnJ0VS1YM3FoQnlzeXJjSXpUNV95LW9IQ01DSkxqeXBEb1hXdjRqdENiUmtKWUxndWRNREtfQi1Scm5zcWJFVTBESmp6dUprWFI4N0NZZzUzT0lhdnZCRUI3N1l6OG8?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Financial Times",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-20T05:00:30Z"
-  },
-  {
-   "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0ZvQ2NaTGlJX1NPYmVHY1QzT3lsVFgtRzlvcVR4MkpBWDRzRVdBRFpIejFXWFFQZWZUU2wwcnpzQnRzc08wVzZMbm1tQy1tRXBPWXFFdDJ4cDJXdERBS3V4TGdHWlc2WnBDYmVGeUltX3VsbXV1c01kU28zSnNuQXVyYUFtY3ZyWkdub05aY20xUXNoUVd6R0h4am1TQV9fcHZkVHIzUnhJNkNQWU1wUjlSOVRUWGcxdkI2ZEdB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Space",
+   "publisher": "Bloomberg.com",
    "category": "Business",
    "region": "Global",
    "published": "2026-12-20T05:00:00Z"
+  },
+  {
+   "title": "Don't Panic",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qWnVVcHVQRmVBUVhGZTJmckhGZVdRMzZZQWlkTWNJWk5JU1lZbmNnX3RFYUQ3c3o1U3R4ZEpjaUEtQkFLWFVGb3pfUG5aTkZSN05GajMtUHFhZEtvbFpJ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "SpaceX",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-20T04:57:11Z"
   },
   {
    "title": "Residents concerned as cases of rare cancer emerge in Riverside County",
@@ -389,39 +3293,6 @@ window.NEWS_DATA = {
    "published": "2026-12-20T04:19:45Z"
   },
   {
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-   "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T04:15:07Z"
-  },
-  {
-   "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "AP News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T04:13:00Z"
-  },
-  {
-   "title": "\"Buy A Man, Eat Fish\": 127 Terrible Designs People Roasted Mercilessly In 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TM0dvdjhNMzYxOG1tTERhbFBzeEtGUkltWTlxbnBnUEJNbTJkbThsWG9ic1FuNFZhNEo4WE9jekVQeDBmNGd1NWFKQ0Z2X21naHR2VjdCMmZNNmstS1E2SQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Bored Panda",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T04:06:27Z"
-  },
-  {
    "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxUzl2Y3hSdEh3dXJiNkhIRFBJeC1iNjhYcWxuRXUzUnZnck5IMXQzSTJSOGFtVGlSRENENHllRnNhaGEzOXVPMlBzak44RXNiZmM4NHA5eEpRanlwb3JmcXd0aTVyR0F4RldKa0Zqdw?oc=5",
@@ -433,70 +3304,37 @@ window.NEWS_DATA = {
    "published": "2026-12-20T03:57:23Z"
   },
   {
-   "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+   "title": "Dinosaur tracks turn Abbott ranch renovation into a journey through ancient Texas",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOFVQZEF3X3YycG9TYnRyRU9vZW9zODdiUGhFbVJzS1dYNFBjNS1rYTdXZnZqSi15b0NrRlBHdUU0YTBfc0REeGdHWGxrLVRmU29POWRIX2xVbWFMNU1Ed2lkZHU3c1JHTkxab3d2dDFGcjVkZXdqbEU5WERMeVJjdWM2ck1LcmlhdzlycWtCMENsc3BNOS0yaWxMSXNNb0hZenlEb01oYzU0NWM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMmlqNlpwR3gyTmtTSnlXWWhiakktU0pZeUhiUGJ5dTRJZ2Y2SlF3TFNJLWtGUnhQQ3FjYmtTX3RfVXRGWVRRQlowbkU0dXpjbmxNTnIwT20tUEVBaG51TGtIWENHM3I0UEhoYWp3RWtXWHMtN2pZclhaSmc3Ynp4RmRBZWtfS21yXzNyNGRzeW4wOEVXVFRIeER2aHpsWUdRUjVkV0doUDVJMzl0Wm5faExR0gHGAUFVX3lxTFAwd3A1SWozaDctRW5JLVVzSlg1clpMdTlnOTFmSUVOLTgzYWxVNDdlNnpILTJ0aFB3R0hhOGRCRzctZm9qVkR1QmhRNzZXeGl1clZGcHpmX09IeGxvbmo1eG94NDlCVXoyeHR6cXZOMm9OaERUY2xlbWYteDl0SGMyejgyTUlQa24wUkM1aG1aSGd3Q3R5V3Ezd05sbTN4cWlKbG1rZTBCZDdSMU9iNTFTMmRyS2lKZDVmY3RZZ3N6a2o5bTltUQ?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Electrek",
-   "category": "Business",
+   "publisher": "KWTX",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-20T03:47:00Z"
+   "published": "2026-12-20T03:01:00Z"
   },
   {
-   "title": "We Asked Pro Painters How to Get Neater Edges With a Roller—Here’s How They Use Painter’s Tape",
+   "title": "You can schedule-send texts, not just emails",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43NTlJMFFsREN1QWZJWDBDamQ1czUyeVFnZUZHdFN4cGhnOHBJdTVNcThsRHJoeHVhNHZzUTdIM3Z4Ykttcl83ZzJNRFExZkF1TzhHeld5ZGFKRzB0SHlHanpjTzdvalUxMUtDZFRuUGNQVWstTVM3dEVUUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWN2S3BoMWw2NDBSVTl2dUZhbVZMbzFILTJXWG5WbHhYVU4tTG14WnIxS2xKbHNyV281RDVRRjQ2MWhxZF95cjhCdGNZMUFpQUhxN0RQYllXc1J4dHJ4TllaUlVhclllcEdOZnlnM0ZuT204SjVVdGNwLWtjNndpTHh0cmU2QUZRcGQ0VWlmNFhMamhpU1pqMGhpaFZ3QQ?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Spruce",
+   "publisher": "The Washington Post",
    "category": "Technology",
    "region": "Global",
-   "published": "2026-12-20T03:43:00Z"
+   "published": "2026-12-20T02:00:00Z"
   },
   {
-   "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
+   "title": "NetherRealm Studios shows off the motion capture work that went into the production of the Injustice 3 reveal trailer",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSEhoUFBYcVNCSUg3MXZIa1RBUDZUSDFQZXoyTE5Xc3VVMWI1NGFsZVZLcG04bmJHNFJkemlRNEZEZS1nYXRaVDRpM29qMzR6SzJBTWJ5YW1qd295SDgteXBlT0ZVMlU4YmJ5LUl6ajJTeHpBYXhIRjFsbmtPZFJXUUV1RnZfYUVwQ2l1NlRoc1NFMjhGNEdBendnc3I?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCUHdDcTlqcXczZDVqOG5KdTdRel9oWXVWOVFSc0lFU2JZRE9BeHozQXFUaWVPVU9YUmVjMVk1YXZVUWYzeV9QUUo1Z0U0cW1zOG9VOU15NjM3YjFZVC1sbTRWbXZwZXdEemVJaFY3RjE5bXEyTkQzLTNR?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Motley Fool",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-20T02:30:00Z"
-  },
-  {
-   "title": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVhJNGVIRU9qRGRXMGx2aTJ2V2R0WGlza3FVYjZiX0NVN3p1dUtwSktSZjRULXQ0V1JNb2NHd0NwOGtOMF9semN0NDFOemtUZEFveW5BYWRNR1c4dXVXcTZHeUo5cjdtVnV1dUpEc19kWnY1enMwNWs4ZnRkWkRKeGdGaDVLdVByVThLamJyd3RwUnNFcTBJREdvc0FGMnZpLUhyUkpOWVpLMlRib0tlMnVyN1BfYWdiaGt5a0ZaWnh4dw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Push Square",
+   "publisher": "EventHubs",
    "category": "Technology",
    "region": "Global",
-   "published": "2026-12-20T02:19:33Z"
-  },
-  {
-   "title": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXJVOVBnTks0Z0JGaGVkMFk2YktCMW5tRi1QeDJLc3VFNHVQWWJ2QnlPNDF0Ui1mN05zQTA3cUNmZF9BRjVCWDRsMnczT0c0ZlREM2lGZmZ5QUZrLWhCeUZ4Vi1XelRrYWxDZWI0M2JLRTFia250eFVlakh6d2wzaHRNN1VrQlRZSTVqbGd4bDZ3enZNbXVGc0t6SHlxUEJEYWxkbnlPbGdHbWxiS0xpUWI4R3g1Yjhj?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Push Square",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-20T02:15:52Z"
-  },
-  {
-   "title": "Serbia seeks international help to investigate factory explosion",
-   "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-20T02:00:53Z"
+   "published": "2026-12-20T01:52:30Z"
   },
   {
    "title": "5 Fun Gift Ideas For Anyone Who Loves Gadgets",
@@ -510,6 +3348,17 @@ window.NEWS_DATA = {
    "published": "2026-12-20T01:45:00Z"
   },
   {
+   "title": "U.S. adds three Japanese companies to export control list",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3BlbTFBbC11Q2VlcDBPbElNNFNpWnZKN0ZmRENZNFp1MjBjNzJ6bllaa2dLTGtGbUdkM05YNk9tQ3dndWxmQkZaYkoxZmFTVHczWnd0aUpicTlZdmhrR1F1MkpfRDBqQk91V2ZwZ3ZJcTRBeE5ISWh0Q3NJdGc2dmY5eDM1NmZwZWJGQ25OdHo5ekRnWktTZkxOS2xxdw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Japan Times",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T01:25:00Z"
+  },
+  {
    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
    "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
    "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
@@ -519,6 +3368,17 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Africa",
    "published": "2026-12-20T01:15:27Z"
+  },
+  {
+   "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3NxT0NCNDgzc21ER0JWaGx5OWhfampEZGNrOVhkMjdNcEZLdWdNNENUNThhSUZQMm5mTS1qdWNUUTlXRU9aWVNMVkV1ZjNBbF8wbV9EbjVxWjB1M1QwY0FMOUFjYk9pVXBocUxqZmJ1ZUMtNnVLdUlXLXh4Z0JoSjVoWm12YWdEMHJxRmdCZG1qV3FCT1pWTmh1bXFYZzBWQmN6QllTSUVjOW81VFE?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Bloomberg.com",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-20T01:00:00Z"
   },
   {
    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
@@ -576,17 +3436,6 @@ window.NEWS_DATA = {
    "published": "2026-12-20T00:16:54Z"
   },
   {
-   "title": "More than 20 car keys, entire valet podium, stolen at upscale South Loop restaurant",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNzNGYmw4ZnYyZFFNcWN2QkJRVmxTd1FHelJMSTV0UXVhYlBNT0ZNdUV4OGNJUWZzRklfQ3lScnlKMnR4Q2hTVV9ocDdudi1QM2xzM3J1VThiYWR5WGxyUUV2OVN2MVctQ3o4LVI0dnVXZllOVjUzdHUyTEgtdmxOY3lRMmc2YnpDSmpJR1NFZnk?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Chicago Tribune",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-20T00:09:08Z"
-  },
-  {
    "title": "Wells County Health Department confirms 1 measles case at elementary school",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHVJcWE0dHRGdW5KYXdfVFVvYUhVU1F1X3ZSeS04TlVEb1BkLUNnVTFMRlQwTW5lYm8xUnh1SVZ5NVY3bmJBWDB4cDZNUTVERHNOM2ZQOWd0VmJDNXdpQjlobjczOGt2QnI0ZDFxb2J0MEdtRlFFNnJnS1d5bGk1Z085cndpUmJ2WDhtRDZ6cmNCSXA4aUZYTXlOMV9UQUZ3WDJSS2RJWWdSZFdLWkHSAbMBQVVfeXFMUEJabVJiSzlTNndIUXlOVUJSN3BwM1JMc2FkS3VZQ3M4TW5OajR2a0NOR0I5dmVTc25FQ1ZIZW5YU0U5OWpEMS1ydmF4N3UybWNuQU83ZnVPRGNWdWx6TS1FMXo4VG0wMmd3WmhiSHE5RTRHZXMwaEZSaXZlY3ZGQTc4VHo3eGZhOXNoSm5QU1FQc0p2a3F5d0dDR2NudEx3U0U0MzNXZERBc2hTSGsxZXVSQWc?oc=5",
@@ -603,54 +3452,21 @@ window.NEWS_DATA = {
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Bloomberg",
+   "publisher": "Bloomberg.com",
    "category": "Business",
    "region": "Global",
    "published": "2026-12-20T00:00:00Z"
   },
   {
-   "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+   "title": "Severe respiratory virus circulating in California: What to know",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaE56X2dQSTYtSkpSVUdVa3lVbnAtSlNlY1hHUkdkWWg2RHZPTW5WdWdST3RpeTcxQ1Z6NzM5cThyb2tGcUpieFZhUUtNOEJtSHRxVFBqQUNIcExNVXRKa0ExMENnS0lZNGZyQXlNdlFZbjF1SUVFSk0tZFNURl9abW1QQi02Mklmal9wbmQycw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk5OSVVMcUg5R3ZPYkF5M1JmbGh2Q3QxT2ZGSXRTbE9NUGhXRzhfZV9NVkZWS2JTRHVyVTJGWnVzal9RUUc3VGFFc2NvdVJEc0Z4SmF4MTNzbi1PUFI1X3N0aUxYLUNBdmdRaU9oR1FuRk4wQUtqZFdNVHM5cHZ5RUhodm5DVS1VdnpJYXVWUkrSAZYBQVVfeXFMTzFIMHJQUHNjS0ZzSThGQTdMSFd1LWJLajNMZGs1Mmc4c3pYTXdQeU9EMFAxVlNNbUJDel9pa196Y2ZfZTVmczJIQmRBQjFZbVJWbm9sNjZOZ21LVDUycVVhM2Z6eDV0aUlRbGFreFpfbDZzaXhNU3ZEdGlacTRjdFNBb1FwOEpya2c5MXdXckFlR3MzLThR?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Hackaday",
-   "category": "Technology",
+   "publisher": "FOX 11 Los Angeles",
+   "category": "Health",
    "region": "Global",
-   "published": "2026-12-20T00:00:00Z"
-  },
-  {
-   "title": "Vampire Survivors Creators Throw A Free Party Game On Steam",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSnFZZ1Izb29JY2ZyenNrbXhYUVJBVS1GSEktc2lCZXpvQlJiak9KMmNCa05vX2hSMzNCUjFDb2o5a3R0bGdKUHh6U3hNODViTS1rWG0ya1JINldaR09rX2tkd21XbHZRMmQwaGFWVFpkZl93cF9EMm5CSVV4WVpFaldQVHZhUHJPbnYybE5XYnQ3Z21oR1Z2cmp3?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Kotaku",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T23:51:53Z"
-  },
-  {
-   "title": "Claude's 270 hypotheses shake the scientific world: ‘Years of research made redundant’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Ynetnews",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T23:28:35Z"
-  },
-  {
-   "title": "UN set for caretaker leader: Here’s what we know",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFBXWjZ0dzJOUXB3OUNIY2h6bUdTdVY4dkwxOEdiZ2MwXzdNQ0tmQ1UxOHJ3WkdMb3hPbUVPUjBremx3VEFFMEhodzIxdklWM3d0RUxVTjBpcGFtdUhWeHVqRUZFcl8xckVKYVVPRTZRMU1GZklURTJGMF94U1BTX2V4cTF3UjJfUFJiMEZMV25Hd9IBlwFBVV95cUxQcG9sT1FYU0ZpRHFXQklTS2pTUDdJTE9oUms4S1hQMVRrWldSRGxQeGlFNG5xUXduMV9mMmVPT1pReExTMVVVbUplM2o1b2lvYXhybVJmcFRZQTNTUExnWXpicDBxbnRtOGN5REM1LVh5U2E0TmZSeVdXSGtWRkpIRlZmQ3pWRTRwdzVjVUR6Nlgyc2JXMThZ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Al Jazeera",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T23:17:19Z"
+   "published": "2026-12-19T23:07:14Z"
   },
   {
    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
@@ -664,17 +3480,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T23:05:29Z"
   },
   {
-   "title": "Final Fantasy 7 remake series director says the project has been financially successful, but was \"very risky\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWThpODVmWF85UzBjSmVwbTJHazBURWN1M1JKVUNaSk5DU29aZzdVb3BXSVhSWmdDbG5YRVVWTzdYMlBHRENxNDdoOW1hTU9SQlNVTUJxQWktTTVHalFCTlByQ2p4MXdvb1dyaU90WjB0M1ZjdFVRMU5WV3hZM3BHVW1HcDlCemN2VnpyN3laeU1zSi1zZEFCWlB5aTBzNGNUbG41WTRQcmg2QmtHNWJJV01ZcVo1Njd2WlM2UFBfOTI3ZTVON2RNZ1lncl94amVZVEhhNQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Nintendo Everything",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T23:03:46Z"
-  },
-  {
    "title": "How to avoid exercise injuries if you’re older than 40",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOclE5cll5VmxicERJV1FXaS1HY0puaFZEc3dRS3FCNXVobnJPN0trS2V6dEtoZ3p5d3VTcC1TUDBsbzN2UXA2alhJd3BSMVl3LVJLUTRJMXBxN2kzRTJKTzJGX3pGQ2ZaMUpzbWR2eU1rU29xT2JhbUljVDBTYWFidTFxaHJKUkNiQ1M2YWtKV0JGaXo4bHlWajVYYmNFNlkwUDNLMzZ3?oc=5",
@@ -686,15 +3491,15 @@ window.NEWS_DATA = {
    "published": "2026-12-19T22:58:46Z"
   },
   {
-   "title": "Ukrainian automated turret spots Russian drones 5–6 kilometers away and calculates lead by itself. Once it opens fire, 70% of targets go down, commander says",
+   "title": "Perseverance's radar looked about 120 feet beneath Jezero crater. It found a buried river delta older than the one on the surface",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQQkxJMEFqZmkzdFdQM3Y1OTBoSmpyT29fUFFwVEZ5NDNQQTRDdHRBb3o1R2ZKSXhlVHV1VWJ4cWswdHJ0YVZCVEJuRmFnVFh2N2w4U0ZZanFMMGo0UzA1ckVmQ1BULUN5Sy1BZkw4M29DUjBUbk5qR18xRnEyQ2ZYcTAxQzJXNXVuaUJEaVlvcGFOUDNCQ2NqNjJvMEdnYlVFTmJGanhUY2FLQ3RvWTMxYU1ZR0R6VkN2MERqMWtZdTREazA2dldwVWtMZ3A0TjNja2tvR3dIZmo0Z04yZkNhT1I3Tm5EVWhxVVhFTmljOUR6bTBmYTY3d0w3MVZHR3ExUHRZWDM3cFdNWXdzZTlKX2V5U1RYb1prTThXWldR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYk9qZVI2UzZrQnJDWkRoQnFrSGFDUkZ1MHZlRFloSmtETDFoQjBweDl6czRWZEhlM2xtN3h1NEpUZ09NTTI2alFERkc5eXctVzZyVGI0dWpzaDRSbjRtWldqRVUxTUxVUk9oRWNBRnpUM3NEQ0dWbzR1RUhmUHdhY0NEc1JJd0JSbWRYUG5DRVNyZG9ZOG5YcENpSDdQRWhaSHRmX2tfbDNCR2tTNkp4WXpZVjcwb052VkhpQUxzZ25ZNURBTnN5NXViak9pRzNJVmYtNnR2cGk2SXBxeGVnd0NvN0JFM0w5anNkM1RadHNzU1llR0J5QTdVdFZfM2M?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Euromaidan Press",
-   "category": "World",
+   "publisher": "Futura, le média qui explore le monde",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-19T22:38:57Z"
+   "published": "2026-12-19T22:44:47Z"
   },
   {
    "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday",
@@ -708,17 +3513,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T22:25:17Z"
   },
   {
-   "title": "Novel Way to Slow AI Hacks: Distract Bots With Games",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHdqclJuMVVicldRRGJXUFBFM0ROWTJrZy1iLUFBdlFlTkw2c2RZUzFodGsxU0xlb2V5NmdDbkEzS2dVX09iWlNaNzlGaG00dVlnNVNSdTNJaHFOVEhiaE5kbUJzQUc5QWdHcEk0aUJWYnBGMHZwN3JGcEVsYkh1RnBkVUJ3MlViWi1tNFctZXVrbTdMTkJ3?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Newser",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T22:21:00Z"
-  },
-  {
    "title": "Apple is building Siri AI agents to run on your device",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRnd6cWFtRHN6YTNEWUlOR2taZW5TTHZCa29kd2djeVJPdEdxUmY5WUdxSmRyNUxmRkhnMVdxVU1fT0lFZXhKbXl1dDg0eDZ5RjAtYnQ5TlRCem9xRFNsXzk5bm83cm5VZS1Cb1RZZw?oc=5",
@@ -730,15 +3524,15 @@ window.NEWS_DATA = {
    "published": "2026-12-19T22:11:00Z"
   },
   {
-   "title": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks",
+   "title": "Arab Views: Will Eisenkot commit to a two-state solution?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWhMNk10YkR5VW5LSXpfLXNlelZUREdNalk4aFhVNkFfMk5iUXdBaVF2S2t2SUZWMnc0UEYxMFFjUEgtWUZCSFprU2xyamtSaUxqdVA0REJhSVpzclVtb3B1TnljUzJjc29XRXpkTzMxX2RuZ0NlQzVrWEctSDFvT2VuZVdjT0t3TTdwNEdhbm5tZVJaaTZiYkE0NXJrTWhpY0ZtajV3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlZNcHo5VGRKekNGRUhXS1BWbm56WnhLeWgyUklRbF9PZ2gtQjYxc0ZvVm91ejdYNmFZODRwRXlqaVlqTXB4NDFyRENHQ0VlZTVCZlFPUWJ2a3BLQmNTSXpzYVdpaVpkVXZlNDlCQmJMYUZIbEdZLUxsUzhiQ1p5azVwUllVS05aNjRkaHA3SHlYNXZ6RDhmNkp3ZWxPUXFDTXc?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Fortune",
-   "category": "Business",
+   "publisher": "Arab News",
+   "category": "World",
    "region": "Global",
-   "published": "2026-12-19T22:04:00Z"
+   "published": "2026-12-19T22:02:08Z"
   },
   {
    "title": "Gravitational wave discoveries reveal black hole mysteries",
@@ -752,59 +3546,15 @@ window.NEWS_DATA = {
    "published": "2026-12-19T22:00:01Z"
   },
   {
-   "title": "'Is It A Big Dog?' Kansas Farmers Flush Rare White-Spotted Bear From Grain Field",
+   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDZ5aDFBNjBLbjdId2xjRDdCTlE1MXBJemxqX0NIci1qc3pNLVpjRDJlcUk2bXk2bk9wNE04MmdlSUhEQWJUZXR5OVFvSk1tekk3UzNPeS1KTmt1cjhHdWg0WGZLeHBDT0NoclZkb21hZUNiVHJDRTM3S0VuM0ZLdnZ1UVFfTnFkQkY5NzFCd05nNXJDVld2aWR1bnI0eFc3WGhyODV3QjhwRHo5eUtWM2xzTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMExueHR6SEkxbnJKeVlJWTRwei01d3FSci16TlFHN1IyX0l3NWFrdU5HeXJkQlE3WjM2aFRBZDkxVTdEUkx2Yzctc3ZOQldfeFJrY2pQc3U2MXNpTUJ1V21ta3ZyRkFFY0RQM3B2bTAwOVJGZlFLZ2VDVEZCa3AwdVhGVkh3c2NRZGpqckp3X0x5VFo4a0lEUWx1WlllZ3I3Yk85b2lKNmZaMm8?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Cowboy State Daily",
-   "category": "Health",
+   "publisher": "TechCrunch",
+   "category": "Business",
    "region": "Global",
-   "published": "2026-12-19T22:00:00Z"
-  },
-  {
-   "title": "Tales of the Abyss Reprise dev explains why Luke is now the only playable character",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQjJhRmFEU0U3WFJwVUlTQXFHbE05dUdIS0JJWEhRSWVyMzM2U1l0dTNRdFZyQzdFLTNRYjZfOWZzTmhlVko1UV8tUndaUnBJLVRNWnhZUktiVWpZd3BpNzhCQnNVMDc1Z1JGekpnb2hIVEd3NnpnZXJyeXNzaF9JWl9kZEQ4X3VjMU5wRExCel9VLWhuTmdoaHlXZnVXdw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Nintendo Everything",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T21:48:35Z"
-  },
-  {
-   "title": "In June 2026, satellites counted about 5.5 million tons of sargassum in the Gulf. That nearly doubled the record set in 2025",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWEVqODZMcE9menpyQ2tpR2NXek5WczU4V01xS3VOc2E0dXpEZVJXVlU3b1F5dnZ0TlFTbGo0cEZmSWlKbjcza2czcWZIVEdJejB3RUF0eE1vQlhIMVFORHZSQ05uc1VWaFN2cUlpRk9vanZvNVRoeEtIeHdLc2xSbG1ocWVobko0VE5ySHhFYWw3cG1IckFkd3ZieXoyX2x4cDZMeURMazk1U2Y4Zkp4Rm9hSGNHY3NjNzlpRGVYYWVPM0dsV2hfRmRDc1J2WllhMFQ3SEZMejV0SFVxRzFyVExwUk5fMEx1ZzlNMUlIRENrODMwMG5BZQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Futura, le média qui explore le monde",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-19T21:46:40Z"
-  },
-  {
-   "title": "Burnham says ‘unauthorised briefings’ against King must ‘stop immediately’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcnFqenBJTkdDNUlKejFiUk1WV1pwS1JUT3BPOU5GcE9IQ0JOdzNlYnhzRFpvRDhWdU9xeEFzeUc3MjZIS2RaYzd1RFVZTG11M1lSRG1xYkoyeWU3YkZEUnhNVkFFTkZvRnBfN1AycGRpci1xTU1LYmZ3LXFXSUNHd0pMZzlJM2xzb2w5a2ZLVjBkV3h0M1VHdGlUVDMydURDcWpxNkx1UG8ydw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "ITVX",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T21:16:43Z"
-  },
-  {
-   "title": "Letting Children Taste a Sip of Alcohol Can Backfire Years Later, Study Warns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMjJEWHpEelk0all4eWVwTHdKT0NTNTlhOGJ6dVBEMERIWXZqT3RJejl4Y3B2d01EYm0wSExZd1lkVVF5MHF4a2Z0NHMwVGNLcTY1T21RNzhuUGhpeDR6aTUzZE5YRzZEaVFCX0lCZ1RjZFExUWMzbkdjNV9ocnR5QzlBU0E0ci1PM1RCdzNxQ1VTTldqUUxLTDdlTzBySjFUNmFtRkJ2SU8?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "ScienceAlert",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T21:00:09Z"
+   "published": "2026-12-19T21:26:42Z"
   },
   {
    "title": "Deadly sickness surges across California as nearly 500 killed, 18K hospitalized",
@@ -829,72 +3579,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T20:53:53Z"
   },
   {
-   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-   "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T20:38:17Z"
-  },
-  {
-   "title": "The Bezos-backed maker of a $25,000 electric truck wants to sell to the Pentagon",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVM1cmNDQzJubnpRcnBYclRVTGRBR2lMSnhaZk94ZEJGWUEzUkE2TVp4ckl1WEppZFNCazlmXzdMd1JhNVhIT09oYml5OWFnZGxMejVZOWJ4VE1NYk9JLU9XSnYwMXJ1MWhjNURaMElHTXcxM0NLWFpkZXdHY2FZVDRPQUo2SEJ4VHQyb1BtR1BFem5DMEtjUA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Business Insider",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T20:33:00Z"
-  },
-  {
-   "title": "Google DeepMind researcher quits over the accelerated pace of AI upgrades: 'if we do not slow down, I am not confident we will notice before it's too late'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbV8tblhkbWRSdVc4ellIOGJRTHFVTUYzdXFLNlFFS05WUU1MNmp2dGFNQXJhVHI5bUZsbk1hZlJIckhKZE9XNjcxUFhRTkhPSVdXak1NNWZHVDlVWFBaYjJLOTY2ZjZLZHl4LWdjOHBydk5VRjVqZldwYnlsZmNMMzVPYm0xMmdkMUVPMFktMDJPb2dPUVU5eTdOMFNEd3Y4WW5kY1FWd3R2ZkVCeEZmMEMzdHZyc1RKMUNfWFUwLWYwOFk1WWVKZGtyVzJ1UExqb0N4bjhIVHZIcnN1cy1NSlVaUkV4emJoanZVWFpKcU1uVTJjQVF3RXRzMXE2b1Qzd2FsMmgzWjZVVDY0a19CM3EzbTRpa0l1VlhkM2xVZFdyQQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "TechRadar",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T20:30:00Z"
-  },
-  {
-   "title": "What Happens To A Forest When The Elk Leave",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnh2a1BpblVwRnNuS00zNXJMQXgzVHdhbC01a3gzVGtjWlFaYnJDUFlydlJscktxS1Z2MHNzRmJHLWhVUXFzcjNmVTB2M2tIQ0tpaGVmdWtpR2ZGYUU3Um5PR2dlU3NUeUIyc3ExUGFyTjNjeWlDRllSdzBaMTBaNTREVmE3NS1Ub3ow?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "WorldAtlas",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-19T20:30:00Z"
-  },
-  {
-   "title": "$400 for rim damage? Hertz's AI scanners face scrutiny",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzh3ZGE4TlZjS2pjeURqWlRkN3ZpalJWaFptdTlHcTQyLUhUNnZOa2I3eThkeUxranlYN0E1aE9mcEh4bW1nc05MOUhjRk5qWl9QTEpqRWtPQ3BRcEZFMHZYcGU4eTl1RTdDMi15X0kyQ0M1bjdyZHh0WE13TzhzMW02UlNKeGU5dmJBazB3VG05dGdIQnZ2MU9id292QzkyWEhlUklEcw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "USA Today",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T20:24:00Z"
-  },
-  {
-   "title": "3 Everyday Foods That May Be Quietly Raising Your Heart Disease Risk, According to Dietitians",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEtQUHZPcnZDUTBYUDc0UmtNSWZHYnpyM3J1elQxUWQtY3pEczRzQm93OERFVnRtRmtQN2QtR1YzRnpabU1qZFk3UTgtNEJMNmk4eTNnYUpiQTNXSG1ZdmpxRXRtS3VDOEpWbUdUX2lacG5hVmtZN0VKMmowZkVaQXpR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "EatingWell",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T20:20:00Z"
-  },
-  {
    "title": "First images from Roman telescope foretell bright future",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFeWF4cGRwYUg1a1hoMVo2VzZEOUdFVFc2XzFaZkw1T05RRVlEMThYWFFaaUxJZVhOSE1IdnFheUVzdUR1dVkzUXZLV0JxbGxsZjJyek0tVEE3Sk9Ja0s5eDZMWnFiNEtrQkM1LVNsbnpnaG1rOVEyVGczVQ?oc=5",
@@ -906,15 +3590,15 @@ window.NEWS_DATA = {
    "published": "2026-12-19T20:00:02Z"
   },
   {
-   "title": "SpaceX: Starlink Can Replace the $42 Billion BEAD Program, So Cancel It",
+   "title": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXMyMnlMbkpjQ0JRQXFING1OZVNfbXpOcWhxSnBjSDBTdVhHc09wVURXTzl4cVh2ZVZpaXFOVEkzcFNLaXZDenhrZDgzSTVUWWNkZmVTZlAwTUJyLW5MWmIxbWVHZ25mT09qN0VPemVFSjYwa2wyNVNDT3F0YmRwMFdoQ3dWNUJkMU1RbVBnOFRwc2QwVThPVFZkTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSVctOGota09DTGQxS0lCWXhpRWw0R3NQeWtQSW9EN1ZpMzhsNjc5RVFTU2QyQ2NoY1ZGdjdBX2tpZ2R1OTNEbE1rNGpabHpUVHRXWGVLeG9yekJyUkJ0dEVpODNKQnZWNGtPNGFtZG5WRWRiQ0dlNm4xSUoxMjMzdU90aU93RlBqTVlkUFFSWjk5QnQ0bVFVUXJlYjIwZUJZVVZEemV2bWZOMkpUMDV4ejNQbTNpWXpBVnFjeHBXWjdHNVhV0gHKAUFVX3lxTFB5N1VsdG1CWjRrYUozdHRuZHItNnc2WERrcl9uZ0dPV2M1MHpMdUlnX0hoRDI4X3FfY3VxWUhWak54Q284ajB1Y0hSclFMYjBvNDctV09vajdFR3BVclJSTGwzLVR4UTlYUlBtZWlvUGFwZExJZkhHR1BmN2QzWEhKNlBleVpFdURfbkF6MkYyV2xVQmZRdVhXMnBpdllLM1Z6UllUbDYwUFAxaUhtR1BGQnFkajlXeTZOOGc0Mk5NWEJSUk5MMW8tYkE?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "PCMag",
-   "category": "Business",
+   "publisher": "Crude Oil Prices Today | OilPrice.com",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-19T19:56:27Z"
+   "published": "2026-12-19T20:00:00Z"
   },
   {
    "title": "James Bond Will Return In a ‘007 First Light’ Sequel",
@@ -926,39 +3610,6 @@ window.NEWS_DATA = {
    "category": "Technology",
    "region": "Global",
    "published": "2026-12-19T19:50:50Z"
-  },
-  {
-   "title": "'You Have My Full Permission to Pirate It' — YouTuber DaniDev Confirms Internet Theories by Revealing That He Was the Secret Developer Behind Viral Hit Megabonk All Along",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjlkWXd4Z0tlSnc5ODVLZVBNVkJ5RzFjV3hXWlpQMUJ3U2NqeGRhVFo3Rl90RHQ3SGNsdVhVN3lWQzdlemZlV0gtUmU0LUhsVGZEZTRrS0xRNlhTeV9OMkthdnJmZWh1bEZyVThDQTVhNElSODd1R2ZKNmJRekJDelRTVWw5Y0xQSllhZ3l6cmlQRDRVQ3ZESl9VZXQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "IGN",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T19:45:46Z"
-  },
-  {
-   "title": "How TSMC is turning Phoenix into nation's microchip capital",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Axios",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T19:31:40Z"
-  },
-  {
-   "title": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdk95MXpWN29fTUNmenBQWl9tSXdnWUdLbzYwMTZEdlhHRkpSMW1DWVlZUTZEcmRUdUpYbmtfbFBNSDU0VWpFS3ZBdHg0aG93QjR5RWpNTFBJaXg5OEc0SVA3QTNqZDJ2S2ZMSDRCUjd1WTJjUGtxRXRuOXdTbVdoclJseHNFU0VQTUZBdDI2MVFpSm12cmVqaTJPY0VGbG8?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "New York Post",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T19:30:00Z"
   },
   {
    "title": "Ohio school staff found 72 dead black vultures on the baseball fields. Tests confirmed bird flu, and scientists studying other die-offs watched black vultures eat their dead flockmates",
@@ -975,7 +3626,7 @@ window.NEWS_DATA = {
    "title": "Wales' longest drought in 20 years comes to an end",
    "summary": "Parts of the country were under drought status for a total of 148 days.",
    "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8b68/live/37bfd650-8654-11f1-8bc3-95f8c3a93002.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f35f/live/140d04c0-fd29-11f1-857b-116d6e26972c.png",
    "source": "BBC News",
    "publisher": "BBC News",
    "category": "Science",
@@ -1016,59 +3667,26 @@ window.NEWS_DATA = {
    "published": "2026-12-19T19:07:20Z"
   },
   {
-   "title": "Rare virus that can paralyze kids detected across California",
+   "title": "CBC to ban sports betting and online gambling ads starting April 2027",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzZjQV9SWDAyWXlLRVMwSTZkS0JzV2U1OENNdXBaMFk4RzFlTVJIZUt3dU9la1pSUUZiZGtLMF9Jek1aczhlc2RrelBRdWxhQVNESmpTc21NVFVJQVNhdUJyMkJ3RVZsRHctb1ljYy1JS0d6enhQRndTRWxZVHRHMUo4NU80aldwcGxSYzBKQ1JrUnViSUc0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzFDRkxkUEtMZlFyRzNtTlFXQ09Jd3JFejFvbGFyWTYzR1hLdXFzNTlZU29NM2RVd1RGVzdIeXpCaWlBR0pia2hGV0M4cDlCVC1ZSlFYUzNZNG1uNlptZFYxelVOOHBZcThtZGRhdjBrNE1PS3lsejMycF9RclE2X1RJNExoVEJ6UGt4TTVEUEpsb1ZIUTRhMVBB?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Yahoo",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T19:03:11Z"
-  },
-  {
-   "title": "This Might Be the World’s Most Primitive Racing Game",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUJXU1BuamNUVlhMMVMwaWNySXpCWnhxV1NjQ0lYclBaMDdMZ2RPZGJHMzZieVZnMF9BeWpZU1dkbHBodWs1T1ZHenEyTkx4TThLR2czYjF2cHZkSk5Kb0hVVEYxQ1h4LTJXSlBOYTU2OGlDSl9lcTNXbGxBbmFZUmpIVXVJYWtF?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Drive",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T19:00:00Z"
-  },
-  {
-   "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
-   "summary": "Symptoms can be caused by a slow decline in testosterone but there is a lack of awareness, campaigners say.",
-   "link": "https://www.bbc.co.uk/news/articles/cq1j633rpwn0o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/82fa/live/cb63fb80-fae8-11f1-a992-c729a2a68608.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T18:59:36Z"
-  },
-  {
-   "title": "France moves to normalise ties with Israel without demanding concessions on Palestine",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUS1DZVY5cmJ0aG5YVzBvUURzNkI0cXV1OTdhWmt3V3d3MGhHbG91dm1EUVAtVktpYk1kdVpvSG1OclhtNms1TzlJbWIxY1ktZWxVaFdJTmdWaTdIRzAyWkhkSE9ScVNTLWtFZjNaY29FeW00Vkw1b25QSWhEX3MzdEtFcnBnNU1PZGxkYkVBN0h2Q0dxbm1zYkRndlgwV3ByYzdrMEQzQ2IxVk9oMWc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Middle East Eye",
+   "publisher": "Awful Announcing",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-19T18:49:00Z"
+   "published": "2026-12-19T19:00:55Z"
   },
   {
-   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+   "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWEpCSEphOHpqbEpMc3N0XzNQUWszTkYyYzBaVFUweC1nYlZ1MkVQbS1xa1JlNFNHazRKUElUQ1BRbEJ6TzQzaWJCWEF1aFJNeFFkY0J6OG9VTTZycVhqd0F0eTNGbEZ2a2kzeUtKVGpyYkRjRlpIZ3hicW5iT0hLRzdwMWdKOUVIT1YzNWRQcmtiZXA3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZQTlRMVlDRE93ZFVOaW5hNTJsNkI1cHNuRW81WWljYlRVbVRIWnJLOGJBdVVEYXlBMjdYLVhacTVfVFVlc2hRZHppbW9tanVtUnhXRzRscy03UHhaTUk4MlBPZGhaNFdVa0hDU0dfTjNIM2YzMTU3MVU3Uk0?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Guardian",
-   "category": "World",
+   "publisher": "Phys.org",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-19T18:48:00Z"
+   "published": "2026-12-19T19:00:06Z"
   },
   {
    "title": "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order",
@@ -1082,15 +3700,37 @@ window.NEWS_DATA = {
    "published": "2026-12-19T18:45:19Z"
   },
   {
-   "title": "Sweden's immigration U-turn yields results after decades of open-door policies",
+   "title": "Zelensky ‘told ambassador to UK not to run for president’",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnBYZUllMjMtc25tWElIUTRYOTY1NktKQV9COWs5T1FKN01QSXhlWnROR293cEZZX0ZYLVVKMmNLOW1DSUNrUjdMSUo3ekNRdGpWRGY2OS0wcUFNMDljX21IQ2ZJQVRzWFpIaDhIb1Btdi0yaTZpSVQyS1MteENEbWFOT3VuQWJyU1pkcDVQaHFhZjh3dEdKN2xYVHpyTm04Y0VpLUszUdIBrAFBVV95cUxQZmxFR2pqOXdiTnJxcm4zUDF2cURoNXVBVkY4MnJEUTNjS19sc1RRQlQ4alRFRHdHMUNScUlrYVpLQzZ4RUdXVklVTHgyOFgtUEpPVGZPMlNTY21EVXpqWjJra0lwVlVtY0o2dnFOQ2Z6S2lxMUMtT3psaUF1SXJHTFhXU2tfRUtodDZERFV5bnF1UDhTZTcyT2QwX2RRVy1YOE5lR1VnUkROSnFH?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTGllNkdTQ0h6czdSdXNxTnVGdU80S09UOTdIa2dTenFVT0VLUGNiQmZ5ZUM1bnY5cndiUkNrVHAtaFhiRkFpZ3JydFdzY1RSTW5uZzZUbWFjY0Z3Vlpxajk5SkZkLTlmcTZaTUI1Um01UEJBU2lneW1BT1VucUVwOWtDRGtZYVBQUlRmSWhKa29KQjJCelJXYUN5bDg?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Fox News",
+   "publisher": "The Telegraph",
    "category": "World",
    "region": "Global",
-   "published": "2026-12-19T18:41:02Z"
+   "published": "2026-12-19T18:42:00Z"
+  },
+  {
+   "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX044RDJwS2tnRzh5UHpxR0VybFdYX01XOXczNGNFNV9uem5taWtDdWlfbkYxZ3k4OUlWeFQwT3FBUXMtcVc5NkhCYW5RYjUwcnZHMzZOb19RT1p3cFJWbnZmMmxwUXBsOHZYdG51cDNMVnZSVlNOeThWMk1fczhkdA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Phys.org",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-19T18:20:01Z"
+  },
+  {
+   "title": "FAA Head Reportedly Pushing for More AI Air Traffic Control",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFNMbFFrTlY3Wmx0cWUwSHJkMFFTTTF6WkVoQzNQc2J6eEl4WTFmTmVfTzBibzlTOVk3NEdfaXo5djBuQThIVWlrSmN4TTNGaUtjU2VubW5VTkIyRmJ3c1FBOTQwOWRQVHFvakJKLXBQanhhV2FweDdScExZZ0VLZXpOLWUtQWpTX0FZWkhJQ05hT18xaEVLMldYbW1WN3dXeEdqWUREQzhIeHZUdG8zOWJlVzYtaHVYUnQ0?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Gizmodo",
+   "category": "Business",
+   "region": "Global",
+   "published": "2026-12-19T18:07:36Z"
   },
   {
    "title": "Radical new therapy for Type 1 diabetes gets its first human test",
@@ -1115,17 +3755,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T18:00:00Z"
   },
   {
-   "title": "How small, low-cost changes to your home design can improve your health",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYUM2RGVOdEJYOEFwaTNaSkpVQkFfV1BhdHZCbnlmLWNTUW1pLVljUk0wQXY4RWh5THNKbGF3N0J5YTNjR3A0cTNGUm9ueHdZUWxyZEtQRW04TDR0NTFKSjk5a3E2QzlNU3k5dUhtQ0xZR2cwZjNqdFluYnRBX2l6MmV0am9wUGhlRjFCSzVtWDNoemdNRUlBbXYtWWxEQ1pxNnI1dQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Washington Post",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T18:00:00Z"
-  },
-  {
    "title": "Sleep doctors weigh in on whether people actually need more rest in the winter",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWUyVnBRQ2Y1M09hMmZtcFpvV3RjYXBGQmNWRFd4OEJtQUZyZVEzZmd2ZzdRT3RCd2FieGxfank5NzBzRVVudWFZSlNRWVRZUFZkaHlMNVJjTDVyTlBycXpBdnpyazV2RXdaSlViS3paQnBlbGROMVBpaUdtcVYwMmthczZ2T2tJZnk5d3pCeE4?oc=5",
@@ -1135,17 +3764,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-12-19T17:58:03Z"
-  },
-  {
-   "title": "The Planets Drifting Between Star Systems May Be Vast \"Motherships\" Spreading Life Throughout the Universe, US Naval Scientist Proposes in New Paper",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNkcxQTV5cHU0QmJiR2FiZUh5dTQ3UEE2UEdTSDUySEVtRUN6cVRsZkNSU3BqMmx6RzY1SkllcEtOcktqa3ViSG5iTEZQS3h6WU9KbHNtRVVCbmJ6a25qbTBaTmRPTVFJRmhZaXNieEZNRWlhTThDeTJKSm1YRUZtZTNIUDh2dw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Futurism",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-19T17:50:00Z"
   },
   {
    "title": "Why a popular ADHD medication is nicknamed the ‘divorce drug’",
@@ -1170,17 +3788,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T17:26:27Z"
   },
   {
-   "title": "The housing market may be cracking and flashing economic warnings: 'This should be a 5-alarm fire'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSXYxWmlmOHo2WWM2akRrY1ZMcVdDVy1OOEEyMEtZcWFTZFlkUWlwSFlCZkpXdU1wR05ETW5nN1ZCMEJFdmxUcy10VWN6c3RweUNvbm83R1k5TUhvNmgyeG9GOGxBa2M5a250VnJqcHh1RG5KX2dSRE1Pa0dIRFBtSTFyTHFWam91NG4yMUJSQVZab2hUcDZDYmVtZmIxR3Q5Sm1EUmdyQ1g4VmpHNHdiQ2VIdVJ2ZkhRajZ3cQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Fortune",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T17:25:00Z"
-  },
-  {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -1192,70 +3799,15 @@ window.NEWS_DATA = {
    "published": "2026-12-19T17:22:40Z"
   },
   {
-   "title": "Galaxy S27 Ultra Release Date: Samsung’s Price Problem Gets Worse",
+   "title": "Rocketing over Roslindale",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUtWQklaYm5ZOU1WYjdZVUxsZm5ZcUoxR0R3QXdhNFJNa25NZ3BtRHpiWmUzYmx1QzJXa3BvbGpPUmlxaTQxY29YdUJTcFM0R0VWRmRmUTVCVnVxMFg1V1A0ZGxLbDdRNWhuSUlHV2pFTzhNZVdnVUFqWEpva0tVaEVtQVp4MEhaQ0VuSUNQdHBmQ0p4bE1YdTA0WDRZeUtuakI5dzJHak9VY1hzcUdudUVyVW9kTWJTLXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FMEhRVV9tQWllOENHUFR5UE1hd0F6VjlsVHdoX2lNTWswS0FoZWR1aGRUeTBLSGlWVXhPME9qZ0R3dTlDWlJRRTJFYVhCWENqVDdxWURybzFMekgydzJpMjBQTVQwNUhkc1dz?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Forbes",
-   "category": "Technology",
+   "publisher": "Universal Hub",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-19T17:21:46Z"
-  },
-  {
-   "title": "Doublelift says he fears community backlash over League New Dawn update",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVVsZXVXalFIUzdEMjFSTExDc2dCR2NLSGx4NG9SUURsUTZPdjZqU3ZRNWQzQ016OFJWSDlWRmlQS05YdUxkZHRwMF8yd3VBX2VVXzhRZE9sbjdkWUZUM2s4X2pGNlZZbFVpNnlPZ1NlaERlakI3NEZCbzN0Z2tGbDg3Y3dpQUY2QXRyVjZXaWRiakRGRDIxRUpLM0gwNndqcms0Zko2VEhCbEVpWGFOX3ZnX3Nydw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Sheep Esports",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T17:20:00Z"
-  },
-  {
-   "title": "Why White-Tailed Deer Eat Birds, Bones and Antlers in Winter",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOUwxaTdpZWZaak4wTURQX08wMUFDbGNfWEpzbGZ2V1ZMNV9VMno4UmV6aS1zd18tZlB4ZGFodERZUDB4b19iR1M2bktDeVlSODBCbndPR29RV0hFSG5PUGpwbUphS21TbEptbk5nblJKQ3p3M3oyOXJmeEZYMjJ6dXpDSQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "PetHelpful",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T17:09:28Z"
-  },
-  {
-   "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "AP News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T17:07:00Z"
-  },
-  {
-   "title": "Weight-loss drug users flocking to plastic surgeons to fix droopy ‘Ozempic breasts’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMzZiS3NiN2FLMzV5aTItbzBvTHM3RlBtMjRTcGNadHJDazJwVFhwdWtFcnNMcmZvc0hHMkhVRnFtaDNmMjVZcDc2RHdISlFZM1FlZzAtU0tFWDBiOUd4YWFHU005S0hselJFQk9ZTXl2WlRSS3J2bm5PcWRnZ3NfQ0tZbE9BN3NxeHJFdVhocXNtRW9YTS1URjdDWkpYV0hxdEFsdUhROA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "New York Post",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T17:05:00Z"
-  },
-  {
-   "title": "The One Soup Dietitians Recommend for Brain, Heart, and Gut Health",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PcHFvbElYb1lYV1NZenhFQmdTSEFfTEMxamVzY19fN1JRX1dyNXJMMjZuM3JfeGJ6elNrN1FrVjVoTTdWZGotRU56bF9uRF9Na2EtOW5mTTdOYS0wYktyQUlhX295MkRvVzhYY1JEYzhUbThuQTlhREVRN1I?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Real Simple",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T17:00:00Z"
+   "published": "2026-12-19T17:02:06Z"
   },
   {
    "title": "Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways",
@@ -1269,83 +3821,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T16:40:01Z"
   },
   {
-   "title": "BioShock's ground-up remake has racked up 1 million wishlists in less than a week",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00aXFNUkN4dGdXSXlCUFB0S1BLRVc4a2VYSjBvUEdPeEFaZEJnb2JNSVo2aC0zLUpsa0NhSV92Z3NaQWlreU9DX3FDVDRXM2l4N01OdzYzc0ZVN1NJS1hLVm02Q0JKNWVFSTc3SDBn?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Eurogamer.net",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T16:31:10Z"
-  },
-  {
-   "title": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxUFJsUlBkcjY1QWFUSG9VeFM1YU4xN3hRZTlPX1Z4aWo2OW5Iem9BOVZvYXh5OVlYWmpDdlE2T2c0SkQ1UUUybmlNZC1nUTEtYjcxVzVpUUgwb2VpeFFSZm1wRjFUN3pyR2VYU0RhbnpkSVBuYUlReVkxWnhkdw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "9to5Mac",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T16:30:00Z"
-  },
-  {
-   "title": "CDC reports sharp increase in 2026 measles-related cases, deaths",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUdjMFJaLS0zTHptM1BtMmJ5c3Y2NlVnSnFhQ0tGTlpSUU1yZWpqTEF2Q0NTZ2ZzU2lTeXVzSmVWbFRsNkN1WjdNZDJfUzdNWDdxbUkzc043V0FsUnhKZWU2UUdHQ1RVQVRMRFBFalBjbUhOZTV5UkU2Tzdrbk45WExUWldPSnNzRGfSAY8BQVVfeXFMTTVlZkNheFJrbWhOVGg5ZXlBanVGVkRTSjdMcVhYWkNsU1RJZV9CZVpJUHNHYWFqeFEtcnZObEF6bGNvTU9YRVlNa2JLRG16b3c1MUktSzRpNXpic3BqZXI0aWtxbnh0bkFzSi1Ib1o0QmN1a1JjSkdQVFQ4aDBLOHJiUWlPSHlaN2lVd2doaHM?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Hill",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T16:27:00Z"
-  },
-  {
-   "title": "Africa CDC Communications Chief Takes Leave, Condemns ‘Witch Hunt’ and Culture of Fear at Agency",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUtxR3d4WkVRVDNvNG5faVRlV0FnMHAwTXo0QWZBcWw1cTJQYld2Zm1nRktyQmk0RktFOWkwbkdQZ3d4bjZfWXJIWnNBbnRUZl91VVBKbEZsT0l2YzBjd3lYQmw0R0M0ZG5zTTZtWXBnZXp2STVmX3pXSEtRN3kzNUJja0U2b0FNYkxNYk8zSERSOXE3VmZqTWtHUUxINkdWYUFDbWpTRjRocUw5V2VqdUFKa0UyNnJiRC14RUhZUGE5NjMw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Health Policy Watch",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T16:26:28Z"
-  },
-  {
-   "title": "'90s LEGO Holy Grail Found on Beach After Nearly 30 Years Lost at Sea",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MTlN6dWQzUGdiVGxfM0Zsb2pFNm5ES2VEWUtrRVNXa0xKaEhoaFViWmhNbUtCT0poaENYQTZUVUdNaWNKems3djdlZU9hVTVOMURLSzZsbzhtVDdPTU1qT1FRUTNkYzdHb2s2OE4xSXNCZkdfUXA5TUxR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Comic Book Resources",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T16:11:11Z"
-  },
-  {
-   "title": "The 12 Best Family-Friendly Video Games Of 2026 To Play With Your Kids Or Siblings",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kb0ZWVy1kd3NIVUkzN0FIVDZ5UGdROVdKTXVHR3Jxb2piOTAwX3FIaW5sN2pVSWpMbU1UNl9zQnBOc0F3WjFoWFlBSFFZOGdKR3J3Z1lheGZIdDF3ZWhOSm1FTVRoQ3BkNmg2RWp5aDRTNlVXYWc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "GameSpot",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T16:01:54Z"
-  },
-  {
-   "title": "Study of 30,000 People Reveals Which Antidepressants Work Best Long Term",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUNUTE51TGNmUEx5RmRQdENLNlRUZEN4R1hWbWl4aTBNaGZlQ1pHSWNPV2Y0ZkJnRmdOaGt5YUZWSXlQLU41ZjZ0b25OelhWWGI3d242Wk5Oc0VlYWw3cUdKQU5seFVtV0h6LS1lb3ZYajRrUklyZE1OWlFIRWxnQ0V2UmNtWmhHakM0blZXVllLWGRYYWk0eU1Ha1dfeG5ub1E?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "ScienceAlert",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T16:00:26Z"
-  },
-  {
    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
@@ -1357,136 +3832,15 @@ window.NEWS_DATA = {
    "published": "2026-12-19T15:59:59Z"
   },
   {
-   "title": "Christmas Countdown 19 – Wallpapers from Astartes II",
+   "title": "Japan's SLIM spots rock that may come from the Moon's mantle",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDFhcG5BSU1fUjd4WGZkX1VLLU5uNlJuTjB4Yi1CRzY5cy1LM05VemNPcmtRYVg5Wmp4RDBBRFRlckVZYkVWWUdQVGVPTDdxal95REtZTnJfNkMtUXMxTlpDQUZOLUF6NE1NTG16dkRidWhNeHNaM1dLbzJJc1lJa29VSlhIZWxGZWstdmdLdGh3emMtVzJuc1pQem5PSERmWHhycEZfZktMQ2YyLVdkWA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWlp3V2M4Tnh5UFU2VXdjTDB2UFVrTVVlRVEzVDgxajNmOGNjYWF3dU5YcGxQRWJYWTRNM2xsRWZpbVY3WVZkcWZ4MmJRY1JpM1NNT0h6Z3BiUkVIZkhjcWhYaWpQdmJ1YXdwbDNVZUZMT2JGWU1aWEpVdlRmUHI3TV9GTGtnYTZ3RGc?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Warhammer Community",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T15:57:31Z"
-  },
-  {
-   "title": "The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027 (SPY)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHEwY2RrNGdPcUE4ZU1UOEZjVzJmNTIwWDRCSHRsaHRGUWpCbldmWWRKek53Y2d0MFNMVmVqZmpXeVR3VWRBM2QxSllHcENvN1FRV3ptZ0VfcWstRFJ3dHNOSTEwRzA0ODdBSFllQUFGTWdUd0wyaTNZOHhNUzNPMldhU1Y5MkRFZG1fRWVoZUxieGIwOU9HOWxvd0w4SEk2UU9aT0lHcWJjWmFiV0U3MDVCeUlNYmJ0WHJ6OTdB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Seeking Alpha",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T15:54:46Z"
-  },
-  {
-   "title": "Surly Brewing furloughs employees in fallout from federal hemp ban",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOTRjbUNSbzJfSVdIZkQ2MjNhMXRCbHdXczB1X25aU1VERi1US0hQTWptQUVmTmVnNHAxa0xOVlRWYUVJMU9rTmNjd1FiUzBfZDI4UjNWSDhkSEd6RXBUVEQ0M2sxVGg2bTF6S0ROcTM1Q1BkYnAzRWx4blh1clllRVgzZ09DZkh0Wl85TmJpa3RtT1hBeXlXNHVpUk95Ti1qaTB5Z29mT19XYUptSkw3M1B0SQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Bring Me The News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T15:49:07Z"
-  },
-  {
-   "title": "The security nightmare hiding inside OpenAI's Skydive",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Axios",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T15:34:00Z"
-  },
-  {
-   "title": "I stopped using AI chatbots after moving to an AI folder structure method",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWlQyMHd4S01ZQkdaT3hvakFjNkR6OGtlTHdYT2ZSa05kS09pUE9kWG1KNUd6dXZQT0YydWkzRnUzYzNaa1RNS3hpNUY0VEppakNNZENNN3pRQTR2WGRudzRILUdZcVRsVjNpaHdWVm9xWFExaXY3eXVfVG1MRnJ6X2NKSWJRUTEzaklpX21PelJhWEVyUzNVWHJSZlczMVozdVNBd2Jfaw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Android Police",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T15:30:10Z"
-  },
-  {
-   "title": "Harvard study suggests some ultraprocessed foods may be healthier choices",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1dGM2xiNTdQbmY0UnVSVE9WYjFRNnZsNzYyUWRrcWwzcDVOX1Q2aGRMRzlORUtkVFhObjVQNmV0Y1hCcE5YbC1fTGhEVmg5ZkEtcFRUd1QzcXpmYm1nNWZQOUlhaFpScnd2RTZ1aVpEM1pzZHp1ZVoyT0UxM3Awd0t3MmVYYU00NER3N2ZiSjR1VWhLX25SZDNpNjZidDNWSzBwVTFBZjVUTk5Q?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Scripps News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T15:28:42Z"
-  },
-  {
-   "title": "You can play Call of Duty: Modern Warfare 4's full DMZ mode and first two campaign missions for free until Monday",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUlYX19CVFZkLXR5YXBIMzFLNFBfY0ZCUTNQd2JQX0ZkZGVURlRMc0xuVnJ4SFpyeWJrQVBrWEJWUnVFWC1FUm54YzRWYTR2YVVtNnZfelRyV0pROEIyRU5HSHV1SXg5SXJMZkNwRTY4NF94clhKcHhJR3BoYlFtRzJzVjM?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Eurogamer.net",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T15:20:50Z"
-  },
-  {
-   "title": "Pointed shoes may help explain why foot arthritis was more common in wealthy Dutch",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cWd4MXVWVW51X0hfREJJMDU2am0xR0ZzdVVXUE9YQ2NvUk1MbXFvZkdhTl9hSjg1M2E0dVRTQktZckc4aThqd3hscjA3ZlFzbjItVjhwVVkzM0g1clo3bzA5eFV0U0d1d3p1Ti1Bc181clZiamNhWGln?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Phys.org",
+   "publisher": "Interesting Engineering",
    "category": "Science",
    "region": "Global",
-   "published": "2026-12-19T15:20:01Z"
-  },
-  {
-   "title": "We Asked Hotel Managers How to Make a Great First Impression at Check-in—Here’s What They Notice",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXRJRm01UzQ4b1BFNW9oV3FHV29fSEMzYy1PUzVJa0lkVkI5T1ZwZlZQcVdVblJOM0lpMTlXSjRwek9nWU5NdEZxVzJYV1A1YXdBVHBWWlZxSlh4bFNBTEszVnNIMXJldEx2NTIxbVdNcUdFVU9fTmdyT0JOdXZNWUtuYzhSRzNz?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Travel + Leisure",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T15:15:00Z"
-  },
-  {
-   "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Space",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-19T15:07:51Z"
-  },
-  {
-   "title": "We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1R4dTZzMFVCYVFBNHFJNEZibEVydDJ1XzMzZUFCdUlYaTJRMFZtbGRTc2xEdHZkbmdyQksxZ096WmRNbXR5ejI2N21UY1NNUldaUk5lbXhVVGxoU3JFR2FnTGcwS2ZFV1NhbWhaRFNLRElDTU4yZEFwbV9DOVgwWjJPZ0JMN04wd1pldkVJRnFwYjhRQUpTdVlOU0xxUTItY2xPTEdhN3NVemdzZVRydnl3?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "PetaPixel",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T15:00:50Z"
-  },
-  {
-   "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Bloomberg",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T15:00:00Z"
+   "published": "2026-12-19T15:07:00Z"
   },
   {
    "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
@@ -1500,83 +3854,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T14:40:21Z"
   },
   {
-   "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hNm9ncXNJUWhyZHl0TUEtYTZrU3lhS3ZKSU1EV00zRnpSRFRtVVNqNHFrMnVfWVRueXN1TkU3RVI4em82U0ZTZXNPN2k1eUFYQzJRS19vWnVrbWtjQlUzNFNScHhMdGRlX21TdUtyb3Ayamh6TzNoTG5R0gF_QVVfeXFMUEtHUnZ4bHljUnUxeXlWQ0lieHNFQ055Z1NvN2Voa3VHU2RiVk5YQm9WN1dWa0xhNkJXalB5S2JrZUp1TWJXV2p1RHg0dm1GUmNzaWEyUG9aSkpkVnpvTGlNdlo3WFNMYlBwR0d0am5fZ2VrYncxdHNVUlRPaXpkYw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CNBC",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T14:30:01Z"
-  },
-  {
-   "title": "MARVEL microreactor reaches criticality at US lab after 50 years",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWTFIbWNRekhXNGlDeW1iek83d3UxOGVqRTFrRXJsMndTMU5raTRDektTT0U5UWxIWDdBZmF3YUxTVnBOaWJLem1fOV96UDk3b0tsbHZ6Zi1YUW5DRmRDYjBTRWltNzNxeTdwY0UxdnE4b2VmVVZyWVhKZkN6dzczSmd0Mzd6UkFDNWc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Interesting Engineering",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T14:21:00Z"
-  },
-  {
-   "title": "Russia is preparing for war with Nato, Estonian defence minister claims",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkVVTjFCa3FiQlJjVGJDbFI0Qmx3by0xTzVSSU1IS3NPUVkxUDh0ZDNTM2kySDFQOXdHbTVPVExJbmw0bXRaZ1V0a2NIY2JLaXJPM3FqZ083VENTMndvQklIeG9icno1MFY0eGNTQ1ZHcmt1Zi1SdThHbDJoTU1uR3BhbzktZGVVSFZYU2x5Q0RRd1VBakRaUl8xbUNNVlRXaVNyQg?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Independent",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T14:12:00Z"
-  },
-  {
-   "title": "A 72-year-old invention could unlock more powerful quantum computers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sajdMNGFZWEh3cjFKbnluaC1sN1llVnpPRnRtaHh4SElPbklzRFRIdWlpUll4TUFmZGJmUk5TalpMVWNmTDIwbzBKMWxhTllPT0FhMkJGUkdaWTZ0bGhPUW56VlRqa1ByTThTM0s2RQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Science Daily",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-19T14:11:51Z"
-  },
-  {
-   "title": "Zelenskyy Rival Quits With Eye on Ukrainian Presidential Run",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2M4Um5mTWllV0NfeEtlNjg2YjhNUkNjVy15eFdsNnN1TjZDcFhuRjFrLU5tekdfdWZ6SDJvUGlQR2h3OUpqSVJWUU90dmNYakhWbExXRFhjcmtXNDRYb0dueGU3eUxNWkxlMHJ3c21FNURRakdhYTdOc0lVTG5OdFZSUkhFRE1ydTVsUmVXWUNyRERjdjl1NG9VQ3lxcFhoM0JlVG1lSjJ4SEkzOFhHSg?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Bloomberg",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T14:05:28Z"
-  },
-  {
-   "title": "Kremlin Cyber Unit Linked to Destructive Attacks on Western Energy Infrastructure",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42Ulk3emZrbjBNZlY3VldJYXExc1NmOVhMdnhULUZ2ZzVFc2JRWWlYd1A3OW1sQUZ2bEFpM2xkSTNzNmFSaF94YTF4dw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Kyiv Post",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T14:04:00Z"
-  },
-  {
-   "title": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQnZxV0FvOXZoWVdvVGpseFhPUnIwbTEtYVhDdzBic2djWlhuODg2clktT2d1WmpiUFpWOF9QWGMweTkxQzhQSUc2ZW95clNyRG9qQzJUcEhXUVg4SGM2MUE1TFlPVkpET3Jxc1l1Y2lhNHkyN2IzSlBFeDRqSERxSVNzLUthX0J2RjZoeUFBRG8tMmUyOVhjVHB5M2QxRXllZXhtQXM5Q3lTRUFQTXNZZU05SG9OaFRyM19xN05jMWNZY1lONU9iR3ZBZlhDN2FqTjlfM2NFRzMwYnNqOG5LY283cUU4LVNUS0lvbA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Yahoo Finance",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T14:00:00Z"
-  },
-  {
    "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uQXBQMVZlVXZHRlk2dXZfcjJYMVlZZHc0LU1WR29sd05rTHE1M3o0M3duNTFMMVVqcXczNDFURlB0NGR2Y1Y0U1JfakNIY050aTA5NkVlYzFHZFZqc29SN2duVFNfcEQwYVQxRVhZUDNSYk5mWnc?oc=5",
@@ -1586,17 +3863,6 @@ window.NEWS_DATA = {
    "category": "Technology",
    "region": "Global",
    "published": "2026-12-19T14:00:00Z"
-  },
-  {
-   "title": "Ilsky Refinery in Southern Russia May Be on Fire, NASA Data Show",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenVPclJ1ZGlOaVU5MUhzUXl5M3JiclpsTTVDMXVjeTl0LXNmdHpUa25Jb0VOQWloQmxVcHN3Yk84ZzdDUE1GSnk1UndFQWR1RGJfNmI2U0dSeUhMelJNYVh5TW9CU0ROeWctZVMtMVdhUHdYd2M4RFlKMWRDdjVZTGxRSm9acU44SC02WV93MEtYSURqQ1cxVng2dWhhTkx4NUlyUmlLbTFNVlpGTkhjbU1DQjc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Bloomberg",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T13:57:01Z"
   },
   {
    "title": "What Happens to Your Cholesterol When You Drink Coffee Every Day",
@@ -1621,48 +3887,15 @@ window.NEWS_DATA = {
    "published": "2026-12-19T13:30:51Z"
   },
   {
-   "title": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
+   "title": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVpFUGJuaGZjSDBtTVgybmhBVElmaGRud3o3c2QxdWQ4b3luNXJDRGhNdVB0ajJ0alpYcm1XSE5MTzcyQTZuZTJsQm01WVVVMHFQbnkzcXg2Z2hmNmFHOUJPdlBNWUpBUmNNMkFtUHVPSkV0QVpVQ3RDSmVhdHpIY2xBZ0x3UDA3ekVYNVhVdTdHLTZTbTFzVngwd2xuTVp4bDFSeDRXQVdMWWU3bHpSajlzT1JOdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNnlUcS1DS3RaSXQwTExTLWg0MzhLMjF1UW9YZVRUcFZPTzhUQjZQUDIzaUU2cmUyYzF2WXEzNUZCR3REVmZFc3VBM2lPZFZNUmlqSjlnWU5KOFdGY0JoSHpQc2F2bVEtbXgzY2hrU2tkTExn?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Motley Fool",
-   "category": "Business",
+   "publisher": "Phys.org",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-19T13:30:01Z"
-  },
-  {
-   "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZmFNeUlhc1EyWU9QTzlYYkhncHE0aEg3emVjVE96Um01UXplUFJXelVZTUxjM2dnZ3pUTGVMRWhDbEsyTUFOdWEtSEtmVmdCbDctYk1QeGlCVzd4SUFpaFZuUEtoRFdpemNWMHZQVWdQZS05b25YN0hfa1Fkb0lzdURTd0wzRS1ZSWhhNmZZRVpENkNINTdRa3RTOEZ1MkxhSzhkRUZ4WkhSZjhkUFZxbS1ydlN3Vnc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "NBC News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T13:17:43Z"
-  },
-  {
-   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-   "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-   "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T13:01:23Z"
-  },
-  {
-   "title": "When the lights go out: How Finland trains its citizens to survive days without power",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0ZWbHF5WXJJaGVpYWN1by1tQkc1cmRlcUVoU0RXaFAwZ09VQXVuZmJzYzkxMmRZS1o4ZXg3MjJsV2xaZDc4ekp4enF4ZGJTQ0RYWWtncndKVlNsTm9KWng1ZFpwOUN6N1oxcUQyTmRHRkNyRmNpb0stNGk5YUZXS0N1VFZWT2R4MnVENGYxVUFCdEFBT1BTcW930gGfAUFVX3lxTE1kU2s4dWg0dmE3ZEZ6cjljbDVmZF9VejJKdnoxNzI4SU1VRzhZVXpDeHpzbjN3akFweFYxaDhsNmlJUGVzRklCSjRqT1hqbld4MW5LM0gzRGlidUNqTS1sLWFMYTRBS0VoQXRVTl9DSzkxVmg4aVJ6LV9yd2JRck5pbDhWU0x0R0FQS2g0Nm5NM2ZiR0tSQjA2Zk5pSkNkNA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Fox News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T13:00:17Z"
+   "published": "2026-12-19T13:00:04Z"
   },
   {
    "title": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds",
@@ -1676,17 +3909,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T13:00:01Z"
   },
   {
-   "title": "Minimum wage workers in California will get a pay raise next year",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwN3lkVno5cXc3UGdQaUFHZ1BuNjByU3BxQWwydzNET1BoLXdrNkZnU0NfZ21kMmdPRUk5YWRPY3ZtSGNtclBmWFdpeExkenVQWEpNbTZad2JaejV0OUljQjEwWVRvLUhUZDlEZ3hnQ0s0aUxxb0MzVzVpU3Y?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CalMatters",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T13:00:00Z"
-  },
-  {
    "title": "She noticed a red spot on her thigh. Then came agonizing pain. It took months to learn why.",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5",
@@ -1696,28 +3918,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-12-19T13:00:00Z"
-  },
-  {
-   "title": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Kyiv Post",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T12:51:58Z"
-  },
-  {
-   "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJiZlVFakpfdi1CZmh3bGpycGR0SlFXeGw4QlZtclVGMXAzMUJRU0p5aW1Ra0NYekdrVl9jeU45d25ja3hXTU9Zck5yczVPV2ltYmNzb09LRTdDaEcyTnZUMFpBRm56M2VFRlJ3b2lWNWt5Y0U0YXBHc2dlcG5KTzRFRXNBOVBaQU5CckljWFI4dFh5UmJIY1Z4M01WYnd6UVB6WkJabEwxWWNRVFo3UjZfUDDSAboBQVVfeXFMTnBYMEI2aUZkcmI5Tk0wWVAzbWJMTWJpVl9NdnJsVlNuZDBsMXcxRWZ1U0N0dWJqS08xRnpVcW9JY0NpdlJna1IwQXNwWnU1YnZqTW1BSFRMLXZWci1MZzlQZUIyUTh3NkZ1X19xcXpYRXcyWXdHNnNjUEF6YnFQQnQ2OXExYUJET0VFV3MySGZLRGczcWNXLWJ0aXYwcUJqMW9mNTQzUXdpc3FUSElwdlpTenFDRGFJT2RR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Al Jazeera",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T12:50:16Z"
   },
   {
    "title": "New COVID Map Shows States With ‘Very High’ Levels As Perijove Spreads",
@@ -1731,127 +3931,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T12:50:00Z"
   },
   {
-   "title": "Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdElVdmJDV2lwS1VKbk1sMnlsb3g2S19lZjdzWkhuRERsLXlRNFdKZ1RmSjZqMHZEb2pPYjlFc3FUdy05Qjc0dXIwd0V1ZXNoY2dOS2dacnIwcTZFWHVOVkhPeElKVzh3SERnS2lzbDFUX3YySFJia0gyaTRvSlAyeGtwNXBleWxSR3ZrUlRZakxqRnJx?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Middle East Eye",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T12:46:00Z"
-  },
-  {
-   "title": "JFK collision revives decades-old fight over air traffic control that Canada settled 30 years ago",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFpPS3FFRlk4ZGlKWnVaZzMzalpyRlVkVi15VVY2QWlKZ1puMEF6OVMtWmhPYVhCcWNiM2xpc013OWFHT1JEQldfR1JYb3c2NTJnb0tDOG9fdXpZX2EwdHNCd0VuYU9iNzhRLTRfNkViUkd1TUJWMndXREE4amd6S1Fuek5GRVdlZkJhalBMYjE3Mld3eTM4QjRid2xxOUszaEZMWTFCZTdrRnBQUWhXWHBvQzd0bmFVbTlUb05OTEZ0dVnSAcgBQVVfeXFMT3VZMzFIQzFFQV9MWlFwMHFFRHlMQklGT1doY0RhRW9BWFN0d2J5d0E3RW40dE1UOUhOdjdGSkdxR05KdjcwckY3elZsZXQ0QlVCMFRYVk1ybGhabGxvb2ZHLVhMX0hzRm16RFh3WlU3RUtQeFhNbGMwdlg2YjhPSFJYVjBqcHZHSEVEV2RkQ21rNUdOcF92QUt4eWVRb25qaHVRQ0ZVN19Wd2tSZ1lTQ3dIYjM4anBkd0EzY1hxa3RzLVlzZXUySU0?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Fox News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T12:00:20Z"
-  },
-  {
-   "title": "Your Phone Now Comes With a Feature to Cure Your Car Sickness",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWpCd0dfTVBXVlZfOElaV0sxVjhXNWV6bHZiazgxU0FocU81NDNjTkM0ZjBPSGJyaHhyTWppdlVUY0ZKR2Y3ckRzcUtsakgzSEp0dVBlV00xZUFwT0VuczFwQjZjcmF1R2pnckNxcnpjMHlSa2lJQjBldmlONGs4TS15RHQtTEt5dEpFRkI5MEd1ZjMwdHltQQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "WIRED",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T12:00:00Z"
-  },
-  {
-   "title": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbkZ3eXh6TWtEQ2dwX3owcGU1QkVPaFVRdDVoU1hDVGJoa3RBRXdOTzdPbGc4WkJhUjlZZm5VOXBUcWZwMFUzYnZPZENERWZBQV8xMWlPY1pNR1QxSS1QMTlIN3R5X3g4b1h0bmYtZDE0YTJHQ0FPbGhkVjFBQWpQbEZNQ05Hay1qdHRWQUhxRk1mTEpyV3EyX0VKanZsc0tkcWtrNkM4NA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Rock Paper Shotgun",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T12:00:00Z"
-  },
-  {
-   "title": "The ‘Christmas coronary’ is real. Here’s how to avoid heart trouble during the holidays",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZll6bGZQS0x5dW12RndaNEVMRlh3dlF2QTdMc0o0ZzVxSlBEY2hGNEJBQzI3VzBvdGJUMWdEZGJhcGk2UnJmS19PT2x4YXVZYjZQUmh0VVNlNDFwcjBoNE9QcWJfamVpa242NUY3UExUMG1CR2dETndEamdER0Z4N21hRlFsT0NEUllFN0hnZzVVbWFZNTdiVVk5SVpxeVBtWnlZWjBTQ1hDVVk1QUdRektkTQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "AP News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T12:00:00Z"
-  },
-  {
-   "title": "As in-laws take their property, these widows have no time to mourn",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BU1Q5aG1RcHNpTV9XTlgzb3ZmMU45SVhTQi1TSnFMbFRVWWVHUFZYNGswT1dJQlY3X3dURVlyYkJxblR2VzR4Q2NJQU9KTmxUOEJ4ek1Bb1NzM0NVMmREZlZIWkU3MklRWFAzelo1Y0ZEZw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "NPR",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T11:58:09Z"
-  },
-  {
-   "title": "Why is the world fighting over AI chips?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Al Jazeera",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T11:37:45Z"
-  },
-  {
-   "title": "An Under-the-Radar Social Security \"Bonus\" Awaits Up to 35 Million Retirees in 2027, Courtesy of President Donald Trump",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQnFMNTVKQkhJMzRLNnA0Q2gwZ0ZTaE54ZXBKU2ZoMFhHTml1Y0JoYm9wcGFIYTA2Um5qZTdxWU12bzBCUkNHM0dWZE5zcktkX2tsTThNcVJwbW01Tlp4TjNBNHA3eW9CTGpUSHBDVUlaNGw0WlBKU3BMTHBVOWZuSm51YkdRX2RYdWozMmFGYl9YZF9zUzBfUzFFUGwwMHJjXzl4Y05UM240cmx3QWpVME1pc2lGblZLZlN3Vl9WbkpWOTNvOHd6ZmdFMjIzM3AwZE5GSmJWaVE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Motley Fool",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T11:31:01Z"
-  },
-  {
-   "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Bloomberg",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T11:03:54Z"
-  },
-  {
-   "title": "‘This film shows the courage we need in these times’: what you told us about NAZA",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObkVNVVR6bk9DeUp1MHRrX0JFRmFNZE5BdGE5ZWFHeGJlNXpUZWJzaU42TXhVZEo2ZDBocFd1ZEZmLWh3RGE2OWFsOEJSNWN4SHVHdHBjM2szbWpJNEc3YnJzUHFKSHR2cHBMNGJ4N0p4VWk2OEN3YU5DZThlaXoxU3d3MEpjVF9oUGQwSWRpTWJmWWRXWTBvOHFIM1RwejJJNWl5bk5odEEzZ3kwT1FCVGlYZGFTbEtEOThaSWFhOEg4c05yS01aUg?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Guardian",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T11:02:00Z"
-  },
-  {
-   "title": "All kids want for Christmas … is a dumpling-shaped squishy",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TLWFMVFpyUmpLbDAyN3ZuR2ViUS1Lb2dSdTVWYUlaWlNfcFVTN1dYV2JMQmVNUkdfcjdmU2pjaDRWcHJZMG9Yem03NHpZb1dqVExPZ3hEbXJQWVY3RDJSaFl2czNUeGl0bHpFb1NSUlgwNGJZNDJR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "NPR",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T11:00:00Z"
-  },
-  {
    "title": "This Food Was Linked To Fewer Depression Symptoms, Study Reveals",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5",
@@ -1863,28 +3942,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T11:00:00Z"
   },
   {
-   "title": "Why Warren Buffett's will irked Elon Musk and caused an online uproar",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNamtrLTVPSlB5ZHptM29iZDBFcUllS2dVV011ZzJPTmt3R21CTUlsLU9uSHliTFhNZlh3bGU0alJmVjE0Vk9lWGZuWVFsenp5Y2t6dUZFQ1VvS1d0Nm5BbnRyWkN4bDQxR1BFX05GRXNROF96SGdQdnpJSUoxM2tSUzRUazNuM3E1RWpsRlJIUGFVWjRmVWRia2pCeE9oNUR4UURPdjR1OGR3QVIzbDBOWjB0TQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Business Insider",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T10:55:00Z"
-  },
-  {
-   "title": "Fire at Safran's aerospace plant in eastern France is under control, authorities say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Reuters",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T10:53:24Z"
-  },
-  {
    "title": "Meet the people offering mental health support at Spurs",
    "summary": "BBC Sport finds out how Tottenham are providing mental health support to fans on matchday.",
    "link": "https://www.bbc.co.uk/sport/football/videos/cq4gnngd14npo?at_medium=RSS&at_campaign=rss",
@@ -1894,50 +3951,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-12-19T10:49:14Z"
-  },
-  {
-   "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ycHl4NUpwNDVsekhNc1pMXzFNeW52bURLU1Q1OGlibFFTREtQODhYaFNEVjQ0eUpTdktjY2dDLU1UU19RUUdZRWQwRDBscGoybS1QMUVxRTBCZkNLMWZEWG1pUHUzMUstUWJ2YVhSMlhiclAyaUtKZTNabw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "WSJ",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T10:30:00Z"
-  },
-  {
-   "title": "Essay | Why Scientists Believe a Multiverse Is Possible",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVMzR2xmTXpUTnFMSmduaWhHU0dJX2tZcE1NOV9zeG5kYzdIRDljMTUybVpfV211SnJZTmdMV1VlN0FORncyWjRBQ01MV0VsSUVxTzNlUVQ3MVlKLXNRQzdpeUlmMmdoNWQ4UFkwMjRGR2xCcVMxZlIxRDFMOWlhdFJjTXdJS2tzUDE5N2NaQm4xRHVDbHhNdmlUVmZVdnpfdy1xNHZudVJlVl9u?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "WSJ",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T10:30:00Z"
-  },
-  {
-   "title": "Ukrainian Drones Reportedly Target Major Russian Helicopter Plant in Rostov-on-Don",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVFwY0xRdUtvNndYTnNvZFg2aWdfN3FSNXMzMlBlRGFndUtwTGVrM0FYWEdncnI1bktuY0ZXMGFwODFiamtWdkxubEJzVi1kQm1vcjJfTWJid3huWWRYLXQzcFprWXZHeUxMcHQxWF9Bc0tjamJkZmRGWDRrYm9GelhvZXA3anRDVDRrNFVSbDlVWWZ3U0ZkTE9yWHMzaUVvNTJZaGZ4UlhEX1FsejF0Z2VmVjllUXpKUzlNTWV3OGVXSjJaWnhr?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Moscow Times",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T10:29:41Z"
-  },
-  {
-   "title": "7 Cars With The Biggest Changes Across All Generations Of Their Production Runs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWGFvZm1rM2hKTlBqSER3QmJIaV9YaVdNWEVYUlppemNfQl9nLWktLXQxdHV3RHlUNnVJSl9LV2JKQ2JqVXFWUzlzTDVkbkd3V3ZQZzVtRFliY2tBOGYxYW1tSlUzdm5Ec2I2NnYtbFBHUkRTSF9uZnZzcFU2NkJWOXlTMnFYQlpxWnNPMlFEaXZzS005cUs1YjZ4ZHZ6dmF0cVE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Jalopnik",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T10:25:00Z"
   },
   {
    "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
@@ -1962,50 +3975,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T10:16:49Z"
   },
   {
-   "title": "NASA astronaut captures moonlit rivers near Rangpur from space",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd1dqVG9KNnVqUFF6ZERwUjMwMkFXQ3JCdVZwY3lJeXVMNWtPd29VbmdHSy00SjdlV1g4d054cUd5Z1UydzA1NmVILW5WRThCNUd0ejBtUFpncjBFbzFrb29FaTV1NjBZTWRuTEUzb0VvY2ZCbXg5NUFFa0hCaXNoV21oaDBrMkxyMDRQQUZWTmVzLTZpek1JZ0Izd1ZlRFFmREoxbnA4WnU?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "New Age BD",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-19T10:09:00Z"
-  },
-  {
-   "title": "Americans have moved on from hating Walmart. Here’s why",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CNN",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T10:00:23Z"
-  },
-  {
-   "title": "Nike's CEO is flailing as consumers yawn at its products",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9icnIxejB5dm5wa2ZJVWJSQVE2YVBDbmpRTWU4c0dBZzVESHd0emMzYlo2cVo0bVhVT2tYdy1DTHRnU1ZOS1NKa3RxbEMtNXZFR2hCTGhJXzl2ZXdBZWdfUmJuUFFIVlJPS2hVeTVPelFEelo1?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Fortune",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T10:00:00Z"
-  },
-  {
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "NPR",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T10:00:00Z"
-  },
-  {
    "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0piNlQ4ZHNRb0xGWmVmc1BUZWVuNEp6WGFTRmJkSnZqbHpmc1U0dlowSF9pcGNRMWRybWY2d1RTRjNWN3NuLUlBSmhOMk92MnJKUTVzT2RySEtNRXdCcVd1M0c5cnlSMXRlVWdQV25ucm5Jd09PU2dIejRkdmFvbEYtYjlCaFdJRkN6WTQ5VkZyRC1adVk0NkR0cGNRVFZLMkh6UkpjU01rczJjY0ZJ?oc=5",
@@ -2017,70 +3986,15 @@ window.NEWS_DATA = {
    "published": "2026-12-19T10:00:00Z"
   },
   {
-   "title": "Webb spots possible first-generation stars 100 times the sun's mass",
+   "title": "Honor plans new ARRI imaging features for Magic 10 series",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zUkk2eXRmR3ZYRnlSYmdKazFyOWpRSnlqaF8tc3pQZGpXV0M0Z3MxbVduX1hYb1hpaU9GYWpqZlN4Z3JCWUtGcHEzMHZKRmpKY2JIcTVWOVBaWk1DNFZiLTRZOTVGM1hpM2U1SEdFLTlxMFJacktNTWhUeko?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNW5YWWszeUpBcFJLQjJoMFBZZDNxSkwxV2tLeDdGVW15Q0VBMzYxamZ5ZTFLRmNiZDdBZ0N3d3U5WG0tTUdCVDdSeUFwZWsyajlTaFJYZEdaU2lCbUgtQVFVUkxzN2xUVFlKS2RJTnYxY1pYaTJZcHFCWG1hXzg5VnhfT0lhb1RpR3dLSFh6SUlVQdIBlwFBVV95cUxPQy1TM21XOGJDeUloRjk4bV9ENHB3VUdoQktVd2pDeExGMV9BRUxlWVJWMVczTUh5ZFA1YWpWZGtyODBOamlwMHBCdV85Y2twU1lyLXdtY0JRckdnNVhlcjloQm1yT2k5azMtSlZSdVlXTVVndW5GcFEyS1g4ZmhCYjJuSWJQSmdnX2JqOEJ4X0lCYVpBQ0F3?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Mashable",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-19T10:00:00Z"
-  },
-  {
-   "title": "Japan issues ‘megaquake’ warning after magnitude 7.4 earthquake",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWW02Wm91aENlYUI0c0JsSHpmRHQ0TUE0UTNiMndhbTNBWUhRbUo4QVZVNW5hR1RkRWZiREZJcnRpcm5nYjN2NmVEVVlUVDNmNWFIWFIxMVNaMC02U3pvMmowMlJGODFDdmwxZXBtVERwcnh6V3o4aW9ROXlmbGVXRW9VX3dnVDFlY3RJUG1qT1ptUFhnMDRtSXhOR1NHbElMbEFwbmpB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "New York Post",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T09:57:00Z"
-  },
-  {
-   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mWm9Db1VrSVdIdVRubmxEbEg2SWR3WGVlMEZ1WXg3N3BWNTdsNWx4YnRTZlNWYzFJOVhMY3R3dWNneGM5RnRzMGdBSWpZV1hOTERVanRkNjdQMTM5OXhoRzh4akU1QdIBa0FVX3lxTFBacFpJdnlrSXZzM2hzZHlvdjdOdFFnQ1YwQTRTMm1pWVFJM2FEWjVsdjlLVjNWWU1uOFU5TWlWUWJmcGlwVDg5SUdPM0E1dEwweENVUFl5RDFsRWRXN0ktWGVZZ2NBYVlRVkNR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CNBC",
+   "publisher": "Huawei Central",
    "category": "Technology",
    "region": "Global",
-   "published": "2026-12-19T09:46:52Z"
-  },
-  {
-   "title": "Weekend PC Game Deals: Winter Sales 2026 Edition",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeE1UUzV0MVpCR1N0b2RnamtxSi1aZ1JGeHpyOXBLUmYyMWtkLXpfRl9KalFmeWRVMmhyaHdPMVRfd2IzWVBzZEJ1R3ZMX1M4ZzVJTUlabTRHckU5MU9ZYUEtSEJISmxuQWp1eDVXU0k0b3BaZ0pmQ3lENzc5eWg1Ukdn?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Neowin",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T09:30:01Z"
-  },
-  {
-   "title": "Cambridge University chancellor steps back from duties over ‘serious misconduct’ allegations",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZld2RURMS091dERNZlJvTWpycTFLYml2OUpEa0U4NXFUOFRKck45RmEzUEFuV2xTQm9kOG5sT0c0VmI1VlJWYU40aVB0ajlGRVhib1l6VU92VVVENFRqOVpqQUN0VEtNS2JzNTZ4TURHdlBDaC1EemRuQUdMRmtsOG5IWGl6Yk9fM1hrczR1dE5CQ3FVbHhrVU52UmxGX0lRZmJyS0VWZXhKVFBqNFhiMzduUlUycTFCQ2NNTTQ0N0VZTl9TLTQtRkwwYkRLZURNTHc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "New York Post",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T09:27:00Z"
-  },
-  {
-   "title": "Russians attack mobile air defence unit in Zaporizhzhia with self-guided drone – videos",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03UW1FS2lMMW9rX0lHMmsybkpSRkd4MmtGRGQ4cXFqQXYxRGNxY2JUM1pKQ3FEQUItaUkzcEpCRWVMdXVfWkJlQmU5bDlyZVlFdDEwVTVqdnRFRFdwRFdKQ1RZdmLSAXBBVV95cUxNVlZkWU90Y1ZyOFVWY2lEc1lfRjhZWkk1RnppNGZSdGhCbXZKWDNSaXZFSTdubzVPRWdSbzF2cU4tMUV0TWVOdWFzdURrWG9xdzFJZlV6M2FJRmFuSnR6aDl5ajROV3UxRFdsbXhueTFY?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Українська правда",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T09:26:00Z"
+   "published": "2026-12-19T09:24:34Z"
   },
   {
    "title": "Late Christmas shopping surge 'essential' says retail association",
@@ -2094,37 +4008,26 @@ window.NEWS_DATA = {
    "published": "2026-12-19T09:01:46Z"
   },
   {
-   "title": "'Lavender marriage' arrangement gains traction among Americans tired of dating fatigue",
+   "title": "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games 'We Hope Will Resonate With Adult Men'",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdkFDb0Y4YmtmOXpjSGRrTmxvanVZZWptTjE0cENGOHRtb1RnMzIyQ1NsYVliOTJyanV2Wl9BaEYxb2NZdXRSTjZuZVBqYWxHcWpMc2J0NU9PTGRBcUZmZUhKZzdXM1pCVElUVDdDdEVXc0JwZGlnTjlzalZSWm1zeDFhTnkxa19ocW1pc1ljbU9XNHB6TkF4bUczN3luNVYzNHk1NGY0Rl9zcVVZY2fSAbMBQVVfeXFMUEFhcjg2OFk2Mjk1RnBOc2ZudHZWMllPd2ZVRkJLbTNXSW9LdjlLY1Y4WnNVUGxLZEhtQzJYdW82b3Mxb3M0eExXaFlONXVmaThCNE1aNmRHSDJ3Nk9vdU5nSmVSdTBVMWJxemZZQUhxVDlPYTAwV1RlaDd1VzN0NDhJQ1hMMEN0Y3J2Qzl3V1FZUGt1enk4S2NNVzg2YWhlNWl3UmhLYzlrenF3RjFuVGtvWGs?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOEl1cmd4cFZZbzY3VFdIaHFwcjNyOWpaWEM0ZFRRdGgzQ0JpZXpVcVVvUVBrdFVrRGcxSWN6dFB3OHp3aUJidEtxRXUzLVRaVzl4Q25iTVhkZFJUdWxKQkVkYkUzTFZ0alVqU3UwcmktSFl0bUNGYjlNSEp4WFFHeUYtZ2ZxSTVFZkE5YmZyaUZVVTVSd2d0dHpXU1QzWS1GLWVCMlhJS1VJNFpTeWdleHdjM1JLMV9SMjNBR3RwWVZsYk5kNTBtQkVKekM1UVdDZjlrVG0xbTh6a3ItRGhOX1h0cGlfVHRzLVZrb2V5ZE9meU5tei1FcTJTUXlGWGo0UklyWVB6SzFkSHRURVQ3eQ?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Fox News",
-   "category": "World",
+   "publisher": "Kotaku",
+   "category": "Technology",
    "region": "Global",
-   "published": "2026-12-19T09:00:58Z"
+   "published": "2026-12-19T08:00:00Z"
   },
   {
-   "title": "There's One Simple Strategy to Lower Alcohol Intake, Scientists Say, And It Works",
+   "title": "Cut four foods out of your diet or risk 'silent killer' later in life",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaGZ3U0NMMjYzZi1UaXV6OWdCSERyYzFqanZRNy1yVjZwRGM5Q05Mc3NDVFZJZWR1UUZXNi10NzBZNUQ4WW84RzZMZGtzOFBHUkhTTEh6RWgwX2xDYzU2LXVZTTM5M1Q3cTlfTnJBN0tyTnVaYXlUS2pXNmVWQUxEUWtuTEI4MHB5YWRFRFdXakhRaVdMR3dwYUNENldHblBBOE9CZ3FwOXZFRHM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSkdWR1k0Mk1aTjlsRG5UeGttYkpONnlxT1NSR0w4Zzd6emI4empscTZENk8zS2FISXNZa2diMjF3TkZGN3NJZGlhNU4tSHZacmcyN0ZqTEJFcDVITEEtQ3Y1Rk1USW1ZX1Y5TktCekpwUnZ0d2dCSVZMLUVGcTF2a2loMVNQSlpXdFBtNXBFZjh5OXBk0gGaAUFVX3lxTE90dm5QeEVZNXlVYzZ2SkFvVGpQRFRZRy1mRDZOOHBjelVlcUNkcnlhaURBaEdCdWQtOTVwZjBGZTg2R0FWVHdYWWN4cGZ1MGZLOXBrcnRKaHMxR0pfTnZyWmRpYWpneHBUX0dqdWNrN2I3QlBFY0ZUU1plV0tlOVpPSHAycmpqVy1yVE0xMXpXSGU2MlE2SjUxVVE?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "ScienceAlert",
+   "publisher": "Daily Express",
    "category": "Health",
    "region": "Global",
-   "published": "2026-12-19T09:00:04Z"
-  },
-  {
-   "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzhjdXdGdEh2R0MweW9TVUhhS2MxR1VlQ3M3RzJ2VUtTSnB5azhkTGJDR3pPUGFnYUNZNGhSejdId05Mc25DMEg3VEdseXpvaHlDTWNZVWRPMEsyb0xUaGJnNTJpcExVYlVqTElYN29qWkZPbERHNmFSQ2hQMXhyZWRR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Guardian",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-19T09:00:00Z"
+   "published": "2026-12-19T07:58:00Z"
   },
   {
    "title": "US says thousands of Somali refugees could be deported",
@@ -2138,17 +4041,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T07:27:23Z"
   },
   {
-   "title": "One Of These Well-Known Typefaces Scored The Worst On a Car Dash Legibility Study",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0M5dGZTMHJGSHg1a200bXhvX1FScVdDRFpBUHVITWx4RGJvS2N1YzQ3V2JmaW1rRXVocjl4UWJHUnpqYl9uN2oxWXR5a1RnV09pMXhFSWRrUHVsZG9BTXBuRi1wWlp2Wm5ic2VXbU9LRmtWYkl1bWVScEZaTjlITDV2SkRQYVJNUzlYYU04c3czVTNfbDNjak9QWi1tRXd2a05LN2U4dw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Autopian",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T07:26:11Z"
-  },
-  {
    "title": "Is it still affordable to study in Bristol?",
    "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
    "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
@@ -2158,39 +4050,6 @@ window.NEWS_DATA = {
    "category": "Business",
    "region": "Global",
    "published": "2026-12-19T07:20:07Z"
-  },
-  {
-   "title": "Family of boy, 12, who died after cardiac arrests say they were 'let down at every point'",
-   "summary": "Harrison Angell-Chapman suffered multiple cardiac arrests days after going to his GP.",
-   "link": "https://www.bbc.co.uk/news/articles/crq5v5ddgn7wo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3659/live/35898f60-fbc6-11f1-83aa-1be806eb3ef7.png",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T07:14:08Z"
-  },
-  {
-   "title": "Flat owners complain about 'unfair' service charges",
-   "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
-   "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/54bc/live/7de02660-f875-11f1-8602-43a0ec90194e.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T07:12:39Z"
-  },
-  {
-   "title": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVFwR0RId19pU2tGOEhqZkdIZUpFNkxMUUgzN1ZKWlRPcWlTQXdxc3hhejBnbEVVS2ctMTJxeTVlR1loNDB5am91a01zVm9zck5yZDZ5bjdDUHJFVHUyX3lrc3hISk1zMWw4RWNOUFhpSlpLOThZOUM5dnE3dHRnSmJ1RlFObmdPRFF0aGo5dzdzdHBTak9adWU3ZFdtN21Jb2pXek4yeG5LOFlvV2pEMFVxWQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Investing.com",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T06:46:34Z"
   },
   {
    "title": "What's your total Christmas present spend?",
@@ -2215,39 +4074,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T06:26:25Z"
   },
   {
-   "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmstbkg4NDJTOG1kcGNiUFVhRWVrZ1dva0NuUXgxRlZKNHVtcDZBcE5mVVpRSU84NFNMa09UdGkyQjBHbEVENjBHV2lBWnAtTFhuY2N1Y3QtZnlobXQzSmh4OEJqRm5xdTdjb2h5djZmRjVicFM2S0txaktCWUw1ZVk1d25IOHNHWHZ1bldFcDJEN3MyNUE5MzZDZGFsMEs2VUxnWldxS0dJUTlyX3VaYktBa0Uwd9IBuwFBVV95cUxNR0xvU2o2U0oxQWttTXZrOHcyRjFRd3RGUF9hNWZSalk0RGVzNWhqUzBpbWFNQmdkRlVGWF9vNkxoYlpucmRNTmdRZDBYNkNjZU1nUGVVUWxCYzBZMDNBeWZmTjJPbWw3ZUdicDFrODVEVmlCZjYwR212ZjNlRHBNd2UwZGRaV3lmVHBvSkxGVXhXVC1uTF9QQlhiT0doVEtQOUpaWFIzN2Q3dWxIc3g2cHEzbDFJLWp0ZGxV?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Al Jazeera",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T06:21:05Z"
-  },
-  {
-   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE03alFNWTd2bV9RMVdna2tfcEt1ZHl2UUttYnpLVDdOeXBlWEJ4OVZIQldPOE5tX3ZtNHV1T2JaTlV5bEJzLTU5NV9jdW5Oc2dfZ240MmNsbEVieHpOVElQalBnQ0o5MDh1MVQtM0FSdUNxZ2tXVnNPV2M4VDc3VzJVV3J3RFV3RnVtTkhnekpTUnRqbWpIdVF30gGfAUFVX3lxTE9FMXZfNmRtVm5yN2RXNmYxVUZaWF9QREMtVm05dmtYN3ljRndSTzMwSXJwSUh0Q0REc2l5bDg0dGl2ZTlrZ2FPdGhRbWdJQzZsaWNKYjU0c0hncjg4YzBUMjVNVXJCT29vc2xobEkzMWJ3a1d4VWFCeWozeTVDNTdZYWxfRXZGWVJsMzZnRDdBYzVDOVdWZmcwd1dYNGM1SQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CNBC",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T06:00:01Z"
-  },
-  {
-   "title": "These 60 Amazon Deals Last for 1 Day Only — Shop Le Creuset, Yeti, OXO, Breville, and More, Up to 77% Off",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkRja0lfUzZvU0lNNDNqRU4ydnVBZ0NpN2JTSkJJLWUtSGl6TnF4T0g5a1Fka2U5dzktbm1EN2NQSlVYSnhKY1VIa3c3ZVZpUnNMM29LSC1PaTlrTzNHb3A3bmFMMU5EbTZoM1BFZ0ZzN0NpVjF5cHFJSDRiSkFzMk9VTXk5bU5yTkE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Food & Wine",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T06:00:00Z"
-  },
-  {
    "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
    "summary": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
    "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
@@ -2257,28 +4083,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Europe",
    "published": "2026-12-19T05:57:02Z"
-  },
-  {
-   "title": "LAX ground stop: Partial radar outage prompts FAA to issue brief ground stop at Los Angeles International Airport",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3RFN3M1cVBMVnNrV1dBMDJaWUVZdXBRWmxPVnd4NlpFZVhUdVpheGxfbXpYYnExTElDakgwY0NwbW9kSmtNdGltemd6TjRNdHFYMHo1T2hWaG0xWWpMZ2xSd085eExEUE9qOTF4U1R6ME1TbjJ1OVZQZm1SQWVvMXN0QTNFaVMwX1hrZ3VIOS1CV1JrUnIyM2s2Q2JjeXhPX2ZWWTVMR3FjcEpJVVdLZTNZQVAyZ0xSQnhBRtIBwgFBVV95cUxNTnc2TDNJUVd4UUN6YWl1Y1I3ejJqU3Y3aExicDRVN2NqZXNmRXNDSzJTNUJHeUFyYVl4WlJyTkdhRjAxV3B1bmpueEdYekVQSnBRQ1Zta05PekJSdEoyclhnSzA1eXRxQk5tdkl4OEtldkpSMUVUOG9TOFR3RDcxVlFoM1RZSlRSOXlvNEh6NmZKOXRWMHVCeDEyV2JlSV9VWmQ5RGFlNTgzTEcwZDFHZTZxN2JhZWcyX3ltM3MwZm83QQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "ABC7 Los Angeles",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T05:42:34Z"
-  },
-  {
-   "title": "How AI is warping the job market for software developers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmhtbGNlLW1uTTUzaExyc1NMT0xwZGhIN3JoZURITUNPZ3podVd1clpJWlBMbU1hdUJ2V2RFbXJpYjBCMmJrcnFsWll0UXhTT1QwN19kU01BbG1MakU3aFJHS3l2VUtnM1RVX0ppUy1uRXV3RExILXJxYXd1SGtrUnRVMVI?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Financial Times",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T05:05:44Z"
   },
   {
    "title": "APOD: 2026 December 19 - Pinhole Panorama Solargraph",
@@ -2292,61 +4096,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T05:05:00Z"
   },
   {
-   "title": "Vulnerable Ukrainian children have become prey for those seeking child sex abuse material",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPckhpM24yQjV2clk0Q3NwUmE5MU1HREU4SDVQYlZadHl3ZnJ4MUFiblZVRURISmljNm5LQlNFT0tsVnlwLW1kX1IyQUFnTi1lYjRlQ3dnUmtQMmJLN1VtUTRUWm81QVR5X3BWNzBualpOaWZnT0ozYzJiZHpZRUlveUZiWDNzSkk?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CNN",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T05:01:21Z"
-  },
-  {
-   "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3UxME5FLW5ZRUE2dmtNVXFMdXpXQnBJSkFfTnBVck9iZll6cjhsWF96aG9QVThOb0hZc2lkWGNaRk9Rb1QyN3RDTjRFSzR0ZXlsYlRaNnRBWmw4Z284ZTJmMktzcmlTdTdtU1lSR256T3FMNHp6bnJRN1pJZW9qT2NDM2NIUkk5UWhnTkdpSGFjN3NOU0lsaWEyM1RVWFV4Ylk0?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "AP News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T05:00:00Z"
-  },
-  {
-   "title": "Russia loses 1,718 soldiers and 21 artillery systems over past day",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HVkpYU3lrd21nX1MyUlM5V1JhV0RlanAxWXQyQjQ1SWFGbTh6b05kM1k0dnI3allVdE9lSEpVcjh2djVhdG9zWUxNWGNpWVlJUHl4WHkzTjlLU2p6ekVTOFdRZW7SAXBBVV95cUxOemstZGdWejhKTlYxeWNEcG8wdHExblQ5NFIwbEhWX0xDYTdZTlRJQVZTZnk4b0FMTXpPREFYdGNra2hDYUhkcjJUV0pqWnMyNFBSbHJmRXhyOFR1SFF2WkFuMUFmLTg5NWlmYXlCbU1J?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Українська правда",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T04:52:00Z"
-  },
-  {
-   "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-   "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-   "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T04:47:47Z"
-  },
-  {
-   "title": "FAA officials privately push for AI to take over some air traffic duties",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV0hacU5WLTQta19Jc1h0a2NIekxwS1Uxc1JwbllyZ1lOa05JRWtUYmZ4eG80SjhNUHVISnlnVjFybzJfb2lUdFhfQXpSRkdqbFFzNE1MOFpRbjRDNlV0T2xRbUNnM2pyQ1o5dFZHaVZFYzlTZ2szVE1rdTRYVU9kNktVcElDMHMzS3VTS0RsLTREUWZBUW1xX2ltOUZwcVd1MFRZYUNENm94OU5aS0xZc1RCZ2dpUzVVMzRBdUJYT1BrbndrZENHQk5nMA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Seattle Times",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T04:38:31Z"
-  },
-  {
    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
    "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
@@ -2358,81 +4107,15 @@ window.NEWS_DATA = {
    "published": "2026-12-19T03:10:23Z"
   },
   {
-   "title": "Hospitals to temporarily restrict visitors due to increased illnesses",
+   "title": "A Common Virus Helps Trigger Multiple Sclerosis – And We May Finally Know How",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTJGOTA5dEMwRE9MUEJfNmNZdlJ2Snpzcm81ZlBLRDNOc0dsYU9UUnVscnNxSktUS09UZUs5WGxLel9fSnpmTUdUY1pwaEhwa3Q0V2R2S2NBSmtkc3hfWkl0V3NmVzZ6anBXREJzWWdVX1BfTzgtd2hpSjdVaHdOUDZsUll3eGotbjRmVHpSeU1MUEMyVHd1NkpUenJIaVJWb1hnaHdXdHJhbENkWHZBUVl5cFVsbkhwMUszN0tB0gHSAUFVX3lxTE9SQUo2OTRxQ1Q4Y3B5VlUzWEtkOGhZQmNNZGlaOUx1QlViWXBWQ2RBV1Q4MVpMZV9NZGk0aWFKcUZFREFONmVQOUFOWGJRWnVpdUVDMmJtalRzWm5UNDF3aDVqSnNWQU4yWVBFemxtTEJhSVBTQVpYZWRwX3JmaGVqQWRKX19qZjBteUQ1bWZRZzAwQmxTY05YdkF4Q1ZnTTF4ampUamJHeVdUZmxZS1pyVGhTcHZNWE50UmltcGY5YWRncFhYcVo5QnhJaDFhR1hPUQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "WHIO TV",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T03:08:00Z"
-  },
-  {
-   "title": "Scientists May Have Found The Brain Chemical That Controls Your Sense of Time",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb3lBWUVDaGoyMDFEcGVuanhBcW02dFpBTDgzMUlYVDJ3ak9vcW4wLU93UHJ3VEVTS3ROR0Q0eDhuNzlfSHJwQkV1VkplV3dVU2tORy1JblBtazJWYU9zQzk5NHVtTlVaSHVFcWtaWVJrWlA1TWdsb05EVjlweE5MbVBpS0dnMFRPUzYzTm9Tc0ZlT1k3RDdRNVd4QWRwRHc2bjdxZTg0R21XUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFU0QlhHNjR1TDF2TDJyVmlmNThON25BckxWd0JRVlcxb1BYVldEeV8yNVB0eDZUc3Z3T0dXbGlsZVJnSnB0VUlhMmdreXdGeFE2M1ZWcDVhVjc4cWJDaWstak9pcGtKZWMyMk5fdzlValBlV2xoU2ZTRDRsMlZXVDQ1aUZfaHBYWTgyTnRLYnN1Zi1qR2FyMjFOOWFwZ0JCcXdiZmlfUQ?oc=5",
    "image": "",
    "source": "Google News",
    "publisher": "ScienceAlert",
    "category": "Health",
    "region": "Global",
-   "published": "2026-12-19T03:00:21Z"
-  },
-  {
-   "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDg0YmxmTXlYbkYtcUdUS2NOOE5pNDY3a3lYSDBvV0kwdWV6SmVQekJpeXU0ZmhZZ3R2cW4yeFE2ZWNPZlNLZVZpLUQ0amtlRjgwRFR1dHFZWXAtUEVsUmhaWjNjaUxwOTJydmtkYnB4Q1NzSlBQVDhZc19WZG1ucV9qNHBEVzhOMzVlcGF2NW1ZVjhUSmREWW9NZDAwWW9WelVMU0N5d0lkS2pycXZYY1ZaY9IBuAFBVV95cUxNX0NsMFluekQ4V1Y0QnRzQVJyZ2U5N00xUVQ5NTh2b2NPc29paVR3amR0cElZRk85QWYyVWJ5aFJ6SWpHd1ZuN3FsOHM3b3ZWdl92a21uOF8yVjZLeF9GZXJ2NUc1Y1J3TFpxVEhfbjVLelM1TVh6bkZESWlkNWw1WVJGd2F4M2R2ZGhwRmNZaDNHUjlMSGdEYWFVbEw3SGJxWUc4VFQ2eC1SaS15SVZxVUFpRVRVY2ZO?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Al Jazeera",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T02:58:45Z"
-  },
-  {
-   "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "MS NOW",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T02:57:49Z"
-  },
-  {
-   "title": "Cybersecurity leaders are not alright",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vdElIbGQySzBrbDlvT1JuVjhRWVhXc0NwbGNQcnVYMFlhNzBYVlRlUnliR0xpNHZTYUhxYU1objlKZ1BYLVpiRTNZRy03MjJDaV9PUTdVQUY5LVpSQ0Z0Z3BfMWFGLU5zM19WUnNrZHBMZ2VheVpqN2hOeVY?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "TechCrunch",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T02:45:00Z"
-  },
-  {
-   "title": "Microsoft Isn't Waiting Until 2029 for Quantum-Safe Encryption, Speeds Up Transition as Satya Nadella Str",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLWhFWENYSC11WG1rRElCRmFwWnY5bTZmQVNiM0tYMlA1S19QampkWGtCZURSaHREMDNPcjRIQ3pySUdTS2VXUks3V2pWQjVLcXE5UlRXeFpXUldlYW5LN0lBZktaWVlPUENzcG42U1NGZGNBb0JrYXh1M0VOSFNUcmYxbS1hNVBuT1Q4RFBaVFVEODA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Benzinga",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T02:17:48Z"
-  },
-  {
-   "title": "Nearly a quarter of this year’s reported measles deaths were announced this week",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Washington Post",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-19T02:00:00Z"
+   "published": "2026-12-19T02:00:04Z"
   },
   {
    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
@@ -2442,7 +4125,7 @@ window.NEWS_DATA = {
    "source": "BBC News",
    "publisher": "BBC News",
    "category": "World",
-   "region": "Global",
+   "region": "Latin America",
    "published": "2026-12-19T01:58:10Z"
   },
   {
@@ -2457,17 +4140,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T01:46:04Z"
   },
   {
-   "title": "Govee Security Flaws Exposed 37 Million Smart Home Devices",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xNnR2QzZPcGQ5Yi14U1R0Zjg3OEU5SE05UTBpRmhpSWpFVWYtMzkwQXZfMWctcWJtRjA1QzRZdjBfS04wcFJQaWdrRlVMWnR1OVFsWW5MZ2FtNEtXQkhFZzlCS2hZa1l2dVE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "MacRumors",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T01:15:00Z"
-  },
-  {
    "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
    "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
    "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
@@ -2477,17 +4149,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Asia",
    "published": "2026-12-19T01:13:58Z"
-  },
-  {
-   "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOThLenQ2RWdkNzZfUm1KVWJoRjhwYVpETzN2NUJZYWtmanBwUkcyN09OREtyb1JuNVk4RDNVTVpYckRRU1FWeHlCWlhKaC11N2Z0RzJjdFlvZnFGUVJidkhFdHpPQ2ItdlNTVENJVXByRUlLZ2p0SmxOYkdGb29WV0t2RzhEaUJJVUhOUWh4b05HcXgz?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Yahoo Finance",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T01:02:00Z"
   },
   {
    "title": "Tech Now",
@@ -2501,28 +4162,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T01:00:00Z"
   },
   {
-   "title": "The iPhone Duo has an expiration date",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DMDhJdXc3V0pQZE1vRkl3TF9fRkhpdU16b0FwN3YwVXgzMmphRWJUVmhXZmVIRm1WWTNlZkUydE9oVHpVTjExNHc2bVpob3kxLUowaU9pd1FkZTJNdVRRcWtvVTlMRFVPSmk3N2dKbVZwSTNC?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Pocket-lint",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T01:00:00Z"
-  },
-  {
-   "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenNJNHV0MXBUX1F5a0czSks5UWZoVUlUeWhOcS1oUnBEYURXWlgwYzZCUVd1bXkteVVpc3lOM2NTTzdqU1U4TUJEYVpRd1ZsekpqMENFWEdMMmZ1cHRWNlZNbTlZSUpGNHJWWndEZWVWZkJyUUZQYjNPVWpCeVoyYjkxWVBOT2FJSkZ0TWRaZmVnVlgxX1RkR1AzclpscDFPSHRPUUcyVWtsYVpGVThpYWtDWdIBuAFBVV95cUxQX0Rfa0RERmNUR0VRUW44UzZtUUZXb0R1OVluWU1LbFE2ZWdxTWtadmhPT0ttOFhuZ3pneV9iay1HWFFmYVhBamdocnhKbU50MGlncjY3aDgyaG5wQXo4RzBvTjJTOGRlWTU4TnJ1ZUozVzFodWM2SXhPOHBLN1JMcUYzd0hyZWUyMHJRUnZ3T2R1RjU3UUI1SU8xa3lSM0tuQUVjcnNOTEwxdXBOcFNiUEtTMFoySXc4?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Al Jazeera",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-19T00:47:46Z"
-  },
-  {
    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -2532,17 +4171,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "US & Canada",
    "published": "2026-12-19T00:33:50Z"
-  },
-  {
-   "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HWFJXZnRTM0FPRE40ZFllV2loWkZvZXJXUmVoSHJNS1lKdG1jd0hJZTVPTnpXczdpRzl3SHRfVHBzLXpnSWM5bUt5VDdxc3VfVG1iNjc3R1RiYnBmckE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Pokémon GO",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-19T00:29:01Z"
   },
   {
    "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
@@ -2574,30 +4202,8 @@ window.NEWS_DATA = {
    "source": "BBC News",
    "publisher": "BBC News",
    "category": "World",
-   "region": "US & Canada",
+   "region": "Latin America",
    "published": "2026-12-19T00:12:39Z"
-  },
-  {
-   "title": "Truckers and Farmers Vindicated As EPA Eliminates DEF Shutdown Requirements",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0NvMGpobTQ2OUg5bUhZQS1SZ0Q1MjQ3VmZjZ1hCNnhuWUtlYWtNY1ZabVh2QXJoM0NaZHh6YUlGTFVJVGN3b25zMUNOM3BkOGM1V3lBWDVPRXJ4ZVRzdmZOV0kwRTRfc0t5Q041TkRpd2E4YkpRQXhrU3Mya1VJMmdRUUJLbFd1dTY0MEFqbjlJd2wwOHkzOUwyRjMxMnZzeF8xT3RhUGZwdlUxZkE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "AgWeb",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T00:10:00Z"
-  },
-  {
-   "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjRsUmR5VWFHRTlmSldaOEo5UVJ2RmFxX0dqSEVKcWtmQURnS180NFJadEZNM2RlRGxtcUctaTlHeEZkTFp2RFJrVDVDR1FtdUZndnFkcWVVbG81aGtDTVBEVFZMOTBxelM1Wjh0cms5aGMzR0h5TmR2dEZTQnhxWDk4Q250QzVjM0hxWTktTlpxYzduTDFTdC1OMHFJbjAtTlY1bWE3U3BHWjZiSWs4LU8yT3JrZzRzR2ZhSmsyNVVjZ3ZvUFRVZU9R?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "PBS",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-19T00:07:39Z"
   },
   {
    "title": "A little boy's thank you letter takes this Indian film to Oscars",
@@ -2611,17 +4217,6 @@ window.NEWS_DATA = {
    "published": "2026-12-19T00:01:55Z"
   },
   {
-   "title": "CDC bringing back hundreds of employees",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPek1STW5zWkhRRTJfVmNtNzZja1hMZkc1LVFwaEFfaVA3bDRhZlctcmc2LXJTMWpZTU1fOXVuS3FyY2FtaVctZ3hsRGYyNnJqS21rNE1QUnhWamlOMnNubk51MDBkRFJySWVGdjFSTTU0ajBKQVNfd0kzbF9oM3dINVZUYThQa0Z4bU9zTllfRFJZbUNRZlHSAZsBQVVfeXFMT0lYWVp0WkxiazV0UTM0ek1DTXBjUUt3QldFNU82Z2FzY0VPVDVuZ1N0cDExOWQ1ZEpydjVYRmdCNXV6T29wSVIyQ09maTFNeFV2dGxGbVgwWmo2Y3NxZW9aNFl2TmEzSnBTc2UzTm5rRFEwcHlPTVF4RkNxbm5oaHFKdmtIbDIzVGgwWHJiZWpSNkRnbVJEdGtKTFE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Hill",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T23:57:00Z"
-  },
-  {
    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
@@ -2631,50 +4226,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "US & Canada",
    "published": "2026-12-18T23:54:54Z"
-  },
-  {
-   "title": "NASA Just Gave Us a Reason to Believe in Christmas",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sV1VZMGF5dHlQbEtJQ05BX1NTdldmdUYyOHc2SGtqbks5MWxtbGhoc3drZTlOTF9JZjN1d0dfUlNWc05OMEtHZFhjaTN2Y3g3R05Uam1XdTVqZXRJR0tlZ2NmcGMzeXctMjBqdmhR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Free Press",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T23:51:58Z"
-  },
-  {
-   "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHBueW1wdGhvMVN1dkFLek9TaXd2R0NmVVB1WDNOTXFlYU5pLTJTSzFna2ZGTkpFSmZsVG54eGxrOVJHbjE2QUdNazBFRFV6cVM4UHBGcTduTnR0X1NkdnF5WWZDaDUtWV9oNjQ1MmZiaF9taldQNkk4czRsa2l6RE1jSzQxcHJ3eUMxbzQxWmVmODZkZnhQbncxc1diRGli?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "PBS",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T23:50:58Z"
-  },
-  {
-   "title": "Doctor reveals 8 longevity secrets that patients don’t hear at routine checkups",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSkY3Z2NYaWpDaHh2VXZicEdvOEhOZFl2Sy1uUXU5LUp5NGtaemRkTy1PbWYxX29YTEVKU0NMTHdNX0RtQm1DMzJWNHBTbm9MSXhUWjNzLWVLLXJNakk5dnB6RmtaXzNVMVh2VkkzUmNORWNDQzFCSmFMejRnRDAwOE9INUNMVTRQWFZNbUEwaVZ2clgyMUlKMlpaTm9KU1QxM091Y1BfMU5meHNsWHRQNkt0cENja2luSy1oc3hNTFlQQQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "New York Post",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T23:29:00Z"
-  },
-  {
-   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONTJuM0lBVktpc2VnU2haaUxyZnJkNUVhSzU3UkZKaEtNVm43SlpyM2xod3hxYW16WHV5aVdkUTJKcXZ4MF9DUS16cHlNbk9VcjI5aFNVQkhKUENxN0o1ZklIYk55a0NEWUtYZDZjVjAtbFV6U0VZM0IwTGJJdnh5dkVQeHZVT2laTW1xVFoxUklVQkJKNmNsekw1X3VQT0FGMXN2UG56VVpaZw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Ars Technica",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T23:23:02Z"
   },
   {
    "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
@@ -2699,116 +4250,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T23:00:01Z"
   },
   {
-   "title": "Is Our Universe Real? The Surprising Answer From an Astronomer",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd3dMMHFVclExdF9uREtUd011Yk12RVlFWm44aU1pVW1leklWVkFxRkpVcERJVUUtd0ZoN3ZPYWo4WHktR2JGQ0lRN0I4R2VSQ3o2NWVkNDhWUGZVX1Z4YU95dHAxdUVaU1FrTW1NSzY0QmxSeWQwTUxTSE5yNU5RYzZUbjdBTEw0aDNIQ3hqYktZalgtYUpZTDBiUdIBoAFBVV95cUxPcVNRdU1KU21RcDFRR3NIZm5RNHRqMlJNV1V3WUwxLVB5YlIwSTltTVdNWDJfNlo0a1J1OEpNMEx2ZFZLMmNNOWN3Y3o3UkxVdnpNYkk1czg3S2hoNmtBY0M0Zm4yTnZjVERFYkNxX1hBeGROeXpBVktJQ2o0SlZ0QWs5OHY3WWlIczZ2dDJ1UGhobHdQZnE2Tm5ncUpaYTdP?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Next Big Idea Club",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T22:56:46Z"
-  },
-  {
-   "title": "EVs could cost $2,900 less than gas cars – without tax credits",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXgxVUszUnpJMlVEWU9XZnkwYVpsdWY4MWlYeFNRSGowSHhiZDFqTG00bFVFZ1hkS1hRLW9ybnotS2hwUERES01WemZLNFFKNVp5RExDNVJNaWR1ODMtMWx4dHQ4cGJPUDNVTzhhTVJ5TlV5eThEMDlCZzR3UE0yYjR5Mm1VVDVUMFBmMWtCbTFyRUNR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Electrek",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T22:56:00Z"
-  },
-  {
-   "title": "Confirmed measles case identified in Lucas County",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzAySVlrX0x6d2M4T3IycU16RElLZ05pM3ZqZkVzTTBTUXpfaEljdE5ibWV0eTQ0Q1Z0RGZKUFdtclI4clRfTEluaEVnTkVDS0pERHNwalRiOTUybXpURVYtVnpZeElLWkNYTk5DTnkxOURRcWliZlRkb2pYZjktSWo2Y0lpZFljcWNDNXRmTkl1Xy1vQlktQVJhdkpsR3dOQ002VjJUbXdkUkwwVENOLURNc2NscFd3clo4TVdGdVE1enR5cXc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "wtol.com",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T22:53:00Z"
-  },
-  {
-   "title": "Trump Signals He Wants Lisa Cook Out Ahead of White House Panel Findings",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemJsUFBObWdyMlF2SXVuaF9lZDRBSDlPQlMyNFdKU3lZMFdFcDhwNUE5V1FxY2stS1RweDZFclRmR3dlaXl5ZFJhT3VldXEtcmhybDVVQUpTeC04RG1neEIxVDI3ZnJlRWcxVWFBV2QtOGtleGdGVU56R0hYODhLTkthOVRLM1UzM2JRNUhpVVE1RDRuS3lrZ3c4eHA2MFU3X0pSZHljSVhSVVUtb2tQUlloM2lOemQxX0o3ekNSZ0tTQkhL?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "WSJ",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T22:46:00Z"
-  },
-  {
-   "title": "136-year-old water main break in Brooklyn opens giant sinkhole, shifts building",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTml0Y3MyUjhXMnRfNW1DMlMzMGd3dk8tVUN5c01hQ0VxdjNEVkNWVnJlS0NielNQY0J6QUN3enJZTm5hVTByNDRJMmd4R1A1STVrbVhFWU83bDl6dnBJOHZ0NGZVLUJHVzEwdFc3bXNZVlRLeWVjajdkSVl1U3N3T2tYRnlvU21qb1FjMjR4LTJYRHB3NjBIRlNNWExTUVphYklYSNIBqgFBVV95cUxOamVLeVN4ZlBTcG9HXzBaNFBqTFB2c2hNWldEbmNNMnRkc1dGZVh0SWtVanRUdVdtaGxGeUI3WkdRY1VBa19yeGFiOXpRUmZIeTNIVkhZbXBNS2hhU1o3OUU1WXBJYkU3Njh6a0FZdkdhNzNnc2E2LXMzWFcyOUVkUW51UzdLNWxOd3hQQmtaRGVnRmdiZmlmLTRUclJ1dVR4bUpfMV8tVm9CQQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Fox News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T22:32:31Z"
-  },
-  {
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPakVkMFJuX2ZncU40OTRMVzJ3Uy04aW1zTmthd21sRXkwUzVPU1RyWUV5OGRIU3B1V05MUXJxaVVVMkg4akh0NldHRW1LWWNDN1pfUFh4SW5rNE5GZ2t0Njd5UGstcHpkSjlzaERrNjh1Nk1SQWFFMEhuZmY4cnhpLWxGVGJ3V3puRnJsTnVSSFpoTTJIN2VQRUdJLUJjMkFLaTB0YWhFbXF1ZW5pY1lvYThqTXhITDl0STZINGxtektGbWNO?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "TechCrunch",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T22:19:44Z"
-  },
-  {
-   "title": "Early Warning Signs of Alzheimer’s May Be Easier to Miss in Women",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Health.com",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T21:58:15Z"
-  },
-  {
-   "title": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOem1Yd1BRZnFhckVoMlZoYXNicFRaWGtGTjlpUHhhUVhJSE9yTjRlWnBfZHlIVF94TGlsc1lBcjNWLTJhNW5HYnJ4RlRYUW9BZm9oWUlJd29SUmFKTnV2WVVFNDFBZEdWWW9nMUF0SWtwazl6dFNScUFHNTV2TEVTbGJxeXRNTmpVVk45WkhkblRJeWRKMXA0VjZvejVfaVIyVnFYWlZOYURabS1ISEpEdEN1eEpmb2ppYnFwZnNGVQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Guardian",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T21:58:00Z"
-  },
-  {
-   "title": "China confirms first MERS cases since 2015, with one death",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFNjTHNkbUVPSEhoYk4xcjhoT0FJX3JyTUp1aTFONHcxc0pLR1AzWk41UVhfU05rQ3E1Q0pZbXc2Nlp6cTVZcEdaMVJpb2s5UHJLcEtJRHYzcm1TYTVlYl9ONzJJTkJ2RzhjZ05iQmtGVXVvbFpRWWF2S1BCZmlGeFNJcW8tUnN1bU5tcmpxejBxUkZQLUdkY0k1dXdtaGdrWUE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "NBC News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T21:41:11Z"
-  },
-  {
-   "title": "BMW drops another gas car as its Neue Klasse EVs roll out",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMVpMeDVCdFRTRmRwdnZ0VkRHV1AyZmFQQ05ta2tEY3F5cUhzMUFPRGtBeGVUUS1tVzZ4WUQ3anNJdmM2VDY3bkYwWk00M01ON1A0dzNhVWZxTHBxeGl2WS1yX0p6U2N2cUxMZDA0cFhKZlNqaGtuNldBSUdZbFVhZHpTMjNUanQ2SUE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Electrek",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T21:41:00Z"
-  },
-  {
    "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
    "summary": "The family of the CEO, who was killed in New York in 2024, delivered emotional victim impact statements during a hearing on Friday.",
    "link": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
@@ -2818,39 +4259,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "US & Canada",
    "published": "2026-12-18T21:40:14Z"
-  },
-  {
-   "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdDhRbmd5eWRaLXZJeWJkakxqNm5VY2liQU4tRF9FYmFSMkNndFExblBjbjRwQmFHeWRxRDJCemFLOXpIbjJQQ1diNjY2T01TdmRXZFc0WFliTHZRYUtCRVMzbHc3SXhjV1V4WmYxVEdmS05EazRqdnBTSWFQZnoxeDFEU0Jfa0xSbGc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Guardian",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T21:35:00Z"
-  },
-  {
-   "title": "Earth's magnetic poles last swapped places about 780,000 years ago. A full flip takes thousands of years, not days",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUFAtOWd2OXpCd21uenF4TFBaaWhFSXF2dmNzRFI3M2ZKUmpOcl9xZjdBN2FIcE9kb2lIMWJxenlPYnRWZ3RxQkhzQUdCTW1UWDh3Um01NVVaWEo5OHNwMVFmeHROd1RCSnpqbFY1bW5FdXd1bmRvR1JDYWlxbENqQ0lLZV9odzZpeXdvSUF6eUIyOEV2cy1WX1ZVVHZUX2hCWTFHYjdRRWlUVXNNcjR4alRtbmEzWTFXdzJJT2t4dWJCakJTU0FzazVHaHN0aHRMcGxtTnFWdmluT1JqRm82TTV4Vkt5aWl2?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Futura, le média qui explore le monde",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T21:31:39Z"
-  },
-  {
-   "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2hmT3dlNW5yUkhvd1dIY1NCUWh5S1d6dVJ3TlNDRVQwTGhTV1Qxdi1OYU5uQ1ZaOGI1WEJMOVh4V2FoSlN5ckFBeDJrQ1d3Wkkzc1plSlBCdk5LTkpjUWpBSjdoNzhuZTBwWlZ1SDRtMTdNUkdfOVVaa3dEc20tLVpxdGw3NjZkdy1FbGpzaWM3aHFtLWowZVk0ZHVOa1E1VWxTeUZqMkNUTW5i?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "AP News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T21:26:00Z"
   },
   {
    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
@@ -2864,39 +4272,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T21:18:24Z"
   },
   {
-   "title": "Gather your crew for Wishiwashi’s debut during the Gone Fishing event!",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54YTRzZTEzbzBRYlhPYmNoQkFacHZYYmREbWJTY1pFUGlTbk1iSG9DNURBb2g0RnlQV3c4N05Ib0FlenJHWUhtX3VudFQ2ZVk5LWlYQjBsWQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Pokémon GO",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T21:13:48Z"
-  },
-  {
-   "title": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTZKRzZtWEx6SERjY2JaQzhCWjU0V1NiNk1YdDZGbnljWElyZ3FYM09hWDg1MS02RW9tWlhzSUdCVjVqRks4YkJvcEpXRmZFUzhaTHA4SzFDNlh2RkZPcUl1bXZHMnIwUGlHOHdMck1MdHhSeXl6TW5PZmphcENYNnM4N0VrLWdvS2VSZmhUUkFNU3pJWWE3eGV1cw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Fortune",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T21:07:00Z"
-  },
-  {
-   "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWVNSHpGZ0xwOVF1MktaT0YzeFR1bkphUURxdUxYSWFWSXFFZXNRUlotZnlPdGRmZDNPNHhOTm5JRjN2OGhNSE4wZG5hbmdiZjlVbXlXY3UxdTFoeXNwTHRUSkdYa3JoSzJMUHJNSlBwMVg4T0RZWnlsUlM5SFNqTWlzWnVZRDE2SXUzZlZybVhHUlVSQTk0TEdwRmlqU0ZvRGQtSnRET1daQWRpREZJUE15OTjSAboBQVVfeXFMUE9aT3loVDE3a19GTjRNRnY5YmxMYlBwaEcweDltelp2VktOY3RJVFItRWxZMnZSdjRuSDlUelJneDFIWHpBMk56WVBrbzhqTFg5dHBuTGIwZUdnc2RpMHMzY0FycWJEQjlud182Z3RtOW1tbWp5YWlaOU1OdXBKOU51MEZaN3Y2T20wXzN3Mk5wUXMzMnlvT2piNW1TV0Mwa1BDS25TOXRnWGVtVnl1ZktWZG1vSEhJTlhn?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Al Jazeera",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T21:05:13Z"
-  },
-  {
    "title": "In a Massive First, Scientists Just Found a Key Ingredient For The Chemistry of Life on Saturn's Moon Titan",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONFNpWUkwMXJVS2o3dGhXYXNRLW9hdlBPY3RGcC1KeWZfTjc2Y0xUUzV5RnZ6T2NHajM0WTFXUXcwNXZGTUNRRGR3c3hMeU5xRk85QmFTTlViZHNKUkJXaUpRdGtvY2tPMkNNOWJFaXQ3Nlk1NlhLSEE1ZFpKWnhqTkVXQ2N2Mlk0ZkdlVDZWa1ZfendUODVZOEtKUktaVkhsX3E4cWlBc1lNRmI3Yl92dllxWmlmR3JITGtLdlN3RW4tLXlGRkNhYVYwd19YNms?oc=5",
@@ -2906,50 +4281,6 @@ window.NEWS_DATA = {
    "category": "Science",
    "region": "Global",
    "published": "2026-12-18T21:04:58Z"
-  },
-  {
-   "title": "Coming soon: Ukraine’s Gripen fighters and their deadly Meteor missiles",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVFJtY1RFUF8ycTFhWkRmbGRtTENveEVmUGpad3MyUE94RXZGdE5pVXFWNW1EVnFuQjVobEFlT2RWQ0h4bzBhWU03UTNPei1kSmxPVEFDSWowUFB5bklwakxMeDFGdmkxY2FN?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Euromaidan Press",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T21:03:57Z"
-  },
-  {
-   "title": "How cyber hackers stole Australia’s Christmas",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EVlZVeWp5Y2RPYm5aek05NFAwREw5c3BpQkNib1FkTTFQaF9CZ3Y2akpFZnhocWt2U0dHaDFWZjZPYUdHS2IwNzhaV3VOalh2aS02aHM1S3VwaDdaUWxlMFRRQjZ4eFdORTJQSnNWWkw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Financial Times",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T21:00:09Z"
-  },
-  {
-   "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjhQZERUeHF4akNvbFZaRm5xVy1OMThBOE45S1pmRFJlbllhQ0kyaDZ3bzdHa09zMzUzX2ItLVpadjI0S1NaTVlWV1huMUhMUnlVLVBGM0hVZ2gtQ05mMTU1VkI3UTNzTGI3U0hLeC03Z3FTX1Nob0pDQWpNQlNuTGFQX2xvYmFleE9vWWt0bDR1TmwzSENfaU1MRnZvYzE0NHRUQkVaNWVFaG5yQmJNYkFwbTRPZjVGazNYWXl5YnFlcURMLUVIWWlBYlRMQQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Space",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T21:00:00Z"
-  },
-  {
-   "title": "Alphabet Stock: Google’s Powerful New Gemini AI Agent Could Unlock Billions in Revenue",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1dxR1dMeEViUGhtaU5SR0pVbjBZZXdYVkhzZXlyOU8yelNRZ0kydGViMS1jZzBMR1RfOFdRcjg5UGFtQTZpclFrSkNBeGhUdzdBOWxQOFF3SVl5cEpkNEJDNld1ai1fcHJabXhCVFlUTnctZzdKUXB4a014blFwUVdkbTR1YzFDOFZqNEQ0RmIxR0ZzR285TlhUc3BHa3Q4ZGdZ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Yahoo Finance",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T20:42:32Z"
   },
   {
    "title": "NASA image shows 2 dazzling stars eating away the dark clouds that formed them",
@@ -2963,39 +4294,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T20:32:07Z"
   },
   {
-   "title": "My favorite product launches this week: Insta360, Mophie, Shark and more",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeml2X3gwZi1ldVdCd2s2bGQwaXBnVk00dFJlbmlhU1ZmZlhlYlItZU8wbnBYemdIYWs4d2dVWlRkUEo1ZTYwd3QxVHo0N1lGRnV1NVd5eU56ZnZ4eGZpWEkyMk11T25OUHRSdklSblgzdnNqYWxwbTVWRGszQTRjNzl3?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CNN",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T20:30:00Z"
-  },
-  {
-   "title": "Optimum raised some cable bills by $20 before bankruptcy. Could customers face more hikes?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdG1hWDdEcUxBU0N1ekJtZGRoY2tRODE4ZEx1NUlMUlFqSDR5dDBGRTFNY3ZWTC1mcUpaZjl2YWlFT0loWFQwenZyQXpVUV8zeHNkQTdXVFloWXYzWWw0REN0VE9vWGZBaFFqUDBSMVFpV0pmVy1vWlhLSlZURHJCNDREMmF3VUhNT1hYOUtBbFNIc0hHbkRkRlFVRWlnaUlEOHdqQXNMQlcycUVxYzJJaFNDLWhtd3ktYXhfZ3VwTk9BNHNsWEE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "New York Post",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T20:27:00Z"
-  },
-  {
-   "title": "Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnhRVDRqVC0wUTBJOUIwV01fcmdqT2tsdHVJN01ZNmpTYThlWnF1QzNkX1lEYTlORVJZdWRsdXdaN2VoblA3WnhXX2tSSnlvc0VQVmJ0bFpMald3Ym9hcFJoMW05RGtuY2tkcmFtRmZIM0xiLWp4eU1TR1Z6YzhKclJkd2ZMbVZNWm5V?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Medical Xpress",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T20:20:03Z"
-  },
-  {
    "title": "The holidays are here and so are flu and Covid",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXJnVzlHaVRKRHpub3dxWEd1WmFvbTJ6V2wwOGYxNTAwQzFNX3FKelFwRHh6ZUtZa05nRUw0ZjFaQlFFUndjWmUwUm4wUUFtWjZIbXlpVEE3eG9VOWpZWExDNlRtRnN5UHRiblFxZlc4ZUVCSXJ3cVBsa0RqTEUzdmRpZFVYVGRlM1dsVkhtQlJFTUk?oc=5",
@@ -3007,48 +4305,15 @@ window.NEWS_DATA = {
    "published": "2026-12-18T20:12:57Z"
   },
   {
-   "title": "Sony Tests Very Dirty PS5 Consoles Because It Knows You Never Dust Back There",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGxYUU83UG9ONmg0RXdxdjRtZ1l1bjZxTGd4a0xRVHBrUzFtSDhSQmpid3dBNWNfS2xCMHM4YzB2d2pjYTRSZjBLWXVVNG5LRk9ZYUhKbTAyd0Jqd192UnBxV0JlQmNXWHEzVkZTYnRGc1JZM1BrcE0ydk5HN3NhUHIwSkpTZUtjRGRRWllodV9aWHlibDQ3VzBqczFKcTR6UnFjX1huQmFxV28?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Kotaku",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T20:00:43Z"
-  },
-  {
    "title": "New immune-boosting drug shows promise when paired with radiotherapy",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjRtbUZyU3pXc3BQYm1EQWVlaEd5WUhWOW9haHR6Nzd4M2FUN3FuUHlvNVhWNlJtTElacjN3aGpfY3pEQ3pxak9fSXNWaTAtOXgwOWpya085SDVVa1ZXMjJpR1V3MF82TkpjWnZhRFFWdXF0MWJUY0VobFdiRjhpdjhOY0lCU2t3aDF0MA?oc=5",
    "image": "",
    "source": "Google News",
    "publisher": "Medical Xpress",
-   "category": "Technology",
+   "category": "Health",
    "region": "Global",
    "published": "2026-12-18T20:00:06Z"
-  },
-  {
-   "title": "Best of Asking Eric: Daughter’s bad life choices have me raising her child instead of living my life",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUTNGSy1LRXh1RkdWZ3BIQWN1ZlNXa2k2QUJDTkxmbnEwaE9yNEZIM1hOdXJWbXZnWFMwOXlkeFhNWWJBNDBIVHFjQ3p3eWNZbGc2ZGw0a21CaGJDa2ZpZXBrSmlUb1VRQVFlTm5zOTlfOGtrbGduUE1EOVFMSW5KSEVfblYxendfVko3V3lzZTVFR1lfeUd0Y09tUXVGcFlXRUE2dEdOQm5oT1hTQzdNX1RZWnp2djlrR0xQVTRzaHpxdVR4U1YtYVlqN2ZUeEVkUWxjVHdjQdIB6wFBVV95cUxONlE2bjctWUtSZUV4V0czUjE0bjJaMjBKLWVEQm5LY3RfMmVPNHhkeDl2cVZVMEF6cjFhSmxzRURMd0laSmNzUjdOSW9xWHd6eFpxYi1SdkZwMEdRVGluS01qS3gwM1prTVJ2ZG5DVmFEdlZFbmFtVFYzU3pUYzJBOTl4eVFPN1BZNkdnRGVLbzRJc3B2LUFQcENNLW02VjVuQ0QycDh4cjJOTUdoWC1yZEx5T0hrNDUzd3VDbkhaRjhPX1dLcE9YWW54QzRtbXh5eURGbTJoc0JZWlh1bnpaOWFJVjk2NlVhQzBF?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "MLive.com",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T20:00:00Z"
-  },
-  {
-   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-   "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Middle East",
-   "published": "2026-12-18T19:57:35Z"
   },
   {
    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
@@ -3062,17 +4327,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T19:55:02Z"
   },
   {
-   "title": "Fresh talks on future of Chagos Islands set for new year",
-   "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/63ef/live/533a9e50-0c7a-11f1-bbff-03527479c958.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Africa",
-   "published": "2026-12-18T19:50:41Z"
-  },
-  {
    "title": "Oil field microbes make methane with a chemical fingerprint once thought to signal geological origins",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jYVE3OGV0V2V1YlVaMXNSd3pqbXlQdVhYZjBLNVI1X3pHWFJVYVhnYjNNN0Zad09QeU9aOUd2VWtsc0lJbmt1aEYwMWRfS2FaQ1lodDN2dkI5WFZ1c0x0SEk1eEhEVDVuSnVydkpqSjdvM2NpdHRfUTFn?oc=5",
@@ -3084,125 +4338,26 @@ window.NEWS_DATA = {
    "published": "2026-12-18T19:40:01Z"
   },
   {
-   "title": "CBC/Radio-Canada to drop online gambling ads, citing 'public trust'",
+   "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcVRQMV8tamt0Zng2TXIwWFp6eEgyVkRKSGQ1WDV0TWlTbHFIYV9YN2hrWnFReDg2QlNPeTBKc1RCaU5Mc0hFWEE4VTJpQ3I4WllRSllSU2N0NUpzYmNpUWVvV0l6bFlqUk1YOG4zSUxpU2lzQkh3ejROSjZKQTYyRVhDNUhWMkJkNDAtUFZkQm9YNXdG?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSzBzc1BPS1pqcFBtTU91NFRTOGVWb1hOZzNoS1JyWFlRMHg0ZGJOdDVjRjFNcUpaWWRROUJmM1R4YU84OWhpaEE0ejRXem9QMVQzZUU1QVM2LUpxMlFVQVUwMFlXUVdTVUh3WU1KVF85LXlIdEgwN1Y4UFI0dGg3TEhadDRuMmdsRXM3OGdWVFI4WngyaFRfMjdobXkxUXB6WEhacl81cC1vemhtUHdpaGVRMXdULUN4UnBqZ2tqQWhYVmViTUFoUGktTkV2akdnVHZGTUlwSUpyR1JUbzV5Z1N4Yw?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "CBC",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T19:25:06Z"
-  },
-  {
-   "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-   "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-18T19:09:26Z"
-  },
-  {
-   "title": "Simple diet shift before cancer surgery may improve patients’ outcomes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFhGV2ZRVWJRZndJSERSbnljSXNyQU5nWm83cFVzNnBNX25YSS1pQnJDQkdmZUFsVDFDSmRzVUhMWkxvQ3V0NGY1Y0lCeDE4X2RHUkxyWldHWlpCN2VIci1lWW9QSXZBaXBybTVxMGp2d3doS1UwUWMxbUl4c3Y4M0lVd0ozQTJHQXV5MEEzazJQTkR6MlFRbXVrQWoxbHFyaWc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Fox News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T19:04:51Z"
-  },
-  {
-   "title": "Welsh gender service review finds 10 out of 57 patients unsuitable for surgery",
-   "summary": "Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/84ff/live/21449610-b76c-11f1-a430-4d16ee157c41.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T19:02:05Z"
-  },
-  {
-   "title": "iPhone owners can claim up to $95 by Monday in the Apple smartphone settlement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMEZYY2gtNGd2bkx5d05rRFRnQmZ6VE1IOC1vUWNYbGo2Ni1XWC1hS0RmNUJJRERBalFXWUxLLTI5X2drYzUyRU83TWFsMDI3dXZFUF93bG40MFRRb1VYYjQ5a0p2a2JlUXhZVnhFeTRsUlVZSEZEcks5eDFsUFlpQ2xUcmNJMGlHQWxaWlh6UFY3OGxyYlVlb1B3dmNSR2VlQV9MTHFqcGpvTkRRSDBoNFVoVzFaYUV1YlBSTzZBbUhla3U0ZzQ3QTlhWTRpV1BTS0VsR2NNeFpSMVBU?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Yahoo Tech",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T18:53:51Z"
-  },
-  {
-   "title": "Cash App’s owner to pay nearly $1B over rampant money laundering, human trafficking: DOJ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZi1jLVgtUkxUMTlIazlTQnZ1Z21MWU85U0o5SUVxaXc4WnVjbzE5OFhIY1gzdGdxVl9PSTZVb25NdEJfbm1LcGdwQXNnYW1qc0JpTzZqU2tzbkg0ZDZ6akIzWmhLakNaUmNTdWI1SDNyNE9TWWN0WGFIYUFrWGdQcDVPV3FRTmRYNG9RblA4VzA1ejVLZ2pIaWJsZjd2WmEyc3lkVnFHRjRzd29WckRJemhIWGFBNjJlSmt2bkVZbEFQUQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "New York Post",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T18:49:00Z"
-  },
-  {
-   "title": "China & Taiwan Update, December 18, 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQem9nZE9VZk1RcWtkc2VpTGQ3UVZaaGxSUGp0aERGbTRJbE5WVTA2NUN3NmU5RUE1RWIyTGlvMnEwUVVPLWhnRzZBUlI5WUFvakZ3M1BFNGYyT2tMUDhDeWVWRnQ2RDR4OXRZaUhqdHRRR2ZIOUFHN2lVOUg2UjNTZ2NxZ0hxNFJvVk1ZWnN1b1h3dw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Institute for the Study of War",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T18:46:54Z"
-  },
-  {
-   "title": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYTFMM2VEQ3VYU2VFZ2lQZnAwd2tNUGdITnZNdXZla3BMZVNfNkNxY0M4NTNJdnBnQ0lXTzEwRU05RzdNa09tUjN0ZHhva2J2VHlsbHhZOWJ0OGdjdER0dC1xa19KVXVCYVlKRFEyWXNQSFRTY2dUaWpPR0sxYXF0WEJXWXoyTnN3dlhPVmpURTFtc2lKNlpfMk5xNTNoSFY5bVg0WHFFYkdfRnh5YlBmcm44MA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Push Square",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T18:45:00Z"
-  },
-  {
-   "title": "World's largest chip maker to build $22 billion plant in College Station",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDEtMXlRMXc1OHR6SWp5RmJPdkcwb3ZPcEpJLU1DYklYS09aSjlaTkk4eUJkbEZBTXllaVJLWENPeVV6dFdwcGlrUlpXbGNDQ1AwSkNwNmJjd2ZkQ3llQ0NzUEdORTFuWVh4MmtoOTlKdFVZRzlDUjVYSzR3TTI1LWpSUXBUSVdidkE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CultureMap Houston",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T18:30:00Z"
-  },
-  {
-   "title": "China’s navy ‘now outguns US and Japan in Asia’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWZSV09JX2FxcTlUUUJnV29BR1Q5SFNEaGpaQnBCcmdNRTZ3ek0wOG9FZXZoWkl6Snhaa2dMbDlibVhvSjNKZ0NsQXBDZl9fcm9wV0J1UG5zV1o2QWowcGZXR1U2MkJianlhYm5TT3V2ZmJFdFd4T2NoSXlQWU9wSEp2R1Bka2Z1ajVwdkRicUdGT25TUDBpU0JHRQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Telegraph",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T18:14:00Z"
-  },
-  {
-   "title": "Northern Lights Alert: 20 States May See Aurora This Solstice Weekend",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON3V3RXZIamkyRUxndkFOS25KQlQyT1otLVFHcmdyM2xyNVlBOExhZUNMNDBqNHNkeDIzMlpXOTJHNERacHZ3TFpDTzhmV293clZwbElMNVQxUTB6VXFldTlzczJWOXJXZm1HdE9fR2pYWkdnYUR5YTlYb2U0WU0xNWhFaVVkVE9xOEdkNkRBdXFCUzlwUExRaEdoVzRMNWJ0NjRMUkNjQjBaT0poYm5mMHZIalJCc2VYQTVmaG0wbC03UWlwU1E?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Forbes",
+   "publisher": "Space",
    "category": "Science",
    "region": "Global",
-   "published": "2026-12-18T18:12:57Z"
+   "published": "2026-12-18T19:00:00Z"
+  },
+  {
+   "title": "Watch Astartes II on Warhammer TV right now",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjgzNXRBbWp3Uk9IemR5ZDZvamhjTVhpS05mSWNPSG1DRTloWUVDTHhROUNZODVoeGhqNnRmeHhwNjJwd3FyUDVjMG5sa1VWQXJxWExSTk9GOVJwelR6eHkxNncxQ3l0MzJWaEdleEZidUNFUXhxUzMyQVdsY1ZwYTFTYllHTlJPS1RXOGJteXhYVUI4YktuOUQzYTJYWFY0UWlzRWZ6MA?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Warhammer Community",
+   "category": "Technology",
+   "region": "Global",
+   "published": "2026-12-18T18:57:17Z"
   },
   {
    "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -3216,29 +4371,7 @@ window.NEWS_DATA = {
    "published": "2026-12-18T18:08:57Z"
   },
   {
-   "title": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNU1BHV1NjenVCc0JIQ05iZEVIX1VSOHdGcmtxQnFvODZ0T3E3RXZGR3JQSXZLM2lhS2lEOWJScFQyQ21CckxOQkFxN0FUeG5YbjhQVF9tendjamgydk1VajI5SzdUMy1MRmprbWp0NHRhT2FKTFpUWi1FTEk0MnVEbmxBajdOTnM5TElNOW1mNzVYY2lGMkc2M0RCOWR5YkY1bHpTVXBUc014aTJSQUZBYTZuUzZZVkdJRFNzbGRZaTlFQXdrQjlEVmg3Nm5vcjFObHBIaHh6T0tLamNoOUVHT0FKQ25JVzUxSnhmU1ZjTG9EalNUcmp0TjJtbWxteWdhSlRSWFBxYm9SemV6ZWZFc2I1bzZoUTJoeDVDVzAtSGpKX2lrUFRVUUZR0gGvAkFVX3lxTE1rWHBEcjNhS2hTdW9qdWNvQ3JoRjRHcEp2Yk5TTDcwUlc3bWtIM0R4ZVB6dUJQWHFOM3Ywb0xuMHhHUmpiVmE0enZKNjdJQzBhb0ltZEJPb0w0clUyWDJzeGdsN20yLUh2VjZYRV9PUlJmT0xvLUZ2eTZVVkFYckZyZGJyVGVvaVkzRGYwbTRxbERnektQa2VFUl9YSWxkZ3RKSHZwX2JOTkpTMkV2Y2RFMmhwaGJzUjUzaXpWWXNKQlZXdDBURnQycjltX3hfTlJ0bllMNnAwNlhFU3dHSlRDaktPSlVUUC1WTk9UcktuR0xaMjlBTW9WYjdjSzRNdmlwbUItcTdwcDd5UjVleXhhU2dFR2s5bEU0N1pBemhLRkRUejdxQlMwbm1FcDlrYw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Meduza",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T18:05:00Z"
-  },
-  {
-   "title": "Is it worth spending $110 for the Premium Edition of Injustice 3?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRlFyeUwySzk1eWFMLS1hTjRRWFhHbWZDMmZzSkItUVZGVHZLQ2c4dFprdHc4ODBVMW4yN2NrRU1rSjhyeW1mRmNHZlA3OWVpMGp3MDE0Ny1VeE9xRFV6Q3hROGozeEdDcGFfbjhsbWNUYld5YkNpQ2drU1pMaFV3cnJIR2E?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "EventHubs",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T18:04:25Z"
-  },
-  {
-   "title": "Powerful Antibiotic Found in a Clump of Dirt Could Be Kryptonite For Tuberculosis",
+   "title": "Scientists Discover a Powerful New Antibiotic in Soil Collected Nearly 20 Years Ago",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ3NfUFZKeHZqUnZPZjRyMVJOVkFVa24tVlBmWV96VVNSOHpIM0lUdzNfTmVqNEM5b3BRNWREczY4Mkh1eDdsYno0NnZPakVSMDdGNGxreGZhSWpwcTFJaGdORC1DZ2c2UDg3NWhlZ1VuY0RmS2lNWl9hTnVuUTB6WXlrWGVCSHFXV0dWa01oYUMxTXgyVldIdzBUYkVYdm9NTkNoTWtKVHRpSlhlaDFDTUk1QW9JUQ?oc=5",
    "image": "",
@@ -3247,50 +4380,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-12-18T18:01:04Z"
-  },
-  {
-   "title": "Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREJKSGRSOU9Ha2JQTE1xWlQxazJRamlEXzhRZGdUckVhZWh2dzhtMzI4V3ozYnhBR25qV2tPVFRKV2NoWXczc0oyYUpreExZTjkwQ0ZDWmVOOHlxMXhkVEJiWWN6NlFJd3NWUGV0Q09sTEpMdThMWXAzTmtUb0V5UGZfSjR4cnVOXzNSYnBIWlEzV25WaUlF?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "VideoCardz.com",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T18:00:27Z"
-  },
-  {
-   "title": "The Best Video Games of 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkVMcVNoODQzYWRzb0x1X1FTTHlyUEVvOXE5eTBKeHl1a3ZNeTVCVHlUQVNnQ2lGaE5mUkFrdHhQRGo1T0tTbDZNMnE3a0tpV3hzcFp4ZFZNdmJ3RENseV9wSHRrX0pXa2NtbVFUS1RTVm12TkY2Nkd1MU9rQ2dsMUFtcGdqQngzS1E?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Bloomberg",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T18:00:01Z"
-  },
-  {
-   "title": "Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOclFmcWpwM0Z4U3hMQlNHcmlyTHl4aWIwN1NFbjQtLXM2Rlo3WUl4VW9fOU9WeXo3b1JySXpWZTBxc1FCRF9xMGJaZUQtWGZvNzAtWVJoYU9WMHRfcE1EOV9DWFZVSzRaRmk5Q1JvNmhNNzgwODc0UUdwcFlzS0NaNV9FM1ExREhUd3JKSTEwclVrRnJ2S2tzNzU4WG5ZUkw0OElGMFdUN3VPdGFnQ3lFYWhXUnhYVnV6TFJnUG5oZnpUd3VDTUw0?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "IGN",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T17:57:38Z"
-  },
-  {
-   "title": "\"Time capsule\" samples from 4.5-billion-year-old asteroid shed light on the early formation of the universe",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbExuNzEtU2ZTd1k1dlZzV042YjlxRU4xbnF6UERFd2dLRnZZWi1KdnNtSUR3MGl2emt6cXVnSkxyX2VuRXRjQkowTGNGdER4eW9oOTdXNm40YUg3Tl9BSVNMTzk5ODdSUVZfUmp1UXl4S3dXdEduQU1vSVZ6ckg0dDZld2xVbHE3M0d2RA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CBS News",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T17:57:00Z"
   },
   {
    "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere",
@@ -3304,171 +4393,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T17:56:45Z"
   },
   {
-   "title": "What we thought we knew about US men’s testosterone levels is being turned on its head by new data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlN3S1VYVmRmV1RPNHRBLUc4czVyTWVPUnJEdmM0X0JRQTBXNWJpS2VLU2ZscWJtVGVwUTNfbHUwdF80UERYSlgxVG1ud0t4b09HR1RhRFdnVjk2SEtwazdIMU1sSzFOVlNKZ3VOTFpHdDljTHpxbU9ONGhTTFRibUVTODU2RVRNbTkydHA0YlM4OHRGOHVF?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "New York Post",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T17:55:00Z"
-  },
-  {
-   "title": "Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQYW55cDU3Q0N6N0VoOEUyXy1wTTRHWEl0dXExemp1RHNNNXdqbnlLeFFyQlhKVUNFek9UMnBfd1J1WTd2ZzJNS1Y1bFhlMmRKV051eTRXX3laSGFqWnQxOGprNlJRUmVNajZWY09WSW9icmRuVXJOMXhWRQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Barron's",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T17:51:00Z"
-  },
-  {
-   "title": "Christmas Clash HS Invite - Brackets",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZnRjUU1vbVVJZmpfZ1RKcnp1Yk5JeUtJN3JyMHhncFhPTVl3empUNlVxQzBRZFpaZmRkOG9Gd25HWWxPcnZKeEhLUkxMVWJuMzc3Wl9DNHZHdEdyWWQyUUZKZ2Zwd3hRN0R5TVBB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "FloWrestling",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T17:42:45Z"
-  },
-  {
-   "title": "Ukraine is given a choice between surrender and death",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVHQtVlB5bVVOSlJKaVBUWXRGdWxXTkFZZUdRNnJmY3JEUVRTZWpNRjEzakw2RkxwSW55dGVhQkp3MFZlOUxKQWJ6d3k0NmlvU2hmRnlrRGRTZkN4Q0hTXzVQSE41RnA0Q1laelVfQUI3am1MTUJNRzhUdUdueE5PV3gydUhpVEY0LVE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Kyiv Independent",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T17:40:01Z"
-  },
-  {
-   "title": "Major shipper used by popular retailers halts U.S. deliveries before holidays",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXp5VTF3akZVeEZjaUt6NS1Ed1JZLVJ4RG5ta1RJQ1FFWHVrNnJ3TDQ0VENfNHRiakRCSFdPN3RwZzduR0JoZWhjVWpibWU0enlvcDNOZHNQcER2d2E3ckJyaEZDQXA3eF81S1B4d2ZfT0VnbDNuVXJyZkZmeGdVeEhiak04bkl6aGVsWllNbzlkSGVycERQN3JCSQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Independent",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T17:33:00Z"
-  },
-  {
-   "title": "Iran's Factories Lose Power as Gas Shortages Worsen",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUmpqSDRBRmxUc2cxd1VEdGh4VGZnNEhZeWZpZU93QThBTzZVTWJKQklSYW13WnVsWTZtZWFoNHlHdHJsSXh4UTBWOHVpd0RYTmV3MEhrQUFvODFQYXNob2tBZERQcGRLN1B4WVZLNkVNa09vS2p5ZGRBZTBSNGNpOFIyTmpwX0ZzcEl6bWdwXzVVOS1MejhRcmNhY1VLcXNhVUZpQ0FRRHh1QdIBrwFBVV95cUxPVlJ4aDJSNlc0MmVNTXlIcjVPVWhHYzIzYnFWSGFlcHFhOERnRm1aenNTc3NZMHRIVzdITmJZRFY3Rkx0TE85Y01UcW51bW9SMVFNQ0QtS3BsdEREWllPVGt3RWhVTzRGRlQ2amtqSU9YdXY5cmg4WlhtdTdLOGo5YVFZUjRhR3lrUWtRTHc4cmVkNVpwWVUxRjc0S2I4WlVUano4ZEFUYWs5Z2pLdVdB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Crude Oil Prices Today | OilPrice.com",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T17:30:00Z"
-  },
-  {
-   "title": "FDA proposes rule to speed up clinical trials, names participants in pilot program",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGFQckF3RDhiVENHZFZ1eUowVGw4cWxGdW5GUE1iWFJDYTBqcl9QX1N5WnFnQm1MVjRKc3d0MjNqaE9kcFZvQjdOQk5oZWIxcnZXcWo0R0F3a2Nuc2llWFZScVdIUXpTczZOczBXaWZsY0lkbVRQbjF5dDRGQmFNSUNrRW1PQmJUSmc?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "STAT",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T17:27:45Z"
-  },
-  {
-   "title": "Online videos reveal one of the world's rarest sharks in groups of up to 20 off Oman and Kuwait",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbTlUSGtON1VXSGtZZnhxNG1CUEJWenRYVk9FdGRTNnppQ2RuTy1MVjROaTluei1Bemk4SEY2UEp2b24zY1o2aTg2MHY4NXE0SGMyeGY5VnpDQ3lQSjFXaVB4aUNFTzQ2YTBaRHQzS2VjdUFGNS1HZ0UxOHlXN2puZjFjYm0yR3Q3eDM1OXNsVnU4VlVC?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Yahoo",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T17:26:00Z"
-  },
-  {
-   "title": "Space Station Festivities",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xcjRoNDI1emItRE14N21Xdkdxb1lkWnpXQjNnWWtSVTBwSHRNd25pWkg2NWhFaWJlRlpXcUlfNEZqRGlyanh2RG9WcDIzSTBSSk84a2JrZHdGNXRMQWdNUkNSdkNYcjZmNlQ5LVhR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "NASA (.gov)",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T17:11:26Z"
-  },
-  {
-   "title": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin. Others aren't convinced.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM25rbGtRVnpqNFhtc0xoNC1CdmlIZXc2YllnZ3VNMExuQ1dpMDhHR3JFVjlOcHhnXzAxZTRuLUtseXpBeWluX3BITTA2UzVXMnNray00Y0ZHUWwzX3RUcUFMTjdXcG9mcWMyWGNRZnZnd0YtX3lSenFSLTRqUUhjVEpJSHllSFVFSTZYUVI1ZEIya21KNTdMWTVPSU9LdVd2RW43YU9LbDdqMzZzWGE5VEtoN2lUekEycUJuVTlrbF9ZZHJFUkQ5dUdNb2FXTVdWNjJyRXlzWTF3dw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Live Science",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T17:07:14Z"
-  },
-  {
-   "title": "Ukraine U-turn as Europe minister Chentsov embraces decoupling EU membership bid from Moldova",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS21vSlh0bVBFUzFrS2RlMVBQd21MS211X1pKbDhiZnpUajVhZnhPTzhCeEdHVmxkU19hNjlWNzBNbzhRQ3B2cGpyN2ZKbFVwdDdwcm5udF9EaGV3R203NzlsMExkNEEyTHRMNmc5cUhnOHU1bndUTE56elNMZmFkUFJra05KU092QlNXTTNZRXBHTE5zYWtvNmUtWHdocFZBTElRMkNVQlk3TTlPUFJrUXRyWEd6Vk1xN3JwRlpQUQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Kyiv Independent",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T17:06:03Z"
-  },
-  {
-   "title": "US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXhWOWlJSXItQmNhakY0TWRZbE1kUkxXM3Z1MThwYnYwYTU1bEtWeTJubWdQT0h1Vmc2Y1JuelFMU1R0MG0tRnA3UVRKT1k3U2FKWGVwYlgxQ2JicjVTT1RWZzlvekF5Vnh6ZVNWTWhUVnpWV19XY2VzLXlLUkI4cGFOS21fRjZ2?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Task & Purpose",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T17:05:05Z"
-  },
-  {
-   "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hM1hTYUNtOEx2cl8zbEk5UTZmTGhXZmZqQWNHSUpPMlJpVTdZOUxIWk9Qang4bDFiRW9ZdjE3WDlaQ184NnBlVmczRXQ0TDJHTS1fQ2xnUEpBcXpEelV0Tkc3TmF1b09fTHpULU9OaGJvZGNSY3NtZWlB0gF_QVVfeXFMTlVfM1I3MXJERlFHZk1aVS1RSjItODFfSTN1dGpOejhoMElDU3VHSzNqMXpnbW5Pdk5Wb0xKR2pMN0tXLS12VXU0bF9IeXhPYVhjWGlYUUFCOHkzdEpWYUd2bzd1eWVnYmlncTI2WU5SSzFmTG0xOUVLWWNTVGhkbw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "XBOX Wire",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T17:04:05Z"
-  },
-  {
-   "title": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9waXhFRzhuUEdNemUxR1c4NGFBczZvRjQ1Y2tLV240cVRzS2EyVWJHbE9OY0FjZEJsWk5pLXRJX1Rqb0otYUlvY2JBb0NSanpsYWl3NXlJV0VnMGlHZU9wWk1wOF9ySW9qU3ZXNFFycl9EcWI1RGRKc1RvcmJjMnpsOTg2U3F5elpYUjJWdml4M1JhOEVZaEZweVF0bDgyZWtGZVEwc1JMYzdEUmRxV3J6MA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "WSJ",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T17:04:00Z"
-  },
-  {
-   "title": "GTA 6 Online Year-End Bet Sits at 1% as 77% of Market Volume Lands in 24 Hours",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWdFMXRsOG9tWWM1YzVyM3RsMzdYbnJ0QTB4LU9JYnU3d3F5VDEtT2pqdldTU0xSaXg5dDZWNkhMUDZ6RW9lalEwQU5BdkR5ZWFGV3JyempYSnV3LTRjRkJjOVluREVoYXYtbVVmeXZEQkxZcUlDa1hJNGhSbDVmcGs4c1pNdFhPTVJEcllR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "shattered.io",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T17:03:03Z"
-  },
-  {
    "title": "At least 21 killed by mudslide in Peruvian Andes",
    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
@@ -3480,6 +4404,17 @@ window.NEWS_DATA = {
    "published": "2026-12-18T17:01:26Z"
   },
   {
+   "title": "What to Do If You Find a Bobcat in Your Yard, According to a Wildlife Expert",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hNUxTeVlsTGJYQXlTdmViZ3ZwNDRNdFI1aVRHeDFfQ3I0MUd1SUlqOWd2WF9BRWxsVmpjOWo2cXVpUWgyVWxmQWQ0MHpGbVAzbWlMM3l0SUc2NTNpbnpkVllLMnRzVk4zaE44XzdRVjMzUQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Martha Stewart",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-18T17:00:00Z"
+  },
+  {
    "title": "Health strategy to ensure women 'are listened to'",
    "summary": "The strategy admits the area has not always been addressed well, but aims to give women better care.",
    "link": "https://www.bbc.co.uk/news/articles/cmly77yjwxz2o?at_medium=RSS&at_campaign=rss",
@@ -3489,83 +4424,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-12-18T16:49:22Z"
-  },
-  {
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-18T16:43:38Z"
-  },
-  {
-   "title": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDFMZ3JWWk8tb1RXdWF6bjZPY2lUcEhheEFvQ2VQd0FSQ09POU9NbmRKUWNLWjM2cW84eHUxd0h2T3k5Q1lJTHpvd05JZjhVR3JIWlIwYkstOWJESFZGeVpOekc3QmJwZFE1OUdBZ25ydFp3S2VZeFBLaTFaR3pIYXU2Y3YyNXRHbXk3dEhPSnA0clMwMEpCc01xemw5N1NPT190OTdQTjhFbE5o?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Reuters",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T16:41:19Z"
-  },
-  {
-   "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "WSJ",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T16:39:00Z"
-  },
-  {
-   "title": "Erectile dysfunction linked to serious health risks, new study finds",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVFLWURJTnY2b1ZQeXdSei1vbWlDSHhDcFBUVVZkMmdmVDdrdmdGTFhCbDRFX3BhSkZMZFpuSzFlOFRKbklxUFpKVnRWVXBEVzEwTTRQUlBnLVp6LW5vblAwMnlaVHNVX3NDRV95UzhfblYzWVV5YUc4T0lic29oQ3llSHRVRm5OcnM5a18tUWxOMi1VOVBwZ3pTTmxhRl9xMnhwclNYTdIBuwFBVV95cUxQMmduZ01OeFF3RzZlUmRwVlQ4VFRIdTg1MUFmY3VqTF9Gd2RfQWs1aEVRM1d3R0hSZmJ4R0JyQTlOcnhEc1pLZEpyUlo5NXg1aF9HZy1OY1ViWUZjcWxrbnIxSE1LbENXTnhlYUpIQjhtUGJ1S2NyaVJZNThJZEZWTm5SNzV3LXp2V0NmMEl1dTB1ZmRVUElkTXlWUnVlRFhlLVl1bFlFWGQwakRHTjQ4VVc4Vl9IQVk0Z3pR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "AL.com",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T16:35:00Z"
-  },
-  {
-   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Ars Technica",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T16:33:45Z"
-  },
-  {
-   "title": "Principal CEO points to scary detail about its 401(k) outage",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbGdqcmo1eFkzRmJraVZqQnBzVVRIMkRNV0FkRUFWWkpIQnJyYmZQTEtyMXBCTGtxa2tWYjgxR0lNaGE5anNfSXRkNTNkRF9fZjVZZEZET1kyOVhudExCcHJTdjRnbGRiRk9NWTV1ay1xOGgtSzFhdWJBWjNxM2JZNHFwVQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "TheStreet",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T16:33:00Z"
-  },
-  {
-   "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2c0LUIyQXVnMlF1akU3UEJ0b1BKT2FGNnVWMnFyTzBRMVNQekdCZVphX2xTdFM3elRXUG1QRTdHVGt4U3dJclN4U1d6aTI0eTBsZ28zbC1hakVHTzBXcjQ0cUoySC1BV0ZmemtCREpMTVl2TTNMRVg3aXZpQW96VnlROTFNTDkwUzV1YXFBdkxZQmtNR0syRl8xMDhNWWtyNElyRGxQQnVnSzJSdEN4VkJxaUw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Good News Network",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T16:30:28Z"
   },
   {
    "title": "Is ‘Microshifting’ Good for Your Health?",
@@ -3601,26 +4459,15 @@ window.NEWS_DATA = {
    "published": "2026-12-18T16:24:32Z"
   },
   {
-   "title": "Beyond Meat founder resigns as CEO, company axing jobs after it ‘has not met expectations’",
+   "title": "Students brought their professor video from a California park. Then she saw what the ground squirrels were carrying",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUE1xWWd1bDlDdmVoc3czSHJDekxDaF9lcjhnVG1tNFl3TWgtUXA3cHBlV1BqZ2RIU2Y1aHFSUi1FQzdDNUVKUmc4b05ITmlqY0dKRURmT2xPSi14ak1PSkMxR1ZyWFVDMldXREZNeHZ6VWRia2VZcmdROXFYbUx5c1VHZXRnUlZWMm1RaFZBSQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMDV4cEpNUmVrcjJ1bGtnZ25fTWtURzlPRW92SWpaMmlZYXEzT0V6SExlNVp2ZlVHWUpKQU9oUUpXbGFWMS16VzBnSW15bmZhTlZPUWgteTM4VU91U2NKMWlMTnJ0eUtMNVBhMk50eE12TDZfbXRybnpKbGI5STZRejVZakUxdUZJRVlTOFVmTzBfQ2NNcjFRUzhpeVZCTFVnMmVtQ2daQWZvRmplNkZSY0ZPazYyZnBlMUtGWUxZREpKUUtWWTQ4a3R0dGQ1OERvc1BURHpjcDAxc0FJODVtX2xn?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "New York Post",
-   "category": "Business",
+   "publisher": "A-Z Animals",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-18T16:05:22Z"
-  },
-  {
-   "title": "Microsoft's latest fix for a broken Windows 11 update is to reinstall Windows",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEtqeHktUDVQWVpTWm5PcWRKR185RUZLY2JBb2tYdFhlUld5N1FSeXVuVl81czQ1UGRra2c5clpQMHVGYmJOZldybTBkY29NU0EtZzBLaTlmOGlERFg5ci02Q2d6RGV0clFJVXNiaHdUdkRKeEdpWUM5aDdYckFwUkNxZXpKVmVSZC1BVm42OVIxb1Buc2pQSndxMmN1dw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "TechSpot",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T16:03:28Z"
+   "published": "2026-12-18T16:19:00Z"
   },
   {
    "title": "Scientists Made Glow-in-the-Dark Wood Using Fungus—and It Lights Up for Years",
@@ -3634,48 +4481,15 @@ window.NEWS_DATA = {
    "published": "2026-12-18T16:00:21Z"
   },
   {
-   "title": "Eisenkot confirms hundreds of Gazans to undergo police training in Egypt, but doubts they’ll succeed",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNHVtRW9TWXp6cGdNcUlYM3lyeUladkNGZ0trdUlpYURKOUF6WjZTTEYyNkltNjdaRDMyZHROVEYzYk02VDhsbUdDNV9TMktZamZVNHF4QTNPejdBejlHM09Hd2YtTmo5TnpNek40OWZ2U0I1bjJtYWdJOGtsTEpFZ2NSVTFqVzJUbEIwSWZXMjFjT1lndkZqQkNZQU1ORXlnbnhVMjdIME5TUU51OFJrWFVEOEFJN0VpWkE5UmFYajVoU0tsSi1UVdIBzgFBVV95cUxPby1HOWFqTHRDb1kyUU1lMV9ScDdZM0hFdTlYanE0cjdqbFdiYjE2SlMwRVRFbXhSSXIzZzZoTFBsSWloMEF5TkJLd0ZWS2FxNlM4ZXNhV3hlTGZvR1RTSHRGclJva1VGaDBRWjY1LXc5T3BJLXlyUk1PaHRmbGFyTDByaHY2dXdValFicElnNm5weExEdGstRHdjZENHTHhRT19TWC05V1VfZlZueXM3NW5weXA2cFVPYlVMcWxCMGp2ZGtfSWNaYjBvSjlkdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Times of Israel",
-   "category": "World",
+   "publisher": "CNBC",
+   "category": "Technology",
    "region": "Global",
-   "published": "2026-12-18T15:58:00Z"
-  },
-  {
-   "title": "Ottawa applauds EU decision to ban athletes from representing Russia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBveGJoR1JyY3NoZVVTV0hoYWRZbFJvV2FXbWRHczdFZDJxSFpVak51d09Od09PNGZKRmhmWFU0RXdqeEZMSm9haWJjMjNwMVpWdFRKUkxkMjl4enNhVnVGa0p5c3o2cVdTNDhSTE5fX1I?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Global News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T15:38:23Z"
-  },
-  {
-   "title": "Maps Show Difference Between Putin’s Land Gain Claims And Reality",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEdtY1UyMWw5QV9PbzBSWWVlVm00UEpIRDlrcElUQVpRZ2kwMm1PbVFXRUNucVpxZUlCZlRHTEdHdGlRQkhZMFEtRFIxSDZ5U0FZZ3IwT3phbUs5Rm01dHN4S0ZnRkRoNG4xZVRQSndDSjRVOThSS2xBNVBEZzQ4RlNLXzRBUDRPTjlyUHVkNGxPVkVwMUpSNQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Newsweek",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T15:28:00Z"
-  },
-  {
-   "title": "China Achieves ‘Room-Temperature’ Superconductivity, Sort Of",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZDJUeGVyTjRFZFUtTHRKNWZFSU5ZbnJxUVYwWXdxQ28yWHRQNVRNeWRFbFhBTmFtM3Jyd0Nzbl81d1pFZWpUV0JQbFVqc0JGbWtLOFNlQUJFcmJBZ3pnbUptTk1wWWpwc2lpYmJHN0JGNGdJU3ZVTHRfa2NiTGF4TjZBYkVnRzVDdUVGMTFaZUhrNDB6cG1OX01yS1h6ckIxUGs5ZEJXWVJJSHRPd2c0MXBjUloxQmtOVzhJ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Gizmodo",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T15:25:12Z"
+   "published": "2026-12-18T16:00:01Z"
   },
   {
    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
@@ -3689,171 +4503,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T15:20:54Z"
   },
   {
-   "title": "A raccoon scrubbed a piece of pink cotton candy in a pool of water until its paws came up empty. With the next piece, it dropped the habit raccoons are named for",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPbzZ4a3Z3TEJid1U1MkZ5VnJXZWVNWHdhYWJrTW9OWmFwTFpYNFRLWnpNVkZsME5CWktVc25UXzhKbXMtRW9YMHJXc0ZOenFYQWQtZF9zRlZURGlFYTlqbmxrU1k3ZWU3dGo1RTk4RnM2S01tT0tva2hHODgxcWhsOVpkUU5lWmlmNXFNeW5aM0JsRFBVX2kybmZBT1VtN3JrSnJhdzYwQlB4RFhPZ2g2RDU0Y2dGQ1JtZDFtbDhYVmxqVUYzUkJLaHdobXdRUVBvNE1xVUxaRHBmT1ZoZmhDbVFXdDNYZkJ2S2NXZmRYRzVPc094c290NW13ckRpc0FfcjR3QnZPUGJRdUQ0QkVvU0xTU1lpTV9qZTRCdHRR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "A-Z Animals",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T15:09:43Z"
-  },
-  {
-   "title": "Minecraft Dungeons now available on iOS",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEtEc1dQU0NCbXZnY2pidGtSVzVGYXBZSVVHYnpfV0pzLXlweDVBME5DUjZqLTZ1VVpTOE9uRGZDMmpsT2FsLUtUcVVGSXJMNmQxajk3U29ISnlteWRodVRWRFJMNlppMVg0U2stSWxqQlN4Y1FxX2U2bDlwYmFOb0RQY2Fwdw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Minecraft",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T15:00:42Z"
-  },
-  {
-   "title": "US man who faced nine execution dates told by judge he can walk free from court",
-   "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/420a/live/c2f65e90-fafa-11f1-b462-6bbda1ac84cb.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-18T14:43:54Z"
-  },
-  {
-   "title": "Physicists discover a new way to control nuclear spins in silicon",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01Tl9PSXpicS1VRHZkdGZHaDllTllpdkhzVUw5MTRrWjBBaXpTZmI4Q0RkWHpnV0tieXJwU3dSUzBpbmhWUnhxaHF0Sk94cXF1NjFMNWNUV2xRZEItdkNxYS1sNUcwODdGRl8xYzhB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Phys.org",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T14:40:06Z"
-  },
-  {
-   "title": "‘Torture is the norm’: Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVA5aGg1RHFFVVk4VllObHhLaHpueXFETWc1NE5ZM1ozZjR5Tnc2T19jYkJnT1B2bVhQYzY3VHJCdkdJOGhnYlY2Ym90QnF4aVNOR1ZpOE1VVy1ESTY1UmZoRjZ1N3RlbXRRUmg2WXZpNk9FRDhncmg1aW8yT0R1UjhRNFJIYUJCODBLUzZaeDZ1YW9LNVA3eWJqMFUxc2RXRWxRWkMzR1hUemZE0gGyAUFVX3lxTE9lM0U3YjdMUjZhcVlkMDNMUnZwcjlrNHZpZWN3TEFKS09MVS1XT2d6VC1VVmJCRkhrb0wxanYyVFdYdEhjSjBCVGNmYWgtSGM1dUFQWFdPVVpaVzRocTNpLTZFcGsxUEJDT01SMUpIZWR1YThkbzUyVGhsd3phZTd0aEsxcWk0QnFldUNXamxNUnRnakg3aXVKUzFIb3o4X2VNVGdTdjdZaGpkQ01UN1dob0E?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Fox News",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T14:28:07Z"
-  },
-  {
-   "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-   "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-   "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-18T14:21:37Z"
-  },
-  {
-   "title": "China’s Sudden GTA 6 Ban On Livestreaming Platforms Linked To In-Game Taiwanese Flag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdmN0cU9pTEIyQzdfQ2lBVTJvcHFOeGUwRk54Q1lVR1pIQVRWbi04S2tFMjdYX0l1MGlTVDhzSUNGYTU5Y2RUaVBwSjk0TmdMbndRUHN2ZFJuQlVuajVwcml1NkNwMDFiZlZGLXlMdGNZSGRkWmZkLXY4NzlsV3lQaXNlM0NLaFJ0NzliM2RWLXBOMWRrbnN3?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Kotaku",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T14:00:09Z"
-  },
-  {
-   "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWtYY2JDXzBqeUFjM2Z1enRpSlREcHg3Z0Z1ZGUxaFpjS3RENm1rendFWlU5RlRhR3lTRnQwazc5NnBQa1pWd0FuYnd6LUtuYTZkYXdaMDk2STh5RHFOQ1FkUTUyaE4wdmgwV2FOejI3bTZta3Vwb0U2ZTNoNkg4UnFjXzFvSk5wWnlHN1dVTE9IcTZqX2VGU25VR1Rwd3lva0FGeFhfX1ZpNGV4VjRr?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "IGN",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T14:00:00Z"
-  },
-  {
-   "title": "Roundup: Here's What The Previews Are Saying About Clutch So Far",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXJiVzk5YmVGYUVkRURva29ncjRwbW5kT1pxS2VfOXFJQ05oaEtHcmg1OHJyYmM5TDFpOHJBOUY3UmxkNUdVczRJbEt1eFBxS1Q1UFRmcVJ6Q1ZUMWp2aXNsM0RFWXpvWHl3RnczZWRNclN0QjNMbUpWQzBnSWd2cW9VMkFDNHZaSUgxNkluNnRNcWhldUFxeHh6Z3VKRGZKQ1E?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Pure Xbox",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T13:30:00Z"
-  },
-  {
-   "title": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaHFsTkhkeEFmLWVkeWdUQUgtblVNWXRtUGREbVdnemxfblhKel96TmRrZDdZWFE5WHhrTUF5VWtKc3QzSXViZTVNY3Nrbkpib3R0MXpOOEVpaHRmaHhDRWlzN0pkM1dqSUx4RUJXMmJYdGMyNUxxOHpEUU9kZ01LS0RycmNkNFhaRmRzdlVvZk5pdlNLd1pvS3lhcWxjZ3NoNlM2THRBVy1iVXFkRlNiM1ptWVNja1RHRjlxTVFrRnhhdF8yekRKeVNQeC0?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Nintendo Life",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T13:00:00Z"
-  },
-  {
-   "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVA0M1RsV1ZJX3VxeVo5a0w0aGhueDc1aFJMUHJPS1RXMy1KRmZXTTdpSjR3aUpwWXNlRzJHUGFEN2lqTVBiNWNvTnFkVkNmQkVDdEtMN3dENEhma0RRRWZnM2F2eDdRLW00TExiTEloZVpWY0d3RmFHZnl2TzJJSXRNREFRckh3VjlDT28xcHlxTXd3aFZ6Wm1KUnpubVVfUUNTWGRESGFfQTF4Y1NPRmlNZHFzV2pL?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Space",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T13:00:00Z"
-  },
-  {
-   "title": "‘Worst dengue season in history’: El Niño fuels health emergency in Peru",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWRJY29Xdk5iaUtoOEpub3pXcVJnclZWQl9GcHlRcjBST0d3R1BXYUtHUHNyRHBNLWRGdDBqRlpLcHl6b3FJQ0h2bjUyVUVBZ1BHcnBZQjQ5alVRTVpIb1dtUndqOWVQWFVEZ0ZpQkVYZzRwd252N2dSWnRITmR3SlpxMXRJZkhrYlpURWdPdmRvQzlId3R1dkpST1VIWTFMVWV5WUppbzgzTlFzczVVSlN4dnp6MmUwcHBjU2dfWEsySGRPdnJiRjJR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Guardian",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T13:00:00Z"
-  },
-  {
-   "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15cGxyOG55NWxpQ2dSS3FvSWVSd2JwT191QU92UUx5b2F4VjQ4SnQ4SEpuQ3FwamNEUzZIb3ZCQzZ0OTFkWXBsNU9jVkNBN1RKbmNDM3dYWlJrXzhuTElNYWdsUl9LNlg1SXMxVnJfSQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Science Daily",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T12:54:01Z"
-  },
-  {
-   "title": "AI could spot early signs of Alzheimer’s in under a minute",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Science Daily",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T12:54:01Z"
-  },
-  {
-   "title": "Justin Timberlake tells documentary he was abused as a toddler",
-   "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-18T12:49:23Z"
-  },
-  {
    "title": "Arrests after nearly six million Kenyan coins stolen in UK",
    "summary": "Police say the coins, destined for Kenya, are believed to be hidden in the West Midlands.",
    "link": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
@@ -3865,25 +4514,14 @@ window.NEWS_DATA = {
    "published": "2026-12-18T12:46:04Z"
   },
   {
-   "title": "German upper house supports review that could lead to AfD ban",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORV9MVDY1bHZLMHBsTHQxQWN6U3J6UDktS3g0YjQyODdra2xjSEE1YTdoUkQxQ1k3UUNFM3BTMkVmLThwWVFnVWtMVW1Ba2pnZ05xT3NSUHVISmtiOFZpTGIzYldpbHNaN2F6YVNDeFFBQzRmYzdfU2NZVm1odG5KdFNGWHJ4RkQ2VFdDSUdVTzJzcXM?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Yahoo",
-   "category": "World",
-   "region": "Global",
-   "published": "2026-12-18T12:39:22Z"
-  },
-  {
    "title": "Eight people die as floods hit Tanzania's main city",
    "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
    "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
    "source": "BBC News",
    "publisher": "BBC News",
-   "category": "World",
-   "region": "Africa",
+   "category": "Science",
+   "region": "Global",
    "published": "2026-12-18T12:34:50Z"
   },
   {
@@ -3898,17 +4536,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T12:20:42Z"
   },
   {
-   "title": "The Prediction Market Paradox",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOemp1U1dXQWRzeHN1UlNicUp2RGpHRWVZakxINUNJZ190TC1jaFBOeGhTOW1wTEpLVnl1Y1lrVUlQUm1tRFo5akJvdVZ6LU0zQWZobmpaQzZOdFBJSVA4T19lWm9BOGtEa0FWWTRxdlp1eExQeExtZ1A5RmtNNVhmQk1Qc2l1OFRQMnhqVlB1R3hjNDZEbUs0?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Marginal REVOLUTION",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T12:16:50Z"
-  },
-  {
    "title": "A Physicist Has Designed a Theoretical Engine That Runs on Gravitational Waves",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNem5KTVNVSTROQUgxczA1QmkwQ3B2UXhKTGVJMlYyTGZ0RWFaOTZqNFBtaHBXenl2MHh1VmZYTXRrLVhlbmY5dXRTd2NmOXBLWk00U0NfVmFTLVphS0ZzWHhRdnJ0eGlFcE1Ld0o5Q2p2UUlBSF9OOFg5UnpfMDdMWVk1MU9wZ0hrLXBqcl9EcFlUdXhGLURuMEg4ZFBEMkdaRnZkeUd5bzdPUzA?oc=5",
@@ -3920,17 +4547,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T12:04:59Z"
   },
   {
-   "title": "The 3 Flu Symptoms Doctors REALLY Don’t Want You To Ignore",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmxwSllLNDdvQkRQcWY4UWxjWDNiNHE1VE5MWEtwaTNOcjdvREtZcmk5VzBpdUhaSXJlWFptdERtbkF5V2FUdTU4Q29Nb0FBQkxnMmJnQnMtUUNaa3hyNEVBQ2lpdU5Fa0hfdDJ2QUpTbEE5aGdVQUdlbXR6dVBXdVlBYzRxYXdZMzFoUGZCTdIBlAFBVV95cUxNZVo4NkNOc2ZMbkZLbGdxM0psYzA2S1lOUXZxckxMQzdxWVQxNEZxT3FQeFRFTjJRTUwxeXhZSXhHMzJTWTQ4TWJFZjVUN2pkSWcyX3I3bEdMOUpfSnUzRzJOWUdhd29kQVlBVGt3d1JzRTZWc3V6N0lGRi00T0NQa2EwUWZVNXcyQS01cHJYNGVyTkVM?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "HuffPost",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T12:00:17Z"
-  },
-  {
    "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnUzcWIzelNLUFlDanJERUVRS0ZUczdhZmhlYWlWTDc4NmUwaV9zWXJpWmMwRFpPcDBIT25vS2N6UXBCX0dnUV9iTVF2VDJrbEkzTEFPeDVKMDdfcHpoX1haWDVWNlhxdFprMmJxZTdkWnFUdWIwdEdXN3VjT1lXZ25VcmxkRUtsdkRwODN0YTZmQm9taVk3ODVQMnVmYjhLdnVZb3RCUXZJajJGNWZ2bnZGOWM?oc=5",
@@ -3940,17 +4556,6 @@ window.NEWS_DATA = {
    "category": "Science",
    "region": "Global",
    "published": "2026-12-18T12:00:01Z"
-  },
-  {
-   "title": "'Happiness, joy, shock': Say Yes receives $20 million from MacKenzie Scott",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaEZBeTZWMUVtVmctTVUxQU9rSDk2WHhWSHBONl8tX1ROdXdCcDdyRlhNX2VCN3B2M19YRkJmT1VaUG9mdjFCMHlaYW5nUHlubGpHa2hmdThSNmMxNWJFNFdXdEVDNkFkZmpQUU5VY3NOdTZEVUFPaVE3cFBUUVlkMUMxUlJfdXRNOElWWlBjeEFiUjlFanY5R2VR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Buffalo News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-18T12:00:00Z"
   },
   {
    "title": "Gravity-linked quantum effects could impose unavoidable limit on timekeeping",
@@ -3975,17 +4580,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T11:23:49Z"
   },
   {
-   "title": "Star that may be over 13 billion years old reveals an unexpected mix of elements",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4WnQtLWcwTEF0YW56Q0hnQ3FVR05KR05QeEJ4RWR2bTFVbUU4MDVVeGNseVBrcTNDM3ROUmFfNzh5YWJucWtibkM2RVdZTWRrUDNWYmVJYVR1QU9FcXBOM0ZtYlRCZFJQQUVZZ3ZTSkhYYVBsMVh1eWM4Rlk?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Phys.org",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T11:00:01Z"
-  },
-  {
    "title": "'A swarm of daily horrors': This AI wristband listened to my private conversations for weeks",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRldDVmtRSXNEVnh5Q1ZISU15Y2xqZVh6b0pyUmtKNnZlYjFzdjhxRFF4bjJTc29hb3JuNmZhV3htVG1SU3ZkTkp4SDRJUTlqc0NIZnVyTlBZdU15MTJPVTBoODlJTk5UbXlMUDdQcFN2eGZvWE5ZRWJMWU1YUGNlRlA0NnJHeFdXYmQ1cFVEZkRobncyQThsRkVSNTd1TERyMDhuZlF2ay1Wdw?oc=5",
@@ -3995,17 +4589,6 @@ window.NEWS_DATA = {
    "category": "Technology",
    "region": "Global",
    "published": "2026-12-18T10:49:00Z"
-  },
-  {
-   "title": "Over 40 years ago, German scientists reported cannabis compounds in a South African plant. Later studies could not find them",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUUxfNFJNS3MzdEFaekI0RGszWHZVMWhrQ1M0cnI2dzV5dzUyVHE3UmgycXpENUNCQl9wVGJaS2s5bG11RTdoVG56ZUVGcGFUc0c1ckc5T0dWN1BNWngxdlNzRTRBNDBYLWkyQUpDZW9vRVNwLUlHSlpzV2FCR29QZXE2Sm94NFdGclI2Rjk5MFlSbktZN2hudjhpNnhIcDhlcm5Fb0tqdmM3T0R4WUNWLXFVMlNFQXdFOEhyV2NLY1VqY1JUYmN4LUlOVGhlQ0xBRnVKUG5uR21JMXJoOG1DX3VSUk5JM3hWMlc4c2gxS1hvV3NGUFhsamtfSWg?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Futura, le média qui explore le monde",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T10:36:46Z"
   },
   {
    "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
@@ -4030,17 +4613,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T10:22:03Z"
   },
   {
-   "title": "Huddled for warmth with fever and IVs: How measles raged through a family of 9",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFRra2tCS0dMMVRsYjBSSWFURDA0Vkp4c21TRllKbmlMZWJzU280SW9TdzE3ZGh6dE5qdWxEU05hR0ZHNFZLQmFCcGtqbWp3UzB4UWVtbjRkUVptaUtaa05fU2U2b3NUN2dFcHhGWHVJaXpNSUtMS3ZIMmFjVEhDUUk2RTdYamg4aXBiSjV0X0Zpb2RZZS1lN1NJTWk4Qlg0ZXdnTnBuZjBucGpaekE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "NBC News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T10:00:40Z"
-  },
-  {
    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
    "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
    "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
@@ -4052,13 +4624,13 @@ window.NEWS_DATA = {
    "published": "2026-12-18T08:12:12Z"
   },
   {
-   "title": "After 15 hours, this cult classic JRPG remake feels like a darker take on Persona I can't put down",
+   "title": "Obituary for Cody B. Ritchey",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaFkxbHl0WjFjaTVBRUlfRXVLakt3N19TTW1nVUdoaFpaeDVXYXpMMDN1YU4wWW9Tb1FTNTI3SVg4eVZ3cXI4elBKUm92YU1PZGZkdXFONUpUOWVvQjJ1MkNmbzZOeV9CanhlLUp6V2ZCbWJ5R2VFd2o4cEJQaVVmQ2dsSVZkTHhxM2ZVTW5Db1BRZnRud1pKdGxFZS1FWVFIdDNDeXd2aWdndXBkWTFJWkxGbThSREtZSXJvbFhkRXBEODE0YUg2b1hhTUZteElB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13UVIxTFVLNFEzd3RtaVpTRUN6N2ZNSjlvWWc3bHY2Vk5JWEc5a1hpTWFXeS1pRE1aVWV6VzNvZ0ZvOWg3TTdUbVp5N213VGxNUi13dkdfWWg3SFpDNUFJNUJYNEg?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "GamesRadar+",
-   "category": "Technology",
+   "publisher": "Akers Funeral Home",
+   "category": "Health",
    "region": "Global",
    "published": "2026-12-18T08:00:00Z"
   },
@@ -4080,20 +4652,9 @@ window.NEWS_DATA = {
    "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
    "source": "BBC News",
    "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-18T07:48:21Z"
-  },
-  {
-   "title": "A new Covid variant is spreading. Here’s what we know about ‘perijove’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNTZ4WW9QSGVvZW9BcnRqRzZ2cjQ1ZEhxQ3dFeWJUTkt0MjBlTDZKMkpuaXBUNk9qV0hZTjZoRms0S21LSWtwX2R4cTZsZzJ1Z3BlMXl1Nk1jdFkzdGlJR2ktMEpXclpHbU9pYllFWElwYzU4S3Nma3FRb2RXRFphOWtBYWRFcmM3TFpaeHVEd0VEV0t0ajMyRHExc2FaeDRqOFRUSDQ1c1JUQQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Independent",
-   "category": "Health",
+   "category": "Business",
    "region": "Global",
-   "published": "2026-12-18T07:23:00Z"
+   "published": "2026-12-18T07:48:21Z"
   },
   {
    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
@@ -4140,6 +4701,17 @@ window.NEWS_DATA = {
    "published": "2026-12-18T06:03:26Z"
   },
   {
+   "title": "The Abject Failure of the Federal Measles Response",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZmxJYlNya2NEWkZObG9hX1ZvelBOZU1PcUltYmdyRWRaRDRoOVFSSjNCemxGWGJaeUM4TVRaSWdZcDBPRFJZWE03RmhWWTllRDluc3lmRlJqSHRYcjFGTU5ydG93Z1JVenRwMlVvNVcxMUk?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Dispatch",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-18T06:02:25Z"
+  },
+  {
    "title": "Women urged not to stop contraception over brain tumour fears",
    "summary": "The college has updated guidance on contraceptive methods containing progestogens after a small risk of rare brain tumour was identified.",
    "link": "https://www.bbc.co.uk/news/articles/cw20xxpvxe7eo?at_medium=RSS&at_campaign=rss",
@@ -4151,37 +4723,15 @@ window.NEWS_DATA = {
    "published": "2026-12-18T06:00:49Z"
   },
   {
-   "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+   "title": "Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYm50Zndnc3dXMDlpeFEtcmk1QWFiQVBFTThvUzdHXzI2dXRTT19HdEdxN19JYzFFLUtURmdIaWhfazZkM0xEaXNmdDNpLWNSWnFxdVFsd0ZnZVVQTjlYV0ZDM2pWaGgydFFucXFIeTgxVnJGa3JDVDdkTXRuSVNCdjhVa21ZLXpvMExYZWFMWmNHNEVNWWV0MzNZRm1sS3o4MFBNaHctdmxtLTJrUWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xTXhJcHdqaVVUclgtakduc1lFdkJWQno0aFJUdU14Z2Fab0FKUU4xNVZ0SGZZYmdqS01NQkkzOEdMZF9mTXo1a1JxQ2hIZHZLdll5Sno4QmI1OG1BdjRhdThFUHlKbzJLaWwwNE9JUmRVbVBzT3hydjJ1Y2tINDTSAX9BVV95cUxOcU14SXB3amlVVHJYLWpHbnNZRXZCVkJ6NGhSVHVNeGdhWm9BSlFOMTVWdEhmWWJnaktNTUJJMzhHTGRfZk16NWtScUNoSGR2S3ZZeUp6OEJiNThtQXY0YXU4RVB5Sm8yS2lsMDRPSVJkVW1Qc094cnYydWNrSDQ0?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Guardian",
-   "category": "Technology",
+   "publisher": "Science X",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-18T05:23:00Z"
-  },
-  {
-   "title": "Newly designed Alzheimer's drug restores memory and learning in mice",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1BWmo3ZTFnc0JvbnprakQxY1Z4VDFlWWhGamNBT0RpLWdSa2ZCSHlCYzRPXzhLV09uM21ILWlRN2FIbEJkZ0Z3emVEZGx2SFZWbWZ5aV9RREtNcmtqY1F6VVNqeGdycDdmU2JrSjZyVFQtNjNPNzd5bmVkUE1aU2tzVkI5X1hPVHViRHJHT181anRTWHgzckF2eDdadW85Sk5rN01TM3BJemNKd1JpcXJWekJNdw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "News-Medical",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T04:16:00Z"
-  },
-  {
-   "title": "Google is ending unrestricted anonymous search after decades",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFk5YjB3ZS1DQ1Zya1RVemlyNEYwWVVMVk01N0xKdlh2NExVZFczZ2lTRkJuNlhfRjFtM2poQ2pvb214STVhQ1lHb3B5ek16UmVjenprZGRaSHVDQXNINXdDLW85bWtSMWhJSUVTYy16ZzZscS1mcGxIbURQVWNpYUVSWnJjSUc5ME1ULWZsYjVUM0pnNUE?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Android Police",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-18T04:08:00Z"
+   "published": "2026-12-18T03:45:05Z"
   },
   {
    "title": "2026’s Biggest Breakthroughs in Physics",
@@ -4228,28 +4778,6 @@ window.NEWS_DATA = {
    "published": "2026-12-18T02:02:10Z"
   },
   {
-   "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-   "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-   "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-18T01:30:09Z"
-  },
-  {
-   "title": "Once Used for Flight, Dinosaur Leg Feathers Found New Roles in Birds",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YTUZfUkpTaFdjejdJbTJ5eklRRUFKQXNyYVN4QlNmWV93Vk9Yc21rUGFCSVNES2RTc25IVElaaUxidEtualBKMHhESkk0dE9VUVhtaVZSbWNJbnJ6aTBVQXZSVFlnTlVZbVVDTkZCc1VoeVpWOTNSeg?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Sci.News",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-18T01:29:34Z"
-  },
-  {
    "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
    "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
    "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
@@ -4270,6 +4798,17 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Europe",
    "published": "2026-12-18T00:34:48Z"
+  },
+  {
+   "title": "Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZmZwNm5IWFIxTDlpN2R0NXRwQzI0UlVDcE5BekF1dF9WWEN0V0c1cHoyRXFPRklaSlFhX2V1X2kyb3diOHM1TllPN2IwLUtIRUlXdklTdU9rTDQ5bmNqa2ZPZlJlNzlLLVBuQUU4OG14RkdxcndlbGM0b2k5Wk9MZnJHMTNLZkNnSXY3R2F4OWNMUlZZM2dVbFJGaHF5MVcwS1M5eXpPQkhoUnNXSkZSR2h4aFlrLWlzZTJzQXNkRDZ3emo3RkxjYmE5X0pSRHpHUFBrZEZYdU9FV2FkMnA2dk9fWGxWMGVwd3J6Rg?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "UT MD Anderson",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-18T00:23:36Z"
   },
   {
    "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
@@ -4305,15 +4844,15 @@ window.NEWS_DATA = {
    "published": "2026-12-18T00:01:55Z"
   },
   {
-   "title": "Why the new COVID wave is bigger than you think",
+   "title": "New heart disease guidelines change how doctors calculate risk – and how you can lower it",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pWnJOcVdqbHIzYVdWWlV1WExqVl9EUlZoVmdtdGV0VzFKaEltelRWdUZWVXE1VFlLYlpHczNzS25zVWxnbkNUZWdhNE9taUxYTHBRNFI4WFVlWFFKQWZTd3htR2xrcnJXV3AyVE9n?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHJyZ09DRElTa1dpNFhwLXl6SHIxMWVLR3VyNS1NVjR6TlYxOGVmY09namVLd0lhb3lZMGFuM1NOTkpEV0oyNzl2Z1BBamdYZlZPc1c0blhENDJfUkdqbW1ReWVadDZoVTJ1ZnVIXzZGaFc0QngyNHhwTS11MlhZcjJiSEltR2pCRlpRMjdJbnVNM212YW4xQkF2bHNTWXFzd015TXVNbWtXX0FGMG9BcWZzQWx6S0tfR0xzMHpKSQ?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Axios",
+   "publisher": "The Conversation",
    "category": "Health",
    "region": "Global",
-   "published": "2026-12-18T00:01:30Z"
+   "published": "2026-12-17T23:27:42Z"
   },
   {
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -4360,17 +4899,6 @@ window.NEWS_DATA = {
    "published": "2026-12-17T22:13:02Z"
   },
   {
-   "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hc1ZoY0NraFVnLW9WcmQya0pBMDRMRC1CTWdvYkpnTlpNZmYtbEZMaHl5M3RyQlAxUUJTVmZtY3pmRGJmNDNxYTFpQVNFUTJxVUhNWWVBOGFMeUhwQWZGb1VEYV9jWG9ybU81RlF6WDQ3UQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Phys.org",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-17T22:10:01Z"
-  },
-  {
    "title": "'An astonishing moment' - Congress overrides Trump's veto on Epstein files bill",
    "summary": "The House of Representatives and Senate have voted to override a veto from the US president. The BBC's Sarah Smith explains what that means for Trump.",
    "link": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
@@ -4380,17 +4908,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "US & Canada",
    "published": "2026-12-17T21:41:01Z"
-  },
-  {
-   "title": "Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd0w3aDhIQnZDbWVDZGRRTktya25EMjBkQnBjeGU2dGNDZTZmSnpGTVZ4d2RwVXF6dnUtSVN2VU9kaGtia0FQMEtxZHJhSFRlazNxM1RJQnVVU3BRelFKWkhfX3B3TDllQjdNa0p4QjZaSzJZTk9KSk83WEp3aUNwU2FKM1IyWXVCMEV2SlRpc0tVMm45Q0ViQ3VCaWJ6U1hmdGt1ZnItMjEya2h3eXVYZmYwQU1ud0lJRVB5cjhwU3BBMDZUTnVYNFlEeFJ6MEp2OWhXU1BB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Live Science",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-17T21:11:41Z"
   },
   {
    "title": "BBC Inside Science",
@@ -4426,17 +4943,6 @@ window.NEWS_DATA = {
    "published": "2026-12-17T19:41:17Z"
   },
   {
-   "title": "My science fell down AI’s slippery slope, but I’m reclaiming my accountability",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLVVKTDVqdy0zOW1aWmtMX25vR2ttYWE3dGllYWswNXpndUJVQU5GVFMwWnZ5WG1mejhJbVZsZFY2VWtVMWZaZ3gtX2VzanBsRDN6Tl9xNlVaaWphb0MxR2tJeWZZaHJOMHNmdTZ3akNwMVB5MDd4Ri1XNllaZFRlUklpUFNUNHpPSVBDdFMtTzRQX3JFS2hvVGdDV0VYOGdtakRrNEc5dXplTU9Ueml6YVBxVQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Science | AAAS",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-17T19:00:00Z"
-  },
-  {
    "title": "9 habits that health experts personally swear by",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekV2TjlESzhyX1N0Nnk0bTJuTkNNUE94ZU11RVdVT3Iyc1Job0dEYVNmcUVjZ2NpYm52X0VHSE4wQXAtbzBnRkFhTElQc3pLTjR4ZXRZTlh3eGlId2RabVl0dUhhNU1xVTZuV3lOZDAtdkNLLVdwX0lsVGV3ODVFdVA3QUM2SmtycWFVa3pMSGg3WXFIVVF6eHNTMkl1UnpQS1E?oc=5",
@@ -4446,28 +4952,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-12-17T19:00:00Z"
-  },
-  {
-   "title": "Boy with Autism Claims School Custodian Cursed at Him. What He Said Next Made His Parents Demand Answers (Exclusive)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSE1HT3RBNDFkRTlZUld1aHBBbkducmQ4S0tYTmxoVFRuZmRnM01abUc5RndKSVJwSjR0S1M4TzFsSEdRR3llWllXZ21ockJZNmV4UGhRa1JrOFB2QlZJMmV4Zkt2SHdLMWUzdTZhVnF4VGlJRllIS2tDcnA4LVJTUU5VREVQWFJKWTVNR0I2M2Zzdw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Yahoo",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-17T18:57:45Z"
-  },
-  {
-   "title": "Mammals Retain Molecular ‘Map’ Linked to Limb Regeneration",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN3RjQmFlYW9MMUQtWTVEQzB0MFVmc0s1N192R0VQN2JNM2szSXlkR2lsVzloWWtpTXZtOVJBZFprMGV1OTVtWFNhY0xMZFlLa1VUN2R6cTFKblpWdDJWcEV0ME4wVXpJVVc5d1JxbTJzdjhYV2FObW5jVjZmNjQ1TlRaWkdFVFdf?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Sci.News",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-17T18:39:26Z"
   },
   {
    "title": "Christmas joy for Poundland workers after jobs are saved",
@@ -4481,28 +4965,6 @@ window.NEWS_DATA = {
    "published": "2026-12-17T18:35:47Z"
   },
   {
-   "title": "Watch: Republicans and Democrats slam Trump's Epstein veto",
-   "summary": "Republicans and Democrats blasted President Donald Trump's veto of an Epstein bill before the US House voted to override it.",
-   "link": "https://www.bbc.co.uk/news/videos/c8r4ggdnvep4o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a9b5/live/209fff80-fa45-11f1-857b-116d6e26972c.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-17T18:19:16Z"
-  },
-  {
-   "title": "Here's what's next for Trump after the House overrides his Epstein veto",
-   "summary": "The US House of Representatives has voted 415-5 to block President Donald Trump's veto of a bill to release more Epstein files. The BBC's North America editor Sarah Smith explains.",
-   "link": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fd5d/live/7360ad90-fa41-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-17T17:48:48Z"
-  },
-  {
    "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
    "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
    "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
@@ -4514,15 +4976,15 @@ window.NEWS_DATA = {
    "published": "2026-12-17T17:26:57Z"
   },
   {
-   "title": "Pennsylvania records two more measles deaths as outbreak worsens",
+   "title": "Caution: That typeface could be hazardous to your driving",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTJVRGFLbUQ5UWs3aEFmUk1KSmtNQTcwWThoVlpieEFua1V2X3k5YlBuaUloV285YTNIMFMyQXR6YjNQazB0eHl3aUNpZ21za0hrRUVFcF9YOE5UamlnQWJyb3NZQWJETmpSQmtpM093UHNGcEM5cVoyREZtcnlkTg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTU1YNmZHcU5NbjJyNzVyZjdFRmxwRmZqbFpuV0J4RW1yY0QwVXNaNGViRm5HWEg4NThmbVJteEZuV0lpNEN5cmhWRnFSeE8xREtrWC1YVEhTYXdnaElHNXprNTBGT1F3eFNUS3VQT0J2NFI4MV9XM0g0cnVRNkhCRGdoR2ZxeWJWTnowUWZHWGVRdExxek5fWVpB?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Guardian",
-   "category": "Health",
+   "publisher": "Ars Technica",
+   "category": "Technology",
    "region": "Global",
-   "published": "2026-12-17T16:44:00Z"
+   "published": "2026-12-17T17:03:13Z"
   },
   {
    "title": "Five countries first to receive cash from UN loss and damage climate fund",
@@ -4569,17 +5031,6 @@ window.NEWS_DATA = {
    "published": "2026-12-17T15:54:00Z"
   },
   {
-   "title": "Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMRzllY05xUHdxN2RxbWd1Y2pfaE9iSUpsQk0ydGhFb0lScEN4R19jYS1NUnB6SG9pbk5vRHpUdDBQNEp0b2RSTmRlbGN1WHFRc0k5Y0hkZGVBZWoyNTNkUGVELWVEMk1jYlBCczk1Y05mMS1X?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Phys.org",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-17T15:40:09Z"
-  },
-  {
    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
    "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
@@ -4591,6 +5042,17 @@ window.NEWS_DATA = {
    "published": "2026-12-17T15:34:08Z"
   },
   {
+   "title": "Asteroid Bennu sample contains molecules tied to DNA, RNA, and cellular energy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOG9OVjF3SXVVQW1sY2hqb0k2ODNtMkotMzVNRjdkamR1ZG0xTmUtT0pjSThqN0hDdXpqeHhSbzJYNDFkeHJPSGpsN3hzZXM3a096MFpJTkdNVHlOaXJBbVRJaUhOQVRSUmxIZXI1Q0ZLWDBEb1BMLXN0dDA4U3ozeC14TzRTVkR1el9pVHRqOWFSTVhTRmZTRm9Sd3dUME9a?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Yahoo",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-17T15:07:00Z"
+  },
+  {
    "title": "Honeybee ejaculate helps fight deadly fungus",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01OEFsUWxXbU5SeWNBOE1od3pfaWVyZTEtU3FHTU1FWjF2czhkRy1nc0ptUDk3cE01dXFXRzlUWWloSlU1bEJUOW5qR2x0SjV5cEJzQXc0dUFJZ01nUWk0UUExNGtTNzdQU2lpVGphQzRNNU0yb3c?oc=5",
@@ -4600,17 +5062,6 @@ window.NEWS_DATA = {
    "category": "Science",
    "region": "Global",
    "published": "2026-12-17T15:00:01Z"
-  },
-  {
-   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-   "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Europe",
-   "published": "2026-12-17T14:55:05Z"
   },
   {
    "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
@@ -4646,15 +5097,15 @@ window.NEWS_DATA = {
    "published": "2026-12-17T14:03:48Z"
   },
   {
-   "title": "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
+   "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZl90cVBxenVHZ3dSc2d6bDd1QUtsNlVDcy02VWpnNHZoVHN3cHFnU1FkZzJjbGVNcWhjX1d0b2xrQi1XdFNPYnQ1enB2bXdpek9jTGxMekM0LUhrbHZLRnZYMjhoTWNoX2t3YmRyNElvdHk0TnZTMGJkQVA2bzAyVWVNMW9mOEZ3bEZaVmU3UW80Y3preWdiSU5vaTR5UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHliZkIzQXVEV3d1XzNvcUtSY1FRWlJNRHRqbHZLRnpUS0dPdEFVRnBqQzl2cGpwOWQ1SFVZUWtoSzZmQWZISllQTlRPLUh5YjhwTDRrWm5nZEV1dnFySXViNGQxX2o0Z0FNb2d4N2pvTGdrSWRtcEljb2JEd3pYVFFkMWtlYV9zWEdjQzc1RWRncmR6UERJM0l1VjY5RzdlZE1PcHZLQkRYSE02Z3c?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Kotaku",
-   "category": "Technology",
+   "publisher": "The Conversation",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-17T14:00:55Z"
+   "published": "2026-12-17T13:50:41Z"
   },
   {
    "title": "What's happening to UK interest rates and what does it mean for mortgages?",
@@ -4701,28 +5152,6 @@ window.NEWS_DATA = {
    "published": "2026-12-17T12:55:51Z"
   },
   {
-   "title": "Most Americans Eat Too Much of This Ingredient—and It May Speed Up Aging, New Research Suggests",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNm5ka2htNmwzYnQxRFQtNHhRX1FvY09yR1FpcjBXSlFSZDROOXJHYjVneE1UcFd4cVdNUjFQQnNqTUFRQWpYZUFjaVZQOWR3OVVyNWNWVDk4OEFvd3F0eUxVdUhjeVBkRjhPa1hXUlQ1MlZ6S2ZrRklhS0x1UTRza0xR?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Healthy",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-17T12:45:22Z"
-  },
-  {
-   "title": "Philippines' Sara Duterte has been impeached - what happens next?",
-   "summary": "South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics.",
-   "link": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5d89/live/6d9ae140-fa15-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Asia",
-   "published": "2026-12-17T12:42:13Z"
-  },
-  {
    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
@@ -4734,15 +5163,15 @@ window.NEWS_DATA = {
    "published": "2026-12-17T12:02:26Z"
   },
   {
-   "title": "High-Protein Diets and Kidney Stone Risk",
+   "title": "Early Alzheimer’s signs differ between men and women, new study finds",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzRreUZMemQ0dl9nRl9TYmpCZGEzNUtDaTZ0SVBnWTIzSlgtcWlOdXFKTjhoenkzSWpabHRDZ1o0WFNnbl9KWkZ3UFotUjYtbkJ2REVQSV85eFBKLXBHUGQxUkNZSTRCVkVQbkl5M0tWNk1VVDhBTDVqR2JCSEYtUnBZUVZUYWJLeERvVmxMRXp6S0ZyaWE5WVBB0gGfAUFVX3lxTE55QjE4OFNLQm1RV18xN2tFN3dudVZUZktqRV9nQWdHWXkwRFhFV0tVU0dDWk9OQ2tzZWJ0OGVVMmQ2bzRaZTdYRkh6OEoySHBIV3N3SXpxeG5zZ3VYRTNINmNTVTJUT3R1aDgwaVg0VF9lSVR4dnZBbHNfY2Ixa0YtYzB5UWVYUldJaFBLUW1hbnRPTG1qOS1ITms2Z2x4MA?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Medscape",
+   "publisher": "Fox News",
    "category": "Health",
    "region": "Global",
-   "published": "2026-12-17T11:47:49Z"
+   "published": "2026-12-17T12:00:53Z"
   },
   {
    "title": "Why it matters that 2026 will become UK's warmest year on record",
@@ -4767,17 +5196,6 @@ window.NEWS_DATA = {
    "published": "2026-12-17T11:04:19Z"
   },
   {
-   "title": "A company has been hacked and my data has been stolen - what should I do?",
-   "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-17T10:07:16Z"
-  },
-  {
    "title": "Strength training vs. walking: One has a surprising brain benefit",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlFiYVBWV1RGc3RWTzRtSl9YX1A3YWZINUpWOHVXOUtibWZCbG43bFdjRmo1dV9pZzZYZk9TX2R5Znc1M2NrZnh5dWpPT2FPQ29sRHBIcjd1cWNBdUxmWm13RjM2Y2NCUDk1OW5IRm1sLVhwS2FfS2xNTDhXWmFnZVZ6eGlGeEV1M09LNDJXQlJaOHpTOVlEd1hlTVFuZw?oc=5",
@@ -4798,17 +5216,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Asia",
    "published": "2026-12-17T07:58:48Z"
-  },
-  {
-   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-   "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-   "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-17T07:52:54Z"
   },
   {
    "title": "2026 will be UK's hottest year on record",
@@ -4833,17 +5240,6 @@ window.NEWS_DATA = {
    "published": "2026-12-17T06:22:05Z"
   },
   {
-   "title": "A 125-Year-Old Theory of Light And Metal Just Failed Its First Real-World Test",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDlWZHpMN1ZNSzNIampSOFBPTzcxdGJkcDlIUnRRY0ZJTGxNS3lMa0wzdkJwZkQyai01bGFDeV9zR2dBSmROak5UYjBkbmg0MkVmOHBwdHVVNEJ1ZlgtQ2dabDNIM3ZIYUtKZWhJU0hpcGVkUjJqajdubHdhSkQzNTZwQl9xeUtaLWQzX2d4Q1ZLR0pXalUtclM4VWFTRjhrN0ZWUjRGRTJLV3dL?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "ScienceAlert",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-17T06:00:58Z"
-  },
-  {
    "title": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcE5xU1ZMWEJMYUdjTEVnaFA5MDAwcy1idi00eGFGMWJGNWxMUWplLUVGOFREc1N3dDFZR1RBekVMWE5ieU41QXNNV0haX1lOcUNlLVlKanFJaFJ1bDFtc0pkSlVGeFFnSkdLMEVQOEpyaFVEdDVzbkxvQ0FjYjhOdUtfN0lBUjlPMUN6Vk91OURRMWlEMVY0MVZjMHZoQjg?oc=5",
@@ -4866,15 +5262,15 @@ window.NEWS_DATA = {
    "published": "2026-12-17T04:43:02Z"
   },
   {
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Business",
+   "title": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2hYR2xDc2hGOVRaYm9tdzJLZEYtdjZLU25yTzh1MC14XzRnaFJHNnRZZU9TT0NZZ1B6d2hUR1hhc0hyRzZvSlR1NUZDNndIMk9hbWRoWVVpdFJqSFFzQndwNGhnNWJHYW1uM3haQ3pWZ0ZuX2NoMjV5TXhMaGtiLXY5VUt0UEt0bzl4MEdJRk1ERDBOY1QwVURFVGk3dEVJU1BMSEdVaXAtdw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Washington Post",
+   "category": "Health",
    "region": "Global",
-   "published": "2026-12-17T03:28:01Z"
+   "published": "2026-12-17T03:43:40Z"
   },
   {
    "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
@@ -4954,26 +5350,15 @@ window.NEWS_DATA = {
    "published": "2026-12-17T00:30:57Z"
   },
   {
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Business",
+   "title": "Atlas for Health—learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWlVHV0RFXzN5ZzJmQXJZRGNSTG9IdkVyd3lKV0hCLUR0WjFJVVNvMUhvOGVDQXhfcXZQUW9PSWducV9WNEJwdFpaZzRJdWVrUWFpUlp3ZjBRVjFNQWpEdEJDX1JkXzAxellzUE8zQjhhWHJYUVV0U3BmU3RaSDFTRE43NlFOWmltUHlJ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "The Lancet",
+   "category": "Health",
    "region": "Global",
-   "published": "2026-12-17T00:18:13Z"
-  },
-  {
-   "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-   "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1e9a/live/16bc04f0-fa04-11f1-8fa1-a54610e984de.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-17T00:01:02Z"
+   "published": "2026-12-17T00:01:35Z"
   },
   {
    "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
@@ -4987,15 +5372,15 @@ window.NEWS_DATA = {
    "published": "2026-12-16T23:40:53Z"
   },
   {
-   "title": "How many gigantic sandworms exist in Dune? Seismology has an answer",
+   "title": "Polyendocrine Metabolic Ovarian Syndrome",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QWC1NYjdveTZOZ3AwMXotdDBtNXhTdnNEaUp3WW0weENYSTl4UHJLWEY4UVNPZWd1eWZFejVGUGJjbGF0Q0pTX0pvQXdhRkp2alFabHZGTzNWZ0YzMHFreFJRbUhZRlZSdFR5VE5Wdm5wM0x5dFBmeg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EUktiYWo5ZHZ2cGNsb0Uyal9yXzlwYkVlUVlSLXdBN0E2UHpJMWl5dEp4LW5wYVJaYmdDM05uNEVBRUNEUVNxd3Vzc013cFlodWtNRF9ZY1M1bE55U29EYg?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "Phys.org",
-   "category": "Science",
+   "publisher": "NEJM",
+   "category": "Health",
    "region": "Global",
-   "published": "2026-12-16T22:40:06Z"
+   "published": "2026-12-16T22:56:22Z"
   },
   {
    "title": "New York neighbourhood misses its famous owls as case heads to court",
@@ -5031,48 +5416,15 @@ window.NEWS_DATA = {
    "published": "2026-12-16T21:43:40Z"
   },
   {
-   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-   "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-   "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/5997/live/f23d6310-f8e3-11f1-8195-9b194497d3ab.png",
+   "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+   "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+   "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2c66/live/18c1ca00-f996-11f1-83aa-1be806eb3ef7.jpg",
    "source": "BBC News",
    "publisher": "BBC News",
    "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-16T21:30:21Z"
-  },
-  {
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-16T21:15:58Z"
-  },
-  {
-   "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2hYREtMZnpVa3NKMjc3UWpRQmgxSDNqcWlmcHFtVFdmenRYbGlhdjhEeUxnYmViSWJtWmw5ajExd0NwcGxxTjRXWFUyNUtLMHRyVjZTcmx5ZzZnakFJdnlxQnNCQVpiZTI0RGNpcVYzc0YtbjkyOEM2NTcySG5pRGlMdVhsM01XbHlzUk51d3ZlR19vdUR3Z0l1Rnp3NkdlQW15UzF3NXZCbmlBdDVFWW9JTklRNnRT?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Guardian",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-16T18:37:00Z"
-  },
-  {
-   "title": "'Pit bull' dinosaur's face revealed by new fossils",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUcHlGU1U1WFN5WkhPT05WOWh0eElfT20xWEJuVzN6LWpuSlZkSVBYNjZ4b1ppNXdodVVwSDQwS3pmcWJMNzV3QkR4LU1Dd0h5ek0xekJMNWVjamE0VHBvQjRBZTBEYkwzY3pyYXM5UQ?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "CBC",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-16T18:25:26Z"
+   "region": "Latin America",
+   "published": "2026-12-16T21:19:43Z"
   },
   {
    "title": "Russia accused of using AI to lure foreigners into Ukraine war",
@@ -5084,6 +5436,17 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Europe",
    "published": "2026-12-16T18:09:42Z"
+  },
+  {
+   "title": "Superconductors achieve temperature milestone after decades",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zajYzckNGVm1DRmo2ZkxfTFN4WWp6V3kyam1FamNOeHNNQTMwNzVqSEFqcUUxWjM2bnA5QUUwOVRRWlhUdFktZU9YdDlOdktzal9seEwwS3BtdUdkVk5n?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Nature",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-16T17:59:24Z"
   },
   {
    "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
@@ -5108,17 +5471,6 @@ window.NEWS_DATA = {
    "published": "2026-12-16T17:45:34Z"
   },
   {
-   "title": "Charting a comeback for one of Scotland's rarest birds",
-   "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
-   "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-16T16:45:38Z"
-  },
-  {
    "title": "Galaxy discovery casts light on how stars form",
    "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
    "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
@@ -5130,15 +5482,15 @@ window.NEWS_DATA = {
    "published": "2026-12-16T16:10:04Z"
   },
   {
-   "title": "Is it a Mystery Virus, or Are You Taking Your Covid Test Wrong?",
+   "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oY2xWNGx1WXhUM2VXanAxSGpFSlZCcjZyY2tfRlhlbEhFdlZSbk5Nd2NZQmFzOTJaUVFhNjMtdnBOUjRyNVJ1V19hWHhRbW9Nci10T3kyYnhRcVF1cC1IWWNDY0o5a2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYk1LeXAwZi1ldGZWdS1LRjZqb0VXa05RV0duZ3pibU44RW9udURrdXYtOHhaZkhzY2VPaWU1a0VoUUwycVNXVFhHSUxDejhSd05OZFFQdmExLXFpZVV1WkdMSEtVdEVFc0hmeklNUEpsaTFNWFNSOXJkMXJwRFJ6OHRPVkI3Wm83UHc?oc=5",
    "image": "",
    "source": "Google News",
    "publisher": "The New York Times",
    "category": "Health",
    "region": "Global",
-   "published": "2026-12-16T15:41:00Z"
+   "published": "2026-12-16T15:07:09Z"
   },
   {
    "title": "Everyone’s pivoting to military space—except this deep space startup",
@@ -5163,28 +5515,6 @@ window.NEWS_DATA = {
    "published": "2026-12-16T14:21:56Z"
   },
   {
-   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-   "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-   "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1fff/live/55c2d500-f939-11f1-a11e-7d1d67700488.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Latin America",
-   "published": "2026-12-16T13:27:46Z"
-  },
-  {
-   "title": "One Drug Has Been Approved to Be Used on Only One Race. Its Inventor Has Died.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The New York Times",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-16T10:03:30Z"
-  },
-  {
    "title": "Boxer Khelif wins first fight since Olympic controversy",
    "summary": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
    "link": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
@@ -5196,37 +5526,15 @@ window.NEWS_DATA = {
    "published": "2026-12-16T09:35:20Z"
   },
   {
-   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Business",
-   "region": "Global",
-   "published": "2026-12-16T09:11:30Z"
-  },
-  {
-   "title": "A Mysterious Particle Blasted Through Earth. Nearly Four Years Later, Physicists Still Can't Explain It",
+   "title": "Erectile dysfunction and low sperm may be signs of serious health concerns",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd1czcVZtY0N0WHRIeU1yWVFZaEZ1WE81cXlnYk1JY01rLXkxbDhQZXk4cUEyWVpiQXROQ1Z2UUNuS01qOGdMemxCeGllcVZ4UjVkcHpoR0JkQmhENVNWSGlYeFYtWU9PR0FYVVByLVd2bC1YYmJhQ3JDckd5a0NZaUNaamtKRlZ2UjRwWElkMlQwekxjSXg2RV9hbw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXB2QXpzY054TjRjU1pUb0hSOW5vY2RpM09DTFdnNFNkeEZSQ0xyRmFUN21PUGd0TWtlTWtaSnFlQW1CR2IxUGZTZGRsVkphNWlOeG10X2dWNE1xVVJuT3k3c2JER01JUm1JcXVoaVF3d0o1Y2tYNDVXY0E3SXhlUFZxcDB4WVkxWjdWRFJ0RzNfUGRocmc?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "ZME Science",
-   "category": "Science",
+   "publisher": "CNN",
+   "category": "Health",
    "region": "Global",
-   "published": "2026-12-16T08:00:00Z"
-  },
-  {
-   "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-   "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-16T06:21:05Z"
+   "published": "2026-12-16T09:00:20Z"
   },
   {
    "title": "Woman fears contraceptive jab she had for 20 years could have caused her brain tumours",
@@ -5273,17 +5581,6 @@ window.NEWS_DATA = {
    "published": "2026-12-16T05:56:05Z"
   },
   {
-   "title": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3I5RUxvTWYtc3Z2VXYtWFRfeWpaeU5ha1UydXY1XzNvUnVueHpBY2M4eDg2RllkMkE0TFoxQ3FWeG5uNkRZMkppbU52NkhDeW9RVDVHdGlxeGNIYk9yUkNTamZ3aVdDRWlqVkx0ZVN6Z0tjQWRuaFk2OHhTNWdfVWVmTW0?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The Boston Globe",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-16T05:30:00Z"
-  },
-  {
    "title": "G20 exposes rifts between Trump and allies on Russia",
    "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
    "link": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss",
@@ -5293,28 +5590,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Europe",
    "published": "2026-12-16T02:33:01Z"
-  },
-  {
-   "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
-   "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
-   "link": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Asia",
-   "published": "2026-12-16T00:42:39Z"
-  },
-  {
-   "title": "One of The World's Weirdest Creatures Just Got Even Weirder",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDk0SHRUYVZPUXpIMHF1SWRqSVZLYVBZazR4RlBSOU5zOE1oLUEwWU1NWFFPRDlGLTJ5NWowM1Vpb0ZRNE1UWm5lUHpMWkc0WHZBZXowYmtFN3U3YWZhY05hcWFWSS10RFFWTGVTVE5vX3IwLTkydHdYMTgzMWw2SVFPVnFpWWVaRmFPbWVWNEZFX2RIejNUaGtsU1UxeVhOOTJ4UEl1QTVtTnFXSFpHM3hydTJYZ1Z0RkZvaTZhWF80cHozb0JjYjZ2RzFkMXhJdzNiTA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "ScienceAlert",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-16T00:41:07Z"
   },
   {
    "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
@@ -5339,31 +5614,20 @@ window.NEWS_DATA = {
    "published": "2026-12-16T00:23:55Z"
   },
   {
-   "title": "Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023",
+   "title": "You can add your name to NASA's Dragonfly mission to Saturn's moon, Titan — Here's how",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFcxU0xCeEpqMUo2TG1PdWhZSmJlWGxYdUxFNDQtVHIxQnd1ZzIwZGNCemlpTHR5YmttdUY3dmpCNnAta1VaaW1TaEN3dHdmcTBmbmpkdkxsTlRKTU4tRDM2Qmo0WURzcGRJSUMzMnVkU082bVZHeGM5Yk91ck9xdVJrbkgtSDVTN3Vr?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVN1T3ZuTlM2X2RrcmF4SmhIdzdvaDZuRUEwSzBaZnRybDhBeERvS2NuTk15MGg5cHdpbXJfLWVIdGFrcEREU0Q5a0VYUy1RM29YRktXelFWREtTTllVMms4T0RPc0V1REdsRV82WVlJWXZxcVFIQjJEOXh0ZnZLVGRCYlJ2WE1mSEVxN0NyT0FHNUg3M29tRnVyQ3lUVWU2N3V4a0pwYnlqUQ?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Lancet",
-   "category": "Health",
+   "publisher": "WCVB",
+   "category": "Science",
    "region": "Global",
-   "published": "2026-12-16T00:05:36Z"
-  },
-  {
-   "title": "Professor Layton and the New World of Steam Is a Baffling, Illogical Mess (Review)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGpnSTI5elluOWg2WEFpUjZmZm9JMktNdkhUR0tmTjJoUkNTR1ZrWm4xUDlvRUVObHZqT0t5ZmNrVWRLbk9zRXY4TGpLX0NyZGp3THpYMW5iY2h2bnZqa3ZsM2dpcE1nOWdGZk5xUWZvUFZlM3BZS2Z4NS0xVk5IeA?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Polygon.com",
-   "category": "Technology",
-   "region": "Global",
-   "published": "2026-12-15T21:03:57Z"
+   "published": "2026-12-15T21:06:00Z"
   },
   {
    "title": "Tech Life",
    "summary": "A music streaming platform is banning fully AI-generated content.",
-   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
    "source": "BBC News",
    "publisher": "BBC News",
@@ -5394,28 +5658,6 @@ window.NEWS_DATA = {
    "published": "2026-12-15T16:49:01Z"
   },
   {
-   "title": "Ohio Teen Dies of Measles Complications as State Governor Warns ‘No One Is Safe Now’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3p2dWt3LWdTWnRwcTlVZGRJdEhEOGNYSndXUUUzRkJIeDlsaUxZN0VmVkVjVlVpNmtGZ2Q3VlI5R1RVOWwtNnN6d2VqVERwU0lTa19YbDVNc2lfYzFDaDZFTzBKeFZ2ZzdienRrXzBBRHZHaXVUbXdqSGxvN09qT3pvaw?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Yahoo News Singapore",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-15T16:48:16Z"
-  },
-  {
-   "title": "What we know about New York subway killing of chef Liang Jie Cai",
-   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-15T14:13:45Z"
-  },
-  {
    "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
    "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
    "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
@@ -5427,26 +5669,15 @@ window.NEWS_DATA = {
    "published": "2026-12-15T14:10:23Z"
   },
   {
-   "title": "Can Parkinson’s Be Stopped When It First Starts?",
+   "title": "Is there a 'mystery virus' going around? Here's what doctors say",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcl9FVC1XalVzU29kRmxxUHNVZlRsMnlGbThFSlJCSTgya3VmM3dUbmRKTUhzWUJFUENfZWVTZXdOa01IM1hBRVlSekJXVUptTV84dWRMTEVWaklXdXJ3WkVyQkRadGJIUWJzYjZJU0Z5dXMyRjZUSGZIZEltRUlRZklMLU9xcU9kbTAwN2NPQml2OUE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNekliMGRVU002Y2JKN0pZQ2dOdFNFd1ZzbjJua0RXWkt5S2xOcXBEQVNPNW9CRHVfSVZTXzBaZHdkNld6d2ZUOTdBa05uWXE0M28wUk1JWTR1Y0ltSFZNTkZlZEplSDkteUo0MmMzUmxnTllfNUl4VEJOTVNqb0pZNUIxSWNBeXBCNkQxNmdqSVFZSzBxbW1UN2dmWGRJSW13b0plSlpBakJxUQ?oc=5",
    "image": "",
    "source": "Google News",
-   "publisher": "The Seattle Times",
+   "publisher": "USA Today",
    "category": "Health",
    "region": "Global",
-   "published": "2026-12-15T13:02:01Z"
-  },
-  {
-   "title": "Venezuela pardons more than 1,000 people detained over political protests",
-   "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-   "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Latin America",
-   "published": "2026-12-15T11:21:45Z"
+   "published": "2026-12-15T13:33:00Z"
   },
   {
    "title": "Nurses and midwives warned against snooping on patient records",
@@ -5458,17 +5689,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-12-15T11:00:43Z"
-  },
-  {
-   "title": "Oklahoma town reels after police force quits following violent traffic stop",
-   "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3a22/live/00b1db90-f80f-11f1-b1fc-3d2ba3261f7b.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "US & Canada",
-   "published": "2026-12-15T11:00:17Z"
   },
   {
    "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
@@ -5493,28 +5713,6 @@ window.NEWS_DATA = {
    "published": "2026-12-15T10:00:21Z"
   },
   {
-   "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-   "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-   "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0ea2/live/94a7b220-f792-11f1-a11e-7d1d67700488.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Asia",
-   "published": "2026-12-15T10:00:20Z"
-  },
-  {
-   "title": "Beijing to Balmoral: Is UK entering a new era with China?",
-   "summary": "Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.",
-   "link": "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7f76/live/f2aae700-f898-11f1-a11e-7d1d67700488.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Asia",
-   "published": "2026-12-15T06:10:48Z"
-  },
-  {
    "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
    "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
    "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
@@ -5526,28 +5724,6 @@ window.NEWS_DATA = {
    "published": "2026-12-15T04:14:31Z"
   },
   {
-   "title": "The Family Haunted by Cancer",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYm9GS2puRW9Bb1F4Y2NFNE9PdmJaY0NSN0I2bkdxU0J0RmhldWRBeDBic2hNeFJkTWNGeE9zXy0zUWh6dXo4SS1Zd0tjai16RFN6dTltb0lKOVBjS1JRbWNTZXl3S0czWkFKbm9HbkJ1cTltOWQwQmY3bUNMcFZNQ2o0c3VteWtDRHktb3lyZTR2VnVaQWxXMi1n?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "The New York Times",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-15T01:00:34Z"
-  },
-  {
-   "title": "How India became the world's 'protest capital'",
-   "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-   "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Asia",
-   "published": "2026-12-15T00:31:52Z"
-  },
-  {
    "title": "Will the Nvidia scandal help rival chip makers?",
    "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
    "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
@@ -5557,17 +5733,6 @@ window.NEWS_DATA = {
    "category": "Business",
    "region": "Global",
    "published": "2026-12-15T00:03:13Z"
-  },
-  {
-   "title": "‘Mystery Virus’: What Negative COVID-19 and Flu Tests May Miss",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pOGZ0YmhEdWdRbmU3MHQ1MkhJU0kxZGlzS2o0S05HeUtRRTlmLW1lNUwwaHVaV1premVtM1d3MGlDaEZwX2E4a3ZjSl9KN1AxNi1ZVzNKekNoa0dRUm8wMFhfRUxYcjhGaVBYV1VJQnA1di1SR0xn?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Healthline",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-14T23:02:15Z"
   },
   {
    "title": "Thousands dress up as Santa for annual Mexico City race",
@@ -5601,6 +5766,28 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Africa",
    "published": "2026-12-14T17:53:53Z"
+  },
+  {
+   "title": "Low-Carb, High-Fat Diet Linked to Slower Cognitive Decline",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Neuroscience News",
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-14T17:42:41Z"
+  },
+  {
+   "title": "Metal Balls Found in Ocean May Be From Another Solar System: Harvard Scientist",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVFh1VkxGU0VmU3c5WFhrWXhVdkRRUjFPSlVBMXFfZVh3Q3hleEk1Rmw3Tjgwa1c1MkJnaEpka19qcm1fcHJ3dlk1cElkajNNUjVwOW5oeFdtcExRNHI4b0xlYzJKNV9WejhWUVBlNEs2OFQtRU5hUm4wbjlvUmx1a0FZYnNTcGJQcktzV29PMVJsRjd4U21KMQ?oc=5",
+   "image": "",
+   "source": "Google News",
+   "publisher": "Newsweek",
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-14T17:35:00Z"
   },
   {
    "title": "Six-game ban is sad and weird - Springboks' Erasmus",
@@ -5669,17 +5856,6 @@ window.NEWS_DATA = {
    "published": "2026-12-14T01:09:17Z"
   },
   {
-   "title": "We've Been Wrong About One of The World's Most Famous Dinosaurs, Study Says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWJyT01xNC16M3MwbVQyR013VUdZYnl2MGpRdzFLVXNoZzc2VllfR2R3MmxSM1BfZ0otOHd0bXZhWVlCQUdUazdXMzFlcDdhNl9nZ1F2OFg4UElPMFVhRWZOZ0lHX3p6UWMwaF9ydzg5Qy1NSVg3cUc5RDMzTG9qMm5LcHd4N2NkTVRKRzdB?oc=5",
-   "image": "",
-   "source": "Google News",
-   "publisher": "Yahoo",
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-14T01:00:00Z"
-  },
-  {
    "title": "What we know about the deadly Serbia factory blast",
    "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 14 people and injured hundreds.",
    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
@@ -5689,17 +5865,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Europe",
    "published": "2026-12-13T20:26:25Z"
-  },
-  {
-   "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-   "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-   "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b255/live/2ffc3a50-f78b-11f1-a177-cdd300155b36.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Asia",
-   "published": "2026-12-13T19:02:42Z"
   },
   {
    "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
@@ -5788,17 +5953,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-12-12T16:37:48Z"
-  },
-  {
-   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Middle East",
-   "published": "2026-12-12T12:44:39Z"
   },
   {
    "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -5900,15 +6054,15 @@ window.NEWS_DATA = {
    "published": "2026-12-11T13:44:45Z"
   },
   {
-   "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-   "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
-   "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/193b/live/34c77f60-f559-11f1-a3b0-edb0cfb0b68a.jpg",
+   "title": "Cubans' mental health at breaking point as US blockade bites",
+   "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg",
    "source": "BBC News",
    "publisher": "BBC News",
    "category": "World",
-   "region": "Middle East",
-   "published": "2026-12-11T13:18:53Z"
+   "region": "Latin America",
+   "published": "2026-12-11T06:03:06Z"
   },
   {
    "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
@@ -5942,28 +6096,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-12-11T01:21:52Z"
-  },
-  {
-   "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-   "summary": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
-   "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bab3/live/e23afc80-f563-11f1-a177-cdd300155b36.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-11T01:04:29Z"
-  },
-  {
-   "title": "Professional footballers face 'double the risk' of motor neurone disease",
-   "summary": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
-   "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c77a/live/f2c5fe10-f540-11f1-8195-9b194497d3ab.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-11T00:18:04Z"
   },
   {
    "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
@@ -6054,6 +6186,17 @@ window.NEWS_DATA = {
    "published": "2026-12-10T01:27:35Z"
   },
   {
+   "title": "Militarised and fractured: 20 years of Mexico's drug war",
+   "summary": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue.",
+   "link": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2b39/live/29be84f0-f3e8-11f1-bdba-ebb1423ae681.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Latin America",
+   "published": "2026-12-10T00:27:48Z"
+  },
+  {
    "title": "Why this super El Niño is raising new questions about our changing climate",
    "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
    "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
@@ -6129,6 +6272,17 @@ window.NEWS_DATA = {
    "category": "Science",
    "region": "Global",
    "published": "2026-12-07T14:50:45Z"
+  },
+  {
+   "title": "Why are Cubans scavenging for goods on a beach?",
+   "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+   "link": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b773/live/34928b50-f038-11f1-a094-5fdc692f3e33.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Latin America",
+   "published": "2026-12-04T23:00:13Z"
   },
   {
    "title": "Why people see totally different social media comments",
@@ -6230,6 +6384,17 @@ window.NEWS_DATA = {
    "published": "2026-12-01T06:12:20Z"
   },
   {
+   "title": "Rihanna opens up about ‘terrifying’ home shooting",
+   "summary": "The singer, who was speaking at an event in her home country of Barbados, discussed gun violence and raising her two black sons in America.",
+   "link": "https://www.bbc.co.uk/news/videos/cmz6qneqwll9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c877/live/8680cba0-ed6a-11f1-99b6-a35a62fa4264.jpg",
+   "source": "BBC News",
+   "publisher": "BBC News",
+   "category": "World",
+   "region": "Latin America",
+   "published": "2026-11-30T19:47:25Z"
+  },
+  {
    "title": "Pedro Pascal speaks of grief about his mother's death",
    "summary": "The star describes how he has struggled with his mother's loss - and has had therapy - almost all his life.",
    "link": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro?at_medium=RSS&at_campaign=rss",
@@ -6261,17 +6426,6 @@ window.NEWS_DATA = {
    "category": "Health",
    "region": "Global",
    "published": "2026-11-29T14:37:52Z"
-  },
-  {
-   "title": "Paramedic talks mental health with Prince William",
-   "summary": "Joe Cartwright says more support is needed for front-line workers who are dealing with trauma.",
-   "link": "https://www.bbc.co.uk/news/articles/cq0l36pdknp1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/dc59/live/ce53f7b0-e99e-11f1-b880-15b494ba858d.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-11-29T12:22:07Z"
   },
   {
    "title": "Is it a cold, flu or Covid? How to tell the difference",
@@ -6472,17 +6626,6 @@ window.NEWS_DATA = {
    "published": "2026-11-16T21:12:13Z"
   },
   {
-   "title": "Pope Leo rides in helicopter cockpit during Peru trip",
-   "summary": "The Pope took to the skies before arriving in Cusco on the penultimate day of his Latin America tour.",
-   "link": "https://www.bbc.co.uk/news/videos/c6pw4rl00lrjo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/655a/live/29ee8330-e1a0-11f1-a83a-71a20ac9b219.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Latin America",
-   "published": "2026-11-15T18:38:11Z"
-  },
-  {
    "title": "SpaceX successfully catches top of huge Starship rocket for first time",
    "summary": "The rocket stage was caught mid air using huge mechanical arms nicknamed \"chopsticks\".",
    "link": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&at_campaign=rss",
@@ -6494,28 +6637,6 @@ window.NEWS_DATA = {
    "published": "2026-11-14T22:15:52Z"
   },
   {
-   "title": "Why Pope Leo’s visit 'home' to Peru is so significant",
-   "summary": "Pope Leo XIV celebrated a huge Mass for hundreds of thousands of pilgrims in Chiclayo, where he once served as bishop.",
-   "link": "https://www.bbc.co.uk/news/videos/c6jre3vv89qqo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/46b6/live/dbfc2f30-dfb8-11f1-a701-fddedf244c16.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Latin America",
-   "published": "2026-11-13T23:25:50Z"
-  },
-  {
-   "title": "The Peruvian city that has embraced Pope Leo as one of its own",
-   "summary": "Pope Leo XIV is in Peru as part of his Latin America tour, just weeks after having surgery for lung cancer.",
-   "link": "https://www.bbc.co.uk/news/articles/cwg7l8n7dx5mo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/566c/live/8649d9e0-df84-11f1-a8e2-5b59832bb2f1.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Latin America",
-   "published": "2026-11-13T18:34:45Z"
-  },
-  {
    "title": "Watch: Vinícius Jr's surprise message to boy who received prosthetic legs after Sudan drone strike",
    "summary": "Real Madrid player Vinícius Jr sent a surprise message to 13-year-old fan Zaher who lost both his legs after being hit by a drone in Khartoum, in 2024.",
    "link": "https://www.bbc.co.uk/news/videos/cm894wg251pzo?at_medium=RSS&at_campaign=rss",
@@ -6525,17 +6646,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Africa",
    "published": "2026-11-11T09:28:36Z"
-  },
-  {
-   "title": "Vinícius Jr sends message to Sudan boy who received prosthetic legs after BBC report sparks appeal",
-   "summary": "Double amputee Zaher told the BBC last year about his favourite footballer and a dream of being able to walk again.",
-   "link": "https://www.bbc.co.uk/news/articles/cqm26mmpp2p1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3eec/live/34923590-d870-11f1-a701-fddedf244c16.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Latin America",
-   "published": "2026-11-11T00:19:42Z"
   },
   {
    "title": "The superpower battle over energy – and what it means for your bills",
@@ -6560,17 +6670,6 @@ window.NEWS_DATA = {
    "published": "2026-11-08T16:05:57Z"
   },
   {
-   "title": "How Windrush children helped shape Wolverhampton",
-   "summary": "Pasvill Lummer says children growing up in the 60s had a very different experience to their parents.",
-   "link": "https://www.bbc.co.uk/news/articles/cmgr88dplyk8o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b0b3/live/b736df60-da0e-11f1-bbd1-cf41b7fd4e9b.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Latin America",
-   "published": "2026-11-07T07:28:50Z"
-  },
-  {
    "title": "US midterm results spark fears in Israel over future of two countries' ties",
    "summary": "Staunch US support of Israel has been raised as one of the reasons why Republicans performed so badly.",
    "link": "https://www.bbc.co.uk/news/articles/cx30ee8018lvo?at_medium=RSS&at_campaign=rss",
@@ -6580,17 +6679,6 @@ window.NEWS_DATA = {
    "category": "World",
    "region": "Middle East",
    "published": "2026-11-06T13:23:44Z"
-  },
-  {
-   "title": "King relishes 'politically charged' deployments, Palace aide says",
-   "summary": "The monarch faced questions on the UK's involvement in the slave trade during his Caribbean tour.",
-   "link": "https://www.bbc.co.uk/news/articles/c8n5vvr906dvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e2a9/live/0378d230-d9af-11f1-a701-fddedf244c16.jpg",
-   "source": "BBC News",
-   "publisher": "BBC News",
-   "category": "World",
-   "region": "Latin America",
-   "published": "2026-11-05T22:04:44Z"
   },
   {
    "title": "Why a US-funded vaccine trial on babies was cancelled in Guinea-Bissau",
