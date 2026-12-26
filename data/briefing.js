@@ -1,15 +1,40 @@
 // Daily briefing — written by Claude from the day's BBC News and Google News headlines.
 // Replaced each day when the news is refreshed.
 window.BRIEFING = {
-  date: "2026-12-25",
-  headline: "Fragile Christmas truce in Ukraine, Gulf shipping attacks and a six-month US-China trade truce",
+  date: "2026-12-26",
+  headline: "Fragile Christmas truce in Ukraine, US-China clash over AI chips, and storms disrupt Christmas travel in the US",
   points: [
-    { title: "Ukraine & Europe", text: "A two-day Christmas ceasefire between Russia and Ukraine appears to be holding, although each side has accused the other of violations. Ukraine and several European allies called for the truce to run into January, but the Kremlin dismissed the idea. Elsewhere, Finland shot down an unmanned object that crossed its eastern border from Russia, and AP sources say Russian sabotage is suspected in deadly blasts at a Serbian explosives plant." },
-    { title: "Middle East & Gulf", text: "Iran says four oil tankers hit mines and caught fire in the Strait of Hormuz, and separate reports describe three tankers attacked off Iraq's Basra port. Oil prices steadied after Trump played down fears over Iran, and he told Axios that strikes on Iran are not urgent. In Lebanon, Hezbollah supporters blocked roads to Beirut airport in protests, and a former Syrian military police chief was sentenced to death over torture at Saydnaya prison." },
-    { title: "US & China", text: "The US and China agreed to extend their trade truce by six months, even as Trump weighs tighter US restrictions on chip exports that Beijing has criticised. Wall Street edged higher and Asian stocks were expected to rise on the news. Chip stocks stayed in focus, with reports of a Singapore criminal case involving the firm Megaspeed and scrutiny of chip smuggling." },
-    { title: "Asia & Africa", text: "Ousted Bangladeshi leader Sheikh Hasina, who faces a death sentence at home, plans to end her exile in India and return on Saturday, according to an aide. A bomb killed at least 27 people at a funeral in northwestern Pakistan, and Afghan forces said they carried out strikes inside Pakistan. In Africa, Kenya was declared Ebola-free, and a Zimbabwean anti-sanctions activist was shot dead in South Africa." },
-    { title: "Disasters & weather", text: "The death toll from a landslide in Peru is rising as rescue efforts continue. Floods linked to a record El Nino are hitting South America, and Rio de Janeiro issued its highest-level heat alert. In the US, heavy rain and flood warnings in the North East and North West caused more flight delays for holiday travellers, while the Australian mainland may see its first white Christmas in 20 years." },
-    { title: "Markets & tech", text: "A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands, and Meta says it will appeal. Imperial Brands is set to leave the UK stock market after a takeover offer worth about 30bn pounds, and a giant airship company went into administration after failing to secure funding. Sam Altman called for AI regulation, saying models are now smarter than people in important ways, and Cloudflare reported a steep rise in cyberattack response calls." },
-    { title: "UN, health & science", text: "The UN approved a caretaker secretary-general after failing to choose a leader for the first time since 1961. Flu hospitalisations in England eased but remain high ahead of Christmas, and measles cases are being reported in parts of the US. In space, December's Cold Moon was the biggest supermoon of the year, and NASA shared an image of a star cluster that resembles a Christmas tree." }
+    {
+      title: "Ukraine & Europe",
+      text: "A short Christmas ceasefire between Russia and Ukraine was holding on its second day, though each side accused the other of violations and the Kremlin resisted calls to extend it. Finland said it shot down a Russian cruise missile that entered its airspace, and troops near the front line described an uneasy calm."
+    },
+    {
+      title: "US-China tensions",
+      text: "President Trump is set to sign a law restricting China's access to advanced AI chips. Beijing has warned of global economic chaos and threatened retaliation, and Trump himself acknowledged the measure could cause a large-scale trade war."
+    },
+    {
+      title: "Middle East",
+      text: "Israel said a soldier abducted by Hamas was probably killed by Israeli strikes. Reports also described anger over a photo taken by Israeli officers with an unconscious Palestinian woman, and police preparing for nationwide protests against the new Israeli government."
+    },
+    {
+      title: "Africa",
+      text: "Sudan's military said the RSF had crossed the border from Ethiopia and that fighting continues. Floods in Kinshasa, DR Congo, have killed at least 115 people, according to officials. Libya reopened Tripoli International Airport after 12 years of closure."
+    },
+    {
+      title: "Americas",
+      text: "Storms left more than 200,000 customers without power, mostly on the US East Coast, and led to hundreds of flight cancellations on Christmas Day. In Peru, the death toll from a landslide rose to 64 as rescue work went on."
+    },
+    {
+      title: "Asia",
+      text: "South Korea said a suspected AI-driven hack exposed the data of 860,000 travellers. In Bangladesh, ousted leader Sheikh Hasina says she will return despite a death sentence, and people there fear violence."
+    },
+    {
+      title: "Markets & tech",
+      text: "Shares fell in Japan and China after US stocks ended a second straight winning week. Oil was steady and on course for a roughly 40% gain this year. OpenAI's Sam Altman called for stronger federal oversight of AI, and Pope Leo XIV used his Christmas appeal to raise the challenges AI poses to human dignity."
+    },
+    {
+      title: "Science",
+      text: "Two astronauts spent about six hours on a spacewalk to repair a cooling system on the International Space Station. An earlier Christmas Eve attempt was hampered by a stubborn connector on one of the ammonia lines."
+    }
   ]
 };
