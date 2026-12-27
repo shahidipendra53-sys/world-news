@@ -1,40 +1,15 @@
 // Daily briefing — written by Claude from the day's BBC News and Google News headlines.
 // Replaced each day when the news is refreshed.
 window.BRIEFING = {
-  date: "2026-12-26",
-  headline: "Fragile Christmas truce in Ukraine, US-China clash over AI chips, and storms disrupt Christmas travel in the US",
+  date: "2026-12-27",
+  headline: "Russia resumes strikes on Ukraine after the Christmas pause, US–China chip tensions escalate, and deadly disasters hit Brazil and Ecuador",
   points: [
-    {
-      title: "Ukraine & Europe",
-      text: "A short Christmas ceasefire between Russia and Ukraine was holding on its second day, though each side accused the other of violations and the Kremlin resisted calls to extend it. Finland said it shot down a Russian cruise missile that entered its airspace, and troops near the front line described an uneasy calm."
-    },
-    {
-      title: "US-China tensions",
-      text: "President Trump is set to sign a law restricting China's access to advanced AI chips. Beijing has warned of global economic chaos and threatened retaliation, and Trump himself acknowledged the measure could cause a large-scale trade war."
-    },
-    {
-      title: "Middle East",
-      text: "Israel said a soldier abducted by Hamas was probably killed by Israeli strikes. Reports also described anger over a photo taken by Israeli officers with an unconscious Palestinian woman, and police preparing for nationwide protests against the new Israeli government."
-    },
-    {
-      title: "Africa",
-      text: "Sudan's military said the RSF had crossed the border from Ethiopia and that fighting continues. Floods in Kinshasa, DR Congo, have killed at least 115 people, according to officials. Libya reopened Tripoli International Airport after 12 years of closure."
-    },
-    {
-      title: "Americas",
-      text: "Storms left more than 200,000 customers without power, mostly on the US East Coast, and led to hundreds of flight cancellations on Christmas Day. In Peru, the death toll from a landslide rose to 64 as rescue work went on."
-    },
-    {
-      title: "Asia",
-      text: "South Korea said a suspected AI-driven hack exposed the data of 860,000 travellers. In Bangladesh, ousted leader Sheikh Hasina says she will return despite a death sentence, and people there fear violence."
-    },
-    {
-      title: "Markets & tech",
-      text: "Shares fell in Japan and China after US stocks ended a second straight winning week. Oil was steady and on course for a roughly 40% gain this year. OpenAI's Sam Altman called for stronger federal oversight of AI, and Pope Leo XIV used his Christmas appeal to raise the challenges AI poses to human dignity."
-    },
-    {
-      title: "Science",
-      text: "Two astronauts spent about six hours on a spacewalk to repair a cooling system on the International Space Station. An earlier Christmas Eve attempt was hampered by a stubborn connector on one of the ammonia lines."
-    }
+    { title: "Ukraine & Europe", text: "Russia resumed attacks across Ukraine once the Christmas ceasefire ended. BBC reported one person killed and 13 injured in Kyiv, with strikes also in Zaporizhzhia and Odessa, and the city's mayor said parts of the capital lost water. Finland said a missile it shot down on 23 December was likely Russian, and in Serbia a presidential frontrunner said the cause of a recent blast is still unknown." },
+    { title: "Middle East", text: "An Iran-backed militia in Iraq said it targeted a US base in Kuwait. Iran has designated Australia's navy a terrorist organisation, while in Israel thousands were expected at a new anti-government rally. Israeli forces reported strikes on Hamas weapons facilities in Gaza, and Christians in the West Bank marked Christmas amid attacks on homes and churches." },
+    { title: "Africa", text: "Boko Haram killed 56 Chadian soldiers in the Lake Chad region near the Niger border, according to the army. A stampede at a Christmas charity food event in Nigeria killed at least 19 people. Sudan called alleged Ethiopian involvement through the RSF a declaration of war." },
+    { title: "Asia", text: "Pakistan banned Al Jazeera from operating in the country, and the broadcaster said the move undermines press freedom. Japan's defence minister admitted failures over the death of a young soldier, and Japan approved a record defence budget. Bangladesh's ousted leader Sheikh Hasina was reported to be returning home on Monday as tensions rise." },
+    { title: "Americas", text: "At least 14 elderly residents died in a retirement home fire in Brazil's Santa Catarina state. In Ecuador, at least 17 people were killed in landslides in Esmeraldas province after torrential rain. BBC also reported rising tension between the US and Cuba, and winter storms disrupted travel and power in the northeastern US." },
+    { title: "Markets & tech", text: "China warned of global economic chaos over a US chip law, and Trump said he would sign the bill while acknowledging it could cause a large-scale trade war. Trump also signed a 100% tariff on anthracite imports. Medicare price cuts on 15 drugs, including Ozempic and Wegovy, are due on 1 January." },
+    { title: "Science & health", text: "Astronomers reported detecting radio signals coming directly from an exoplanet for the first time, and Curiosity became the longest-operating Mars surface mission. Researchers also reported a 100-million-year-old flower found inside a rock. Minnesota's measles outbreak has passed 400 cases." }
   ]
 };
